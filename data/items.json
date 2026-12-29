@@ -1,13 +1,118 @@
 {
- "generated_at": "2026-12-28",
- "count": 7,
+ "generated_at": "2026-12-29",
+ "count": 22,
  "items": [
+  {
+   "id": "1a70e292fab18054",
+   "t": "Decorum: Rule Evolution in Multi-Agent Forums",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.45269v1 Announce Type: new Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way"
+  },
+  {
+   "id": "53b4542163821ed4",
+   "t": "The Structure and Dynamics of the Online MAHA-sphere",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2605.20457v2 Announce Type: replace Abstract: The \"Make America Healthy Again\" (MAHA) movement has created a complex ideological ecosystem within online communities, where advocacy for healthier"
+  },
+  {
+   "id": "60cbc42462ed27a3",
+   "t": "Beyond Deepfakes: Mechanisms, Harms and Controls in Documented Generative-AI Misinformation",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.42958v1 Announce Type: cross Abstract: Research and policy on generative-AI misinformation have concentrated on synthetic media and their detection, yet the documented record points to a mo"
+  },
+  {
+   "id": "8ddd283e65b0d2ca",
+   "t": "SAGE: A Socially-Aware Generative Engine for Heterogeneous Multi-Agent Navigation",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2607.16619v3 Announce Type: replace-cross Abstract: Safe and socially compliant navigation in open human-robot environments requires predicting the motions of heterogeneous agents, such as pedes"
+  },
+  {
+   "id": "91dcecc4c1918b3f",
+   "t": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.42537v1 Announce Type: new Abstract: Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is "
+  },
+  {
+   "id": "a3e45d77fe7605b5",
+   "t": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.40269v2 Announce Type: replace-cross Abstract: Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcom"
+  },
+  {
+   "id": "aaf28d9427ea4b58",
+   "t": "Language Models as Observers of Their Own Bias",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.34280v2 Announce Type: replace-cross Abstract: Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether mo"
+  },
+  {
+   "id": "ad2f8945b10b516c",
+   "t": "Thermodynamics of random networks of finite size as multicomponent gases: chemical potentials and degree distributions",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.42860v1 Announce Type: cross Abstract: Random networks with several node types describe systems ranging from mixtures of molecules and cell populations to ecological guilds and social group"
+  },
+  {
+   "id": "cc7f6bc7255c6514",
+   "t": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.44300v1 Announce Type: new Abstract: A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiabl"
+  },
+  {
+   "id": "d6986113a12b1937",
+   "t": "SoK: Advances and Open Problems in Web Tracking",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2506.14057v3 Announce Type: replace-cross Abstract: Web tracking is a pervasive and opaque practice that enables personalized advertising, retargeting, and conversion tracking. Over time, it has"
+  },
+  {
+   "id": "eacbf868c805891a",
+   "t": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2608.03700v3 Announce Type: replace-cross Abstract: Persona skills distill personal interaction histories into portable and executable artifacts for downstream agents. While enabling flexible pe"
+  },
+  {
+   "id": "f0b1e4b25e9d0470",
+   "t": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.42560v1 Announce Type: cross Abstract: Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or e"
+  },
+  {
+   "id": "fe057f52e31d9c6b",
+   "t": "Cross-Client Skill Poisoning in Federated Agent Systems",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-29",
+   "x": "arXiv:2612.26296v2 Announce Type: replace-cross Abstract: Federated agents reuse knowledge across clients by exchanging semantic skill patches. This creates a trust boundary between client submissions"
+  },
+  {
+   "id": "00a7e83a0033a638",
+   "t": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-28",
+   "x": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during "
+  },
   {
    "id": "dc8c1dbb97cb61e0",
    "t": "EDSL：Allow Humanize survey messages to require Cloudflare Turnstile",
    "s": "Expected Parrot · EDSL",
    "d": "2026-12-28",
    "x": "Allow Humanize survey messages to require Cloudflare Turnstile"
+  },
+  {
+   "id": "51f40900e8869925",
+   "t": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-26",
+   "x": "Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their unde"
   },
   {
    "id": "9c4204fba563a9bd",
