@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-29T02:39:52+00:00",
+ "count": 7,
+ "items": [
+  {
+   "id": "dc8c1dbb97cb61e0",
+   "t": "EDSL：Allow Humanize survey messages to require Cloudflare Turnstile",
+   "s": "Expected Parrot · EDSL",
+   "d": "2026-12-28",
+   "x": "Allow Humanize survey messages to require Cloudflare Turnstile"
+  },
+  {
+   "id": "9c4204fba563a9bd",
+   "t": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-24",
+   "x": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex"
+  },
+  {
+   "id": "4b1293729e1002cc",
+   "t": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-24",
+   "x": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate soc"
+  },
+  {
+   "id": "54f13500f239bd31",
+   "t": "System Prompt is not What You Need: Building Persona for Social Simulation",
+   "s": "OpenReview · 社会模拟投稿",
+   "d": "2026-12-24",
+   "x": "A simulation of public opinion needs residents who hold recognizable combinations of views. We construct a persona through a sequence of first-person interview exchanges. The histories that a research"
+  },
+  {
+   "id": "0ef1b870e0a1fbe2",
+   "t": "NeMo User Sim v0.4.0",
+   "s": "NVIDIA · NeMo User Sim 与 Nemotron-Personas",
+   "d": "2026-12-23",
+   "x": "Summary\n🎭 NeMo User Sim 0.4.0 (usersim 0.4.0) moves to Python 3.11+ and NeMo Data Designer 1.1, adds the Data Designer Slurm execution backend for large-scale horizontal sharding, introduces agentic u"
+  },
+  {
+   "id": "42dbc0ea4c83e716",
+   "t": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-22",
+   "x": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitu"
+  },
+  {
+   "id": "aefcf657f30dc824",
+   "t": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+   "s": "arXiv 论文（social simulation / LLM society）",
+   "d": "2026-12-22",
+   "x": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is u"
+  }
+ ]
+}
