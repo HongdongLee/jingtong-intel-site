@@ -4,7 +4,7 @@
  "items": [
   {
    "id": "1a70e292fab18054",
-   "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+   "title": "礼仪规范：多智能体论坛中规则的演变",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -17,11 +17,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.45269",
-   "summary": "arXiv:2612.45269v1 Announce Type: new Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way"
+   "summary": "arXiv:2612.45269v1  \n类型：新论文  \n摘要：最近的研究发现，在多种任务中，由大型语言模型（LLM）代理组成的团队表现远优于单个代理；然而，目前仍不清楚最佳的组织方式（即团队架构或协作策略）是什么。",
+   "title_orig": "Decorum: Rule Evolution in Multi-Agent Forums",
+   "summary_orig": "arXiv:2612.45269v1 Announce Type: new Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way",
+   "score": 60,
+   "score_reason": "涉及多智能体论坛的规则演变，相关性较高，具备一定信息增量。"
   },
   {
    "id": "53b4542163821ed4",
-   "title": "The Structure and Dynamics of the Online MAHA-sphere",
+   "title": "在线 MAHA 空间的结构与动态",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -34,11 +38,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2605.20457",
-   "summary": "arXiv:2605.20457v2 Announce Type: replace Abstract: The \"Make America Healthy Again\" (MAHA) movement has created a complex ideological ecosystem within online communities, where advocacy for healthier"
+   "summary": "arXiv:2605.20457v2  \n公告类型：替换  \n摘要：“让美国再次健康”（Make America Healthy Again, MAHA）运动在网络社区中形成了一个复杂的意识形态生态系统；在这个系统中，人们积极倡导更健康的生活方式……",
+   "title_orig": "The Structure and Dynamics of the Online MAHA-sphere",
+   "summary_orig": "arXiv:2605.20457v2 Announce Type: replace Abstract: The \"Make America Healthy Again\" (MAHA) movement has created a complex ideological ecosystem within online communities, where advocacy for healthier",
+   "score": 45,
+   "score_reason": "涉及社会模拟的在线社区动态，具一定信息增量和共鸣面。"
   },
   {
    "id": "60cbc42462ed27a3",
-   "title": "Beyond Deepfakes: Mechanisms, Harms and Controls in Documented Generative-AI Misinformation",
+   "title": "超越深度伪造：生成式人工智能所传播的虚假信息的传播机制、危害及应对措施",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -51,11 +59,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.42958",
-   "summary": "arXiv:2612.42958v1 Announce Type: cross Abstract: Research and policy on generative-AI misinformation have concentrated on synthetic media and their detection, yet the documented record points to a mo"
+   "summary": "arXiv:2612.42958v1  \n公告类型：跨领域研究  \n摘要：关于生成式人工智能（Generative AI）所传播的虚假信息的研究与政策主要集中在合成媒体及其检测方法上，但现有文献表明，这类虚假信息的传播方式其实更为复杂（即其传播途径或手段可能比人们想象的更加多样化）。",
+   "title_orig": "Beyond Deepfakes: Mechanisms, Harms and Controls in Documented Generative-AI Misinformation",
+   "summary_orig": "arXiv:2612.42958v1 Announce Type: cross Abstract: Research and policy on generative-AI misinformation have concentrated on synthetic media and their detection, yet the documented record points to a mo",
+   "score": 70,
+   "score_reason": "探讨生成式AI误信息的机制与控制，具有实质研究价值和相关性。"
   },
   {
    "id": "8ddd283e65b0d2ca",
-   "title": "SAGE: A Socially-Aware Generative Engine for Heterogeneous Multi-Agent Navigation",
+   "title": "SAGE：一种具有社会意识的生成式引擎，用于异构多智能体导航系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -68,11 +80,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2607.16619",
-   "summary": "arXiv:2607.16619v3 Announce Type: replace-cross Abstract: Safe and socially compliant navigation in open human-robot environments requires predicting the motions of heterogeneous agents, such as pedes"
+   "summary": "arXiv:2607.16619v3  \n类型：替换（replace）  \n摘要：在开放式的人机交互环境中，实现安全且符合社会规范的导航系统需要预测各种不同类型智能体（如行人）的运动轨迹。",
+   "title_orig": "SAGE: A Socially-Aware Generative Engine for Heterogeneous Multi-Agent Navigation",
+   "summary_orig": "arXiv:2607.16619v3 Announce Type: replace-cross Abstract: Safe and socially compliant navigation in open human-robot environments requires predicting the motions of heterogeneous agents, such as pedes",
+   "score": 75,
+   "score_reason": "涉及多智能体导航，具有实质性研究价值和应用潜力。"
   },
   {
    "id": "91dcecc4c1918b3f",
-   "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+   "title": "在大型语言模型（LLM）的社会模拟中，协调行为的形成机制可以通过一种具有精确均衡解的博弈模型来解释。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -85,11 +101,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.42537",
-   "summary": "arXiv:2612.42537v1 Announce Type: new Abstract: Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is"
+   "summary": "arXiv:2612.42537v1  \n类型：新论文  \n摘要：社会模拟常被用来研究在博弈论环境中许多相互作用个体的行为。在这些模拟中，个体的行为会受到各种因素的影响……",
+   "title_orig": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+   "summary_orig": "arXiv:2612.42537v1 Announce Type: new Abstract: Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is",
+   "score": 75,
+   "score_reason": "涉及社会模拟与博弈论，具有实质性信息增量和学术价值。"
   },
   {
    "id": "a3e45d77fe7605b5",
-   "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+   "title": "TraceCraft：在可执行环境中合成与验证智能体行为轨迹",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -102,11 +122,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.40269",
-   "summary": "arXiv:2612.40269v2 Announce Type: replace-cross Abstract: Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcom"
+   "summary": "arXiv:2612.40269v2  \n类型：替换型（replace-cross）  \n摘要：要训练出能够可靠使用工具的智能体，需要具备能够反映真实用户行为的交互数据、可执行的操作结果以及可验证的实验结果。",
+   "title_orig": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+   "summary_orig": "arXiv:2612.40269v2 Announce Type: replace-cross Abstract: Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcom",
+   "score": 75,
+   "score_reason": "涉及合成智能体与可执行环境，具有实质性信息增量和共鸣面"
   },
   {
    "id": "aaf28d9427ea4b58",
-   "title": "Language Models as Observers of Their Own Bias",
+   "title": "语言模型作为自身偏见的“观察者",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -119,11 +143,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.34280",
-   "summary": "arXiv:2612.34280v2 Announce Type: replace-cross Abstract: Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether mo"
+   "summary": "arXiv:2612.34280v2  \n类型：替换-交叉（Replace-Cross）  \n摘要：自我诊断、自我批评以及廉价的偏见审计（bias audits）都假设语言模型能够报告自身的行为特征。我们测试了……",
+   "title_orig": "Language Models as Observers of Their Own Bias",
+   "summary_orig": "arXiv:2612.34280v2 Announce Type: replace-cross Abstract: Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether mo",
+   "score": 70,
+   "score_reason": "探讨语言模型自我偏见的能力，相关性强，具备新信息和研究价值。"
   },
   {
    "id": "ad2f8945b10b516c",
-   "title": "Thermodynamics of random networks of finite size as multicomponent gases: chemical potentials and degree distributions",
+   "title": "有限尺寸随机网络的热力学特性（这些网络可被视为多组分气体）：化学势与节点度分布",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -136,11 +164,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.42860",
-   "summary": "arXiv:2612.42860v1 Announce Type: cross Abstract: Random networks with several node types describe systems ranging from mixtures of molecules and cell populations to ecological guilds and social group"
+   "summary": "arXiv:2612.42860v1  \n类型：交叉研究（Cross Study）  \n摘要：包含多种节点类型的随机网络可用于描述各种系统，这些系统涵盖了从分子混合物和细胞群体到生态群落以及社会群体的广泛范围。",
+   "title_orig": "Thermodynamics of random networks of finite size as multicomponent gases: chemical potentials and degree distributions",
+   "summary_orig": "arXiv:2612.42860v1 Announce Type: cross Abstract: Random networks with several node types describe systems ranging from mixtures of molecules and cell populations to ecological guilds and social group",
+   "score": 65,
+   "score_reason": "涉及随机网络与多组分气体，适合计算社会科学研究者关注"
   },
   {
    "id": "cc7f6bc7255c6514",
-   "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "title": "NormGenesis-Evo：多智能体社会模拟能否帮助智能体学会根据情境调整对话内容？",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -153,11 +185,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.44300",
-   "summary": "arXiv:2612.44300v1 Announce Type: new Abstract: A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiabl"
+   "summary": "arXiv:2612.44300v1  \n类型：新研究  \n摘要：一个具备社交能力的对话系统必须记住双方协商达成的共识（即“预期”），同时避免将这些共识过度泛化（即不适用于所有人或所有场景）。我们通过实验来验证这一系统的有效性。",
+   "title_orig": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "summary_orig": "arXiv:2612.44300v1 Announce Type: new Abstract: A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiabl",
+   "score": 75,
+   "score_reason": "涉及多智能体社会模拟，具有实质研究价值和信息增量。"
   },
   {
    "id": "d6986113a12b1937",
-   "title": "SoK: Advances and Open Problems in Web Tracking",
+   "title": "SoK：网络跟踪技术的发展与未解决的问题",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -170,11 +206,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2506.14057",
-   "summary": "arXiv:2506.14057v3 Announce Type: replace-cross Abstract: Web tracking is a pervasive and opaque practice that enables personalized advertising, retargeting, and conversion tracking. Over time, it has"
+   "summary": "arXiv:2506.14057v3  \n公告类型：replace-cross  \n摘要：网络跟踪是一种普遍存在且不透明的行为，它使得个性化广告、再定向营销以及转化跟踪成为可能。随着时间的推移，这种行为的影响日益显著……",
+   "title_orig": "SoK: Advances and Open Problems in Web Tracking",
+   "summary_orig": "arXiv:2506.14057v3 Announce Type: replace-cross Abstract: Web tracking is a pervasive and opaque practice that enables personalized advertising, retargeting, and conversion tracking. Over time, it has",
+   "score": 25,
+   "score_reason": "与赛道关联性低，缺乏新数据和实质内容"
   },
   {
    "id": "eacbf868c805891a",
-   "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
+   "title": "当代理学习如何“成为你自己”时：对隐私泄露、身份冒用风险以及相关防护措施进行评估",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -187,11 +227,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2608.03700",
-   "summary": "arXiv:2608.03700v3 Announce Type: replace-cross Abstract: Persona skills distill personal interaction histories into portable and executable artifacts for downstream agents. While enabling flexible pe"
+   "summary": "arXiv:2608.03700v3  \n类型：replace-cross  \n摘要：个人技能（Persona skills）能够将个人互动历史转化为可移植且可执行的代码或工具，供后续使用的代理程序（agents）使用。这些工具使得灵活的人机交互成为可能……",
+   "title_orig": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
+   "summary_orig": "arXiv:2608.03700v3 Announce Type: replace-cross Abstract: Persona skills distill personal interaction histories into portable and executable artifacts for downstream agents. While enabling flexible pe",
+   "score": 70,
+   "score_reason": "涉及隐私泄露与代理人风险，相关性高且有新信息。"
   },
   {
    "id": "f0b1e4b25e9d0470",
-   "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+   "title": "AInur：一种无需使用基于代理的 large language models（LLMs）的行星尺度社会模拟系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -204,11 +248,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.42560",
-   "summary": "arXiv:2612.42560v1 Announce Type: cross Abstract: Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or e"
+   "summary": "arXiv:2612.42560v1  \n公告类型：跨学科研究  \n摘要：人工智能（AI）在推理和科学模拟方面取得了快速进展，但在对大规模人口危机进行建模时，仍难以避免数据失真或误差。",
+   "title_orig": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+   "summary_orig": "arXiv:2612.42560v1 Announce Type: cross Abstract: Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or e",
+   "score": 75,
+   "score_reason": "涉及社会模拟的前沿研究，具有较高的信息增量和共振面"
   },
   {
    "id": "fe057f52e31d9c6b",
-   "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+   "title": "联邦代理系统中的跨客户端技能破坏机制（Cross-Client Skill Poisoning in Federated Agent Systems）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -221,11 +269,15 @@
    "published_label": "2026-12-29 13:00",
    "ts": 1798520400,
    "url": "https://arxiv.org/abs/2612.26296",
-   "summary": "arXiv:2612.26296v2 Announce Type: replace-cross Abstract: Federated agents reuse knowledge across clients by exchanging semantic skill patches. This creates a trust boundary between client submissions"
+   "summary": "arXiv:2612.26296v2  \n类型：replace-cross  \n摘要：联邦代理通过交换语义技能片段（semantic skill patches）在各个客户端之间实现知识的复用。这种机制在客户端提交的成果之间建立了一种信任边界（trust boundary）。",
+   "title_orig": "Cross-Client Skill Poisoning in Federated Agent Systems",
+   "summary_orig": "arXiv:2612.26296v2 Announce Type: replace-cross Abstract: Federated agents reuse knowledge across clients by exchanging semantic skill patches. This creates a trust boundary between client submissions",
+   "score": 75,
+   "score_reason": "涉及联邦学习与智能体系统，具有较高的研究价值和应用潜力。"
   },
   {
    "id": "00a7e83a0033a638",
-   "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "title": "NormGenesis-Evo：多智能体社会模拟能否帮助智能体学会根据情境调整对话内容？",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -238,11 +290,15 @@
    "published_label": "2026-12-28 13:57",
    "ts": 1798437451,
    "url": "https://arxiv.org/abs/2612.44300v1",
-   "summary": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during"
+   "summary": "一个具备良好社交能力的对话系统必须记住双方协商达成的共识（即预期结果），但不得将这些共识过度泛化，使其适用于所有人或所有场景。我们验证了一个可被证伪的假设：在对话过程中，双方的观点或立场会逐渐趋于一致（即数值状态会逐渐趋同）。",
+   "title_orig": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "summary_orig": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during",
+   "score": 75,
+   "score_reason": "探讨多智能体社会模拟对对话适应的影响，具有实质研究价值和新见解。"
   },
   {
    "id": "dc8c1dbb97cb61e0",
-   "title": "EDSL：Allow Humanize survey messages to require Cloudflare Turnstile",
+   "title": "EDSL：允许将调查消息设置为需要通过 Cloudflare Turnstile 进行处理的格式（即这些消息必须经过 Cloudflare 的安全审核或转发机制才能被发送）。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -255,11 +311,15 @@
    "published_label": "2026-12-28 08:09",
    "ts": 1798416544,
    "url": "https://github.com/expectedparrot/edsl/commit/3eb5bab5f7c778434724c4a37e87fd82cbb30826",
-   "summary": "Allow Humanize survey messages to require Cloudflare Turnstile"
+   "summary": "允许将调查消息设置为“人性化”（即更易于阅读和理解的格式），但这需要启用 Cloudflare 的 Turnstile 服务。",
+   "title_orig": "EDSL：Allow Humanize survey messages to require Cloudflare Turnstile",
+   "summary_orig": "Allow Humanize survey messages to require Cloudflare Turnstile",
+   "score": 20,
+   "score_reason": "内容缺乏实质信息，与读者需求关联度低"
   },
   {
    "id": "51f40900e8869925",
-   "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+   "title": "在大型语言模型（LLM）的社会模拟中，协调行为的形成机制可以通过一种具有精确均衡解的博弈模型来解释。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -272,11 +332,15 @@
    "published_label": "2026-12-26 12:48",
    "ts": 1798260504,
    "url": "https://arxiv.org/abs/2612.42537v1",
-   "summary": "Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their unde"
+   "summary": "社会模拟常被用来研究在博弈论环境中许多相互作用个体的行为。在这些环境中，个体的行为受到游戏中所提供激励措施的影响。",
+   "title_orig": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+   "summary_orig": "Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their unde",
+   "score": 75,
+   "score_reason": "涉及社会模拟与博弈论，具有较高的学术价值和应用潜力。"
   },
   {
    "id": "9c4204fba563a9bd",
-   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "title": "RSI-Galaxy：一种适用于所有代理的进化型、可扩展且易于内部化的工具",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -289,11 +353,15 @@
    "published_label": "2026-12-25 02:21",
    "ts": 1798136519,
    "url": "https://arxiv.org/abs/2612.41368v1",
-   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex"
+   "summary": "在复杂的工具使用环境中，长期运行的大型语言模型（LLM）代理能否可靠地完成任务，关键取决于其所处的“环境支持系统”（agent harness）——该系统负责管理用户的输入提示、代理的规划过程、所使用的工具、代理的内存以及相关上下文信息。",
+   "title_orig": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "summary_orig": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex",
+   "score": 65,
+   "score_reason": "涉及长时程LLM代理的执行，相关性强且有实质内容"
   },
   {
    "id": "4b1293729e1002cc",
-   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "title": "SocietyFold：一种结合社会世界模型的自适应多尺度仿真技术",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -306,11 +374,15 @@
    "published_label": "2026-12-25 01:04",
    "ts": 1798131857,
    "url": "https://arxiv.org/abs/2612.41259v1",
-   "summary": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate soc"
+   "summary": "大型语言模型（LLM）是否必须对每个个体进行推理，才能准确模拟社会？我们发现，通过学习预测个体的行为，可以提高对集体行为的预测能力。",
+   "title_orig": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "summary_orig": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate soc",
+   "score": 75,
+   "score_reason": "涉及社会模拟的新方法，具有实质性信息增量和应用价值。"
   },
   {
    "id": "54f13500f239bd31",
-   "title": "System Prompt is not What You Need: Building Persona for Social Simulation",
+   "title": "System Prompt 并不是你所需要的工具：为社交模拟构建‘Persona’（即虚拟角色）",
    "source": "openreview-social-sim",
    "source_name": "OpenReview · 社会模拟投稿",
    "source_short": "OpenReview",
@@ -323,11 +395,15 @@
    "published_label": "2026-12-24 22:00",
    "ts": 1798120801,
    "url": "https://openreview.net/forum",
-   "summary": "A simulation of public opinion needs residents who hold recognizable combinations of views. We construct a persona through a sequence of first-person interview exchanges. The histories that a research"
+   "summary": "对公众舆论的模拟需要那些持有可识别观点组合的居民。我们通过一系列第一人称访谈来构建这些居民的“虚拟形象”（即他们的虚拟人格）。这些“虚拟形象”的背景故事（即他们的历史经历）是研究过程中不可或缺的一部分。",
+   "title_orig": "System Prompt is not What You Need: Building Persona for Social Simulation",
+   "summary_orig": "A simulation of public opinion needs residents who hold recognizable combinations of views. We construct a persona through a sequence of first-person interview exchanges. The histories that a research",
+   "score": 75,
+   "score_reason": "探讨社交模拟中的角色构建，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "0ef1b870e0a1fbe2",
-   "title": "NeMo User Sim v0.4.0",
+   "title": "NeMo 用户模拟器 v0.4.0",
    "source": "nvidia-user-simulation",
    "source_name": "NVIDIA · NeMo User Sim 与 Nemotron-Personas",
    "source_short": "NVIDIA",
@@ -340,11 +416,15 @@
    "published_label": "2026-12-23 11:21",
    "ts": 1797996062,
    "url": "https://github.com/NVIDIA-NeMo/UserSim/releases/tag/v0.4.0",
-   "summary": "Summary\n🎭 NeMo User Sim 0.4.0 (usersim 0.4.0) moves to Python 3.11+ and NeMo Data Designer 1.1, adds the Data Designer Slurm execution backend for large-scale horizontal sharding, introduces agentic u"
+   "summary": "**摘要**  \n🎭 NeMo User Sim 0.4.0（usersim 0.4.0）已升级至 Python 3.11 及更高版本，并采用了 NeMo Data Designer 1.1。该版本新增了用于大规模数据水平分片的 Slurm 执行后端，同时引入了“代理式”（agentic）数据处理机制。",
+   "title_orig": "NeMo User Sim v0.4.0",
+   "summary_orig": "Summary\n🎭 NeMo User Sim 0.4.0 (usersim 0.4.0) moves to Python 3.11+ and NeMo Data Designer 1.1, adds the Data Designer Slurm execution backend for large-scale horizontal sharding, introduces agentic u",
+   "score": 35,
+   "score_reason": "小版本更新，缺乏实质性新信息和应用价值"
   },
   {
    "id": "42dbc0ea4c83e716",
-   "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+   "title": "被“扁平化”还是被“漫画化”？——将大型语言模型（LLM）的社会模拟器建立在跨事件行为习惯的基础上",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -357,11 +437,15 @@
    "published_label": "2026-12-22 17:30",
    "ts": 1797931804,
    "url": "https://arxiv.org/abs/2612.36631v1",
-   "summary": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitu"
+   "summary": "LLM（法律硕士）社交模拟器被用来预测在线人群对谣言的反应。在真实的谣言传播事件中，持怀疑态度的评论比例可能会从较低水平迅速上升；这种上升往往是由某些人的习惯或行为所引发的。",
+   "title_orig": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+   "summary_orig": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitu",
+   "score": 75,
+   "score_reason": "探讨LLM社交模拟器在谣言事件中的应用，具有实质性和信息增量。"
   },
   {
    "id": "aefcf657f30dc824",
-   "title": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+   "title": "在硅样本处理过程中，避免与外观相关的反应以及减少反应的多样性：三种大型语言模型与日本大学生的对比研究",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -374,7 +458,11 @@
    "published_label": "2026-12-22 16:36",
    "ts": 1797928564,
    "url": "https://arxiv.org/abs/2612.36546v1",
-   "summary": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is u"
+   "summary": "大型语言模型（LLMs）被用作模拟调查受访者（即“硅基采样”工具）。然而，它们的回答往往倾向于符合社会普遍认可的价值观或标准，从而导致回答的多样性降低。",
+   "title_orig": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+   "summary_orig": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is u",
+   "score": 60,
+   "score_reason": "探讨LLM作为合成受访者的表现，具有一定的实质价值和信息增量。"
   }
  ]
 }

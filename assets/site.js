@@ -87,9 +87,19 @@
     });
   }
   var NOTE_UNRATED = "未评选：未经模型评分或摘要改写，摘要取自信源自身描述。";
+  var NOTE_ENRICHED = "中文标题与摘要由混元 MT-7B 翻译，注意力分由 gpt-4o-mini 给出，仅供参考。";
+
+  function pillHtml(score) {
+    if (score === null || score === undefined) {
+      return '<span class="inline-flex h-[18px] shrink-0 items-center gap-1 rounded-full px-2 text-[11px] font-medium leading-none bg-bg-muted text-ink-3"><span class="size-[5px] rounded-full bg-current" aria-hidden="true"></span>未评选</span>';
+    }
+    return '<span class="inline-flex h-[18px] shrink-0 items-center gap-1 rounded-full px-2 text-[11px] font-medium leading-none bg-accent/10 text-accent"><span class="size-[5px] rounded-full bg-current" aria-hidden="true"></span>评分 ' + esc(score) + "</span>";
+  }
 
   function cardHtml(it) {
     var link = root + "item/" + esc(it.id) + ".html";
+    var scored = it.score !== null && it.score !== undefined;
+    var orig = it.title_orig ? '<p class="mt-1 line-clamp-2 text-[13px] leading-[1.6] text-ink-4 [overflow-wrap:anywhere]">' + esc(it.title_orig) + "</p>" : "";
     return (
       '<li class="group/slot bleed touch:has-[a:active]:bg-bg-sunk/70 lg:mx-0 lg:px-0 lg:touch:has-[a:active]:bg-transparent ">' +
       '<div class="grid grid-cols-[minmax(0,1fr)] border-b border-line-soft py-3.5 group-last/slot:border-b-0 lg:grid-cols-[64px_22px_minmax(0,1fr)] lg:border-b-0 lg:py-0 lg:pb-3 lg:group-last/slot:pb-0">' +
@@ -102,8 +112,7 @@
       '<header class="grid min-h-[22px] grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-0.5 lg:grid-cols-[minmax(0,1.3fr)_auto_minmax(0,1fr)] text-[12.5px] leading-[18px] text-ink-4 lg:min-h-[18px] lg:gap-2">' +
       '<span class="flex min-w-0 items-center gap-1.5">' +
       '<span class="inline-flex min-w-0 max-w-full items-center gap-1.5 text-ink-4"><span class="min-w-0 [overflow-wrap:anywhere]">' + esc(it.source_name) + "</span></span>" +
-      '<span class="inline-flex shrink-0"><span class="inline-flex h-[18px] shrink-0 items-center gap-1 rounded-full px-2 text-[11px] font-medium leading-none bg-bg-muted text-ink-3">' +
-      '<span class="size-[5px] rounded-full bg-current" aria-hidden="true"></span>未评选</span></span>' +
+      '<span class="inline-flex shrink-0">' + pillHtml(it.score) + "</span>" +
       "</span>" +
       '<time dateTime="' + esc(it.published_at) + '" class="mono col-span-full row-start-2 whitespace-nowrap text-[12px] text-ink-2 lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:justify-self-center">' +
       '<span class="text-[11px] text-ink-4">发布 </span>' + esc(it.published_label) + "</time>" +
@@ -112,12 +121,13 @@
       '<div class="mt-1.5 flex items-center gap-3 lg:mt-2"><div class="min-w-0 flex-1">' +
       '<h3 class="line-clamp-2 text-[17px] font-[650] leading-[1.5] lg:line-clamp-none lg:leading-[1.55] text-ink">' +
       '<a class="after:absolute after:inset-0 after:content-[\'\']" href="' + link + '">' + esc(it.title) + "</a></h3>" +
+      orig +
       (it.summary
         ? '<p class="mt-1 whitespace-pre-line line-clamp-2 text-[14.5px] leading-[1.7] text-ink-3 lg:mt-2 lg:line-clamp-3 lg:text-[15px] lg:leading-[1.75]">' + esc(it.summary) + "</p>"
         : "") +
       "</div></div>" +
       '<footer class="mt-2 grid grid-cols-[minmax(0,1fr)_max-content] items-baseline gap-x-3 border-t border-line-soft pt-2 text-[13px] leading-[1.65] lg:mt-3 lg:gap-x-4 lg:pt-3 lg:leading-[1.75]">' +
-      '<p class="min-w-0 text-note [overflow-wrap:anywhere]">' + NOTE_UNRATED + "</p>" +
+      '<p class="min-w-0 text-note [overflow-wrap:anywhere]">' + (scored ? NOTE_ENRICHED : NOTE_UNRATED) + "</p>" +
       '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" class="relative z-10 ml-auto min-w-11 shrink-0 whitespace-nowrap rounded-mark text-right text-accent transition-colors before:absolute before:inset-x-0 before:-inset-y-1.5 hover:text-accent-ink hover:underline focus-visible:underline lg:before:-inset-y-[3px]">原文 <span aria-hidden="true">↗</span></a>' +
       "</footer></article></div></li>"
     );
@@ -211,7 +221,7 @@
       var hits = all.filter(function (it) {
         if (source && it.source !== source) return false;
         if (!tokens.length) return true;
-        var hay = (it.title + "\n" + it.summary + "\n" + it.source_name + "\n" + it.source_short).toLowerCase();
+        var hay = (it.title + "\n" + (it.title_orig || "") + "\n" + it.summary + "\n" + (it.summary_orig || "") + "\n" + it.source_name + "\n" + it.source_short).toLowerCase();
         return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
       });
       if (!hits.length) {
