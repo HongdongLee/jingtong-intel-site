@@ -676,7 +676,7 @@
   },
   {
    "id": "9152fa95039b7f0f",
-   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "title": "SocietyFold：一种结合社会世界模型的自适应多尺度仿真技术",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -689,11 +689,11 @@
    "published_label": "2026-12-25 13:00",
    "ts": 1798174800,
    "url": "https://arxiv.org/abs/2612.41259",
-   "summary": "arXiv:2612.41259v1 Announce Type: cross Abstract: Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.41259v1  \n类型：交叉研究（Cross Study）  \n摘要：大型语言模型（LLM）是否必须对每个个体进行推理，才能准确模拟社会？我们的研究发现，通过学习预测个体的行为，大型语言模型就能够实现这一目标。",
+   "title_orig": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "summary_orig": "arXiv:2612.41259v1 Announce Type: cross Abstract: Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions",
+   "score": 75,
+   "score_reason": "涉及社会模拟的新方法，具有实质性信息增量和相关性。"
   },
   {
    "id": "e6352efc76e18421",
@@ -713,8 +713,8 @@
    "summary": "arXiv:2612.40457v1 Announce Type: new Abstract: Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previousl",
    "title_orig": "",
    "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "score": 75,
+   "score_reason": "探讨LLM作为社交参与者的心理学，具有较高的学术价值和相关性。"
   },
   {
    "id": "9c4204fba563a9bd",
@@ -907,7 +907,7 @@
   },
   {
    "id": "8d803534b3738d53",
-   "title": "EDSL：Add request_response to the Humanize schema",
+   "title": "EDSL：将 `request_response` 添加到 `Humanize` 模式中。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -920,15 +920,15 @@
    "published_label": "2026-12-24 12:18",
    "ts": 1798085929,
    "url": "https://github.com/expectedparrot/edsl/commit/ee022ce1b4aba091f726770b026dae5f306e9caa",
-   "summary": "Add request_response to the Humanize schema",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "将 `request_response` 添加到 `Humanize` 模式中。",
+   "title_orig": "EDSL：Add request_response to the Humanize schema",
+   "summary_orig": "Add request_response to the Humanize schema",
+   "score": 30,
+   "score_reason": "内容较为简单，缺乏实质性信息和应用价值"
   },
   {
    "id": "91395879ff861256",
-   "title": "EDSL：Add row, column and cell labels to matrix questions",
+   "title": "EDSL：为矩阵式题目添加行标签、列标签和单元格标签",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -941,11 +941,11 @@
    "published_label": "2026-12-24 10:46",
    "ts": 1798080369,
    "url": "https://github.com/expectedparrot/edsl/commit/f3d842999b1f45f291cd272a0be5c0b5144b9685",
-   "summary": "Add row, column and cell labels to matrix questions",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "为矩阵题中的行、列和单元格添加标签。",
+   "title_orig": "EDSL：Add row, column and cell labels to matrix questions",
+   "summary_orig": "Add row, column and cell labels to matrix questions",
+   "score": 25,
+   "score_reason": "内容缺乏实质性信息，主要是功能更新，关联度低。"
   },
   {
    "id": "1444bb71ba741de3",
@@ -1096,7 +1096,7 @@
   },
   {
    "id": "c3abd51d7920a083",
-   "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+   "title": "HikmaProf：一种集成式生成式人工智能框架的设计与评估，用于自动化生成多模态教育内容",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1109,15 +1109,15 @@
    "published_label": "2026-12-23 13:00",
    "ts": 1798002000,
    "url": "https://arxiv.org/abs/2612.36904",
-   "summary": "arXiv:2612.36904v1 Announce Type: new Abstract: Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.36904v1  \n公告类型：新内容  \n摘要：将学术文档转化为适合课堂教学的材料仍然是一个劳动密集型过程，这一过程限制了个性化教育的可扩展性（即无法大规模推广个性化教育）。",
+   "title_orig": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+   "summary_orig": "arXiv:2612.36904v1 Announce Type: new Abstract: Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education.",
+   "score": 45,
+   "score_reason": "涉及生成式AI在教育内容生成中的应用，但缺乏具体数据和实质性进展。"
   },
   {
    "id": "f12e5ee43106df1c",
-   "title": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+   "title": "在硅样本分析中，避免与外观相关的反应以及减少反应的多样性：三种大型语言模型与日本大学生的对比研究",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1130,11 +1130,11 @@
    "published_label": "2026-12-23 13:00",
    "ts": 1798002000,
    "url": "https://arxiv.org/abs/2612.36546",
-   "summary": "arXiv:2612.36546v1 Announce Type: new Abstract: Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desir",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.36546v1  \n类型：新论文  \n摘要：大型语言模型（LLMs）已被用作合成调查受访者（即通过算法生成的“虚拟受访者”）。然而，这些模型的回答内容往往会偏向于社会上普遍认可或期望的方向。",
+   "title_orig": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+   "summary_orig": "arXiv:2612.36546v1 Announce Type: new Abstract: Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desir",
+   "score": 65,
+   "score_reason": "探讨LLM作为合成受访者的应用，具有一定的实质份量和信息增量。"
   },
   {
    "id": "739cff683e81310a",
@@ -1432,7 +1432,7 @@
   },
   {
    "id": "9c20064474f0b097",
-   "title": "Avatars as a Medium for Anonymized Sharing of Personal Testimonials. Perceived Authenticity, Empathy, and Prosocial Outcomes",
+   "title": "化身”作为一种用于匿名分享个人评价的媒介：人们对评价真实性的认知、同理心以及由此产生的积极社会效应",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1445,15 +1445,15 @@
    "published_label": "2026-12-22 13:00",
    "ts": 1797915600,
    "url": "https://arxiv.org/abs/2612.32594",
-   "summary": "arXiv:2612.32594v1 Announce Type: cross Abstract: We explored the potential of avatars as an anonymized mode of communication that combines naturalistic verbal and nonverbal expression with a protecti",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.32594v1  \n公告类型：跨学科研究  \n摘要：我们探讨了虚拟化身（avatar）作为一种匿名交流方式的潜力；这种交流方式结合了自然、真实的言语和非言语表达方式，同时还能保护用户的隐私。",
+   "title_orig": "Avatars as a Medium for Anonymized Sharing of Personal Testimonials. Perceived Authenticity, Empathy, and Prosocial Outcomes",
+   "summary_orig": "arXiv:2612.32594v1 Announce Type: cross Abstract: We explored the potential of avatars as an anonymized mode of communication that combines naturalistic verbal and nonverbal expression with a protecti",
+   "score": 65,
+   "score_reason": "探讨了虚拟形象在社交模拟中的应用，具有一定的实质价值和信息增量。"
   },
   {
    "id": "9d2ce3f4976ed0cd",
-   "title": "AnthroDial: Benchmarking LLM Anthropomorphism in Autonomous Social Interaction",
+   "title": "AnthroDial：在自主社交互动中评估大型语言模型（LLM）的拟人化能力",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1466,15 +1466,15 @@
    "published_label": "2026-12-22 13:00",
    "ts": 1797915600,
    "url": "https://arxiv.org/abs/2609.37853",
-   "summary": "arXiv:2609.37853v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly deployed as social agents, yet credible human-like interaction requires more than fluent responses or",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2609.37853v2  \n公告类型：替换  \n摘要：大型语言模型（LLMs）越来越多地被用作社交工具，但要想实现逼真、类似人类的交互体验，仅仅依靠流畅的回答是远远不够的……",
+   "title_orig": "AnthroDial: Benchmarking LLM Anthropomorphism in Autonomous Social Interaction",
+   "summary_orig": "arXiv:2609.37853v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly deployed as social agents, yet credible human-like interaction requires more than fluent responses or",
+   "score": 75,
+   "score_reason": "探讨LLM在人际互动中的应用，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "b57554bcfbb68ff7",
-   "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+   "title": "结合行为向量的插件：超越静态人物角色的、具有时间感知能力的个体模拟系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1487,15 +1487,15 @@
    "published_label": "2026-12-22 13:00",
    "ts": 1797915600,
    "url": "https://arxiv.org/abs/2612.32516",
-   "summary": "arXiv:2612.32516v1 Announce Type: cross Abstract: Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.32516v1  \n类型：跨学科研究  \n摘要：本文尝试通过使用“人物角色提示”（persona prompts）、计算机模拟（silicon sampling）、合成数据集以及访谈等方式，来预测人们对产品、优惠或信息的反应。",
+   "title_orig": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+   "summary_orig": "arXiv:2612.32516v1 Announce Type: cross Abstract: Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview",
+   "score": 70,
+   "score_reason": "涉及个体模拟与合成受访者，具有一定的实质内容和信息增量。"
   },
   {
    "id": "d2611ad545a00b22",
-   "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+   "title": "先尝试，再决定是否喜欢：在线评分能告诉用户哪些产品可能会让他们失望",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1508,15 +1508,15 @@
    "published_label": "2026-12-22 13:00",
    "ts": 1797915600,
    "url": "https://arxiv.org/abs/2612.33965",
-   "summary": "arXiv:2612.33965v1 Announce Type: cross Abstract: Online platforms collapse user evaluations into a single average rating that guides consumer choices, algorithmic rankings, and creator rewards. Yet m",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.33965v1  \n类型：交叉研究  \n摘要：在线平台将用户的评价汇总为单一的平均评分，这一评分影响着消费者的选择、算法的排名以及创作者的奖励机制。然而……",
+   "title_orig": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+   "summary_orig": "arXiv:2612.33965v1 Announce Type: cross Abstract: Online platforms collapse user evaluations into a single average rating that guides consumer choices, algorithmic rankings, and creator rewards. Yet m",
+   "score": 45,
+   "score_reason": "探讨在线评分对用户行为的影响，相关性较高，但缺乏新数据和实质性证据支持。"
   },
   {
    "id": "d81918058a704bb4",
-   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "title": "多智能体谈判：在大型语言模型（LLMs）中区分基于角色的社会偏见与激励机制",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1529,11 +1529,11 @@
    "published_label": "2026-12-22 13:00",
    "ts": 1797915600,
    "url": "https://arxiv.org/abs/2612.35473",
-   "summary": "arXiv:2612.35473v1 Announce Type: cross Abstract: Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., bias",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.35473v1  \n类型：交叉研究（Cross Study）  \n摘要：大型语言模型（LLM）越来越多地被用于模拟社交互动。然而，它们的行为可能会反映出某些社会偏见或先入之见（即，它们在处理社交信息时可能存在不公平或歧视性的倾向）。",
+   "title_orig": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "summary_orig": "arXiv:2612.35473v1 Announce Type: cross Abstract: Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., bias",
+   "score": 75,
+   "score_reason": "探讨LLM在社会模拟中的偏见，相关性强，信息增量明显。"
   },
   {
    "id": "e923345249745d56",
@@ -1553,12 +1553,12 @@
    "summary": "arXiv:2612.34998v1 Announce Type: new Abstract: When generative AI systems allow users to prompt the name of a well-known artist and instantly generate images in that artist's recognizable style, the",
    "title_orig": "",
    "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "score": 25,
+   "score_reason": "内容与赛道关联不强，缺乏实质信息和可用性"
   },
   {
    "id": "effa681ea5dc309b",
-   "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
+   "title": "再次询问大型语言模型（LLM），还是另找他人帮忙？”——大型语言模型的反复失败如何改变了人工审核的价值？",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1571,15 +1571,15 @@
    "published_label": "2026-12-22 13:00",
    "ts": 1797915600,
    "url": "https://arxiv.org/abs/2612.32959",
-   "summary": "arXiv:2612.32959v1 Announce Type: cross Abstract: When a large language model (LLM) gives a wrong answer, the usual fix is to ask it again. Self-consistency, voting and retries rest on repeated calls",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.32959v1  \n类型：交叉研究（Cross-Research）  \n摘要：当大型语言模型（LLM）给出错误答案时，通常的解决方法就是再次询问该模型。自洽性（self-consistency）、投票机制（voting）以及重试机制（retries）都依赖于对模型的多次调用。",
+   "title_orig": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
+   "summary_orig": "arXiv:2612.32959v1 Announce Type: cross Abstract: When a large language model (LLM) gives a wrong answer, the usual fix is to ask it again. Self-consistency, voting and retries rest on repeated calls",
+   "score": 45,
+   "score_reason": "探讨LLM失败对人类审核价值的影响，具一定实质份量，但缺乏新数据和具体应用。"
   },
   {
    "id": "f85e0d0ae888ce18",
-   "title": "EDSL：Add per-question file upload limits to the Humanize schema",
+   "title": "EDSL：为 Humanize 数据模型添加每个问题对应的文件上传限制",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -1592,15 +1592,15 @@
    "published_label": "2026-12-22 09:15",
    "ts": 1797902123,
    "url": "https://github.com/expectedparrot/edsl/commit/647112dfc813448a1299ff5390f09da9dd6d3df4",
-   "summary": "Add per-question file upload limits to the Humanize schema\nFile upload questions accept max_files, max_file_size_bytes and blocked_extensions.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "在 Humanize 数据模型中，为每个问题添加文件上传的限制  \n文件上传相关的问题会接受以下参数：max_files（允许上传的文件数量）、max_file_size_bytes（每个文件的最大大小，单位为字节）以及 blocked_extensions（被禁止上传的文件扩展名）。",
+   "title_orig": "EDSL：Add per-question file upload limits to the Humanize schema",
+   "summary_orig": "Add per-question file upload limits to the Humanize schema\nFile upload questions accept max_files, max_file_size_bytes and blocked_extensions.",
+   "score": 35,
+   "score_reason": "仅为小版本更新，缺乏新信息和广泛共鸣"
   },
   {
    "id": "b4f0c0b0d0ae9b84",
-   "title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+   "title": "一种用于评估大型语言模型的贝叶斯框架：这些语言模型被视作“合成参与者”（即由算法生成的、用于测试目的的虚拟用户）。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1613,11 +1613,11 @@
    "published_label": "2026-12-22 04:33",
    "ts": 1797885201,
    "url": "https://arxiv.org/abs/2612.35815v1",
-   "summary": "A central challenge in using large language models (LLMs) as synthetic participants is determining which inferences their responses can support. We introduce a general measurement framework that combi",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "在使用大型语言模型（LLMs）作为合成参与者时，一个核心挑战在于确定它们的回答能够支持哪些推论或结论。我们提出了一种通用的评估框架，该框架结合了多种评估方法，以便更全面地分析语言模型的表现。",
+   "title_orig": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+   "summary_orig": "A central challenge in using large language models (LLMs) as synthetic participants is determining which inferences their responses can support. We introduce a general measurement framework that combi",
+   "score": 75,
+   "score_reason": "提供了新的评估框架，相关性高，适合合成受访者研究"
   },
   {
    "id": "08583b5f6a8d0015",
@@ -1747,7 +1747,7 @@
   },
   {
    "id": "a2009bce17369f60",
-   "title": "Consensus via Generating Sets in Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony",
+   "title": "在变化的影响、偏见及部分同步性条件下，通过生成集合实现多智能体意见动态中的共识",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1760,15 +1760,15 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2612.29749",
-   "summary": "arXiv:2612.29749v1 Announce Type: cross Abstract: Consensus is a central property in multi-agent opinion dynamics, capturing whether a population converges to a common value through repeated interacti",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.29749v1  \n类型：交叉研究（Cross Study）  \n摘要：在多智能体意见动态（multi-agent opinion dynamics）中，“共识”（consensus）是一个核心概念，它反映了群体是否通过反复互动最终达成一个共同的观点或结论。",
+   "title_orig": "Consensus via Generating Sets in Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony",
+   "summary_orig": "arXiv:2612.29749v1 Announce Type: cross Abstract: Consensus is a central property in multi-agent opinion dynamics, capturing whether a population converges to a common value through repeated interacti",
+   "score": 75,
+   "score_reason": "涉及多智能体意见动态的共识问题，具有较高的学术价值和应用潜力。"
   },
   {
    "id": "b99d46e0bb6aa5f4",
-   "title": "What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies",
+   "title": "哪些类型的 LinkedIn 帖子会获得更多互动（点赞、评论等）？这取决于发布者本人、帖子内容，以及 B2B 公司内部的团队因素。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1781,15 +1781,15 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2612.30300",
-   "summary": "arXiv:2612.30300v1 Announce Type: new Abstract: Founders and marketers at business-to-business (B2B) companies often copy the format of popular LinkedIn posts, hoping for better results. But LinkedIn'",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.30300v1  \n类型：新论文  \n摘要：在企业对企业（B2B）公司的创始人及营销人员中，许多人会模仿 LinkedIn 上热门帖子的格式，期望因此获得更好的效果。然而，LinkedIn 的……",
+   "title_orig": "What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies",
+   "summary_orig": "arXiv:2612.30300v1 Announce Type: new Abstract: Founders and marketers at business-to-business (B2B) companies often copy the format of popular LinkedIn posts, hoping for better results. But LinkedIn'",
+   "score": 25,
+   "score_reason": "内容与赛道无关，缺乏实质信息和应用价值。"
   },
   {
    "id": "c36d3cf438ea42ba",
-   "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+   "title": "从用户未说出口的话中学习：通过内化用户的潜在想法来实现自我进化的辅助系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1802,15 +1802,15 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2612.30186",
-   "summary": "arXiv:2612.30186v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as interactive assistants, yet their ability to understand users remains limited by partial observabi",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.30186v1  \n类型：新论文  \n摘要：大型语言模型（LLMs）越来越多地被用作交互式助手，但它们理解用户的能力仍然受到某些限制（即用户的行为或意图只能被部分观察到）。",
+   "title_orig": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+   "summary_orig": "arXiv:2612.30186v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as interactive assistants, yet their ability to understand users remains limited by partial observabi",
+   "score": 65,
+   "score_reason": "探讨用户未表达的潜在思维，具有一定的理论和应用价值。"
   },
   {
    "id": "c7507d6743e7be63",
-   "title": "Multi-View Attention Fusion on Heterogeneous Hypergraph with Behavioral Profiling for Personalized Learning Resource Recommendation",
+   "title": "在异构超图上的多视图注意力融合技术：结合行为分析以实现个性化学习资源推荐",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1823,15 +1823,15 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2603.13310",
-   "summary": "arXiv:2603.13310v2 Announce Type: replace-cross Abstract: Many existing hypergraph-based recommendation approaches overlook the dynamic behavioral processes inherent in learning and often oversimplify",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2603.13310v2  \n类型：替换-交叉（Replace-Cross）  \n摘要：许多现有的基于超图的推荐系统方法忽视了学习过程中固有的动态行为特征，并且常常对这些特征进行过度简化。",
+   "title_orig": "Multi-View Attention Fusion on Heterogeneous Hypergraph with Behavioral Profiling for Personalized Learning Resource Recommendation",
+   "summary_orig": "arXiv:2603.13310v2 Announce Type: replace-cross Abstract: Many existing hypergraph-based recommendation approaches overlook the dynamic behavioral processes inherent in learning and often oversimplify",
+   "score": 65,
+   "score_reason": "涉及个性化学习资源推荐，符合赛道关注点，有一定的新信息和应用价值。"
   },
   {
    "id": "da6dee71fd1bb20a",
-   "title": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+   "title": "S2Bench：评估用于基于调查数据的社会模拟的大型语言模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1844,15 +1844,15 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2612.30427",
-   "summary": "arXiv:2612.30427v1 Announce Type: new Abstract: Social simulation driven by large language models (LLMs) enables controlled, repeatable experiments where real-world interventions would be too costly,",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.30427v1  \n类型：新论文  \n摘要：由大型语言模型（LLMs）驱动的社会模拟技术能够实现可控且可重复的实验；在现实世界中，进行此类实验的成本通常过高。",
+   "title_orig": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+   "summary_orig": "arXiv:2612.30427v1 Announce Type: new Abstract: Social simulation driven by large language models (LLMs) enables controlled, repeatable experiments where real-world interventions would be too costly,",
+   "score": 85,
+   "score_reason": "新模型评估方法，直接关联社会模拟领域，具备实质份量和信息增量。"
   },
   {
    "id": "ebdddb75ba163421",
-   "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+   "title": "CulturalSynth：弥合“WEIRD”差距，以实现更公平的跨文化观点预测",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1865,15 +1865,15 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2612.31127",
-   "summary": "arXiv:2612.31127v1 Announce Type: cross Abstract: As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.31127v1  \n类型：跨文化研究  \n摘要：随着大型语言模型成为全球性的基础设施，预测跨文化人群观点的分布对于实现公平的社会秩序至关重要。",
+   "title_orig": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+   "summary_orig": "arXiv:2612.31127v1 Announce Type: cross Abstract: As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social",
+   "score": 75,
+   "score_reason": "涉及跨文化意见预测，符合赛道关注，具备实质信息增量。"
   },
   {
    "id": "f4edb7d9a7963da7",
-   "title": "MUSE: Multi-Domain Chinese User Simulation via Self-Evolving Profiles and Rubric-Guided Alignment",
+   "title": "MUSE：通过自进化用户模型及评分标准引导的跨领域中文用户模拟",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1886,11 +1886,11 @@
    "published_label": "2026-12-21 13:00",
    "ts": 1797829200,
    "url": "https://arxiv.org/abs/2604.13828",
-   "summary": "arXiv:2604.13828v2 Announce Type: replace Abstract: User simulators are essential for the scalable training and evaluation of interactive AI systems. However, existing approaches often rely on shallow",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2604.13828v2  \n公告类型：替换  \n摘要：用户模拟器对于可扩展的交互式人工智能系统的训练和评估至关重要。然而，现有的方法通常依赖于较为简单的（即“浅层”的）模拟机制。",
+   "title_orig": "MUSE: Multi-Domain Chinese User Simulation via Self-Evolving Profiles and Rubric-Guided Alignment",
+   "summary_orig": "arXiv:2604.13828v2 Announce Type: replace Abstract: User simulators are essential for the scalable training and evaluation of interactive AI systems. However, existing approaches often rely on shallow",
+   "score": 70,
+   "score_reason": "涉及用户模拟的进展，相关性高且有实质内容。"
   },
   {
    "id": "6b9bfb0caca70c54",
@@ -1915,7 +1915,7 @@
   },
   {
    "id": "adbe641a77234a62",
-   "title": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+   "title": "S2Bench：评估用于基于调查数据的社会模拟的大型语言模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -1928,11 +1928,11 @@
    "published_label": "2026-12-18 18:06",
    "ts": 1797588371,
    "url": "https://arxiv.org/abs/2612.30427v1",
-   "summary": "Social simulation driven by large language models (LLMs) enables controlled, repeatable experiments where real-world interventions would be too costly, slow, or unethical. Existing survey-based benchm",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "由大型语言模型（LLMs）驱动的社会模拟技术，能够实现受控且可重复的实验。在现实世界中，某些干预措施的成本过高、耗时过长，或者不符合伦理规范；而借助这种模拟技术，就可以避免这些问题。现有的基于调查的实验方法（即传统的“实验室”实验方法）虽然也能提供数据，但在某些情况下可能无法完全模拟现实世界中的复杂情境。",
+   "title_orig": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+   "summary_orig": "Social simulation driven by large language models (LLMs) enables controlled, repeatable experiments where real-world interventions would be too costly, slow, or unethical. Existing survey-based benchm",
+   "score": 85,
+   "score_reason": "提供了新方法评估LLM在社会模拟中的应用，具有实质性和信息增量。"
   },
   {
    "id": "347518c37be3ba44",
@@ -1999,7 +1999,7 @@
   },
   {
    "id": "c27b1f91b210d4f5",
-   "title": "OranSim: Simulating Consumer Response to Social Media Campaigns Before Launch",
+   "title": "OranSim：在社交媒体活动发布前模拟消费者的反应",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2012,15 +2012,15 @@
    "published_label": "2026-12-18 13:00",
    "ts": 1797570000,
    "url": "https://arxiv.org/abs/2609.28388",
-   "summary": "arXiv:2609.28388v4 Announce Type: replace Abstract: Social simulation studies how individual behavior and social interaction produce collective outcomes. In social media marketing, campaign actions sh",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2609.28388v4  \n类型：替换  \n摘要：社会模拟研究个体行为与社会互动如何产生集体性结果。在社交媒体营销中，营销活动的实施方式会对传播效果产生重要影响。",
+   "title_orig": "OranSim: Simulating Consumer Response to Social Media Campaigns Before Launch",
+   "summary_orig": "arXiv:2609.28388v4 Announce Type: replace Abstract: Social simulation studies how individual behavior and social interaction produce collective outcomes. In social media marketing, campaign actions sh",
+   "score": 70,
+   "score_reason": "提供了新的模拟工具，相关性高，适合营销研究者使用。"
   },
   {
    "id": "dcad2963a2dd2d77",
-   "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "title": "通过语言模型，根据观察到的行为来推断用户的“Consilient Persona”特征（即用户的身份特征或行为模式），从而用于用户模拟。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2033,11 +2033,11 @@
    "published_label": "2026-12-18 03:39",
    "ts": 1797536368,
    "url": "https://arxiv.org/abs/2612.29581v1",
-   "summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A person",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "如今，语言模型被用来生成所谓的“硅样本”（silicon samples），这些样本是通过模拟用户来生成的。这些模拟用户是基于从用户的行为历史中提取出的简短文本描述（即“人物角色”或 personas）来创建的。",
+   "title_orig": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "summary_orig": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A person",
+   "score": 60,
+   "score_reason": "涉及用户模拟与行为历史，相关性较高，信息增量有限。"
   },
   {
    "id": "3e60e547c3cfb203",
@@ -2104,7 +2104,7 @@
   },
   {
    "id": "9e85a793efabae8f",
-   "title": "Let's Get Them All: Towards More Inclusive Marketing of Software Engineering Education",
+   "title": "让我们把所有人都包括进来：迈向更加包容的软件工程教育营销方式",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2117,15 +2117,15 @@
    "published_label": "2026-12-17 13:00",
    "ts": 1797483600,
    "url": "https://arxiv.org/abs/2612.25165",
-   "summary": "arXiv:2612.25165v1 Announce Type: new Abstract: To increase the representation of women and other underrepresented groups in the software industry, attention should be paid to how these groups are rec",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.25165v1  \n公告类型：新论文  \n摘要：为了提高女性及其他代表性不足群体在软件行业中的参与度，需要关注这些群体在行业中的地位及所面临的问题。",
+   "title_orig": "Let's Get Them All: Towards More Inclusive Marketing of Software Engineering Education",
+   "summary_orig": "arXiv:2612.25165v1 Announce Type: new Abstract: To increase the representation of women and other underrepresented groups in the software industry, attention should be paid to how these groups are rec",
+   "score": 25,
+   "score_reason": "与赛道关联性低，缺乏实质性数据和信息增量"
   },
   {
    "id": "add1d1768c1c7159",
-   "title": "TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale",
+   "title": "TaskNet：通过大规模的工人访谈来构建职业任务清单",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2138,15 +2138,15 @@
    "published_label": "2026-12-17 13:00",
    "ts": 1797483600,
    "url": "https://arxiv.org/abs/2612.25483",
-   "summary": "arXiv:2612.25483v1 Announce Type: new Abstract: Understanding how AI is reshaping work requires an accurate account of the tasks workers perform. Workers are often the first to see how their jobs are",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.25483v1  \n公告类型：新论文  \n摘要：要理解人工智能（AI）如何改变工作方式，就必须准确了解工人所执行的任务。工人往往是最早发现自己的工作受到AI影响的人。",
+   "title_orig": "TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale",
+   "summary_orig": "arXiv:2612.25483v1 Announce Type: new Abstract: Understanding how AI is reshaping work requires an accurate account of the tasks workers perform. Workers are often the first to see how their jobs are",
+   "score": 75,
+   "score_reason": "提供了关于AI与工作任务关系的新见解，具有较高的信息增量和共振面。"
   },
   {
    "id": "c035a7e7a711f358",
-   "title": "When Certainty Is an Artifact: Keyword Lexicon Blindness and the (Mis)Measurement of Rhetorical Stance",
+   "title": "当“确定性”本身成为一种人为构建的产物时：关键词词典的局限性，以及人们对修辞立场的错误测量（When Certainty Is an Artifact: The Limitations of Keyword Dictionaries and the Mismeasurement of Rhetorical Stances）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2159,15 +2159,15 @@
    "published_label": "2026-12-17 13:00",
    "ts": 1797483600,
    "url": "https://arxiv.org/abs/2606.26062",
-   "summary": "arXiv:2606.26062v2 Announce Type: replace Abstract: Can a statistically significant, large-effect-size finding in computational social science be entirely an artifact of the measurement instrument? We",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2606.26062v2  \n公告类型：替换  \n摘要：在计算社会科学中，一个具有统计学显著性且效应量较大的研究结果，是否完全可能是由测量工具本身造成的（即该结果并非真实反映了研究对象的实际特征）？我们对此进行了探讨。",
+   "title_orig": "When Certainty Is an Artifact: Keyword Lexicon Blindness and the (Mis)Measurement of Rhetorical Stance",
+   "summary_orig": "arXiv:2606.26062v2 Announce Type: replace Abstract: Can a statistically significant, large-effect-size finding in computational social science be entirely an artifact of the measurement instrument? We",
+   "score": 75,
+   "score_reason": "探讨测量工具对结果的影响，具有重要的理论和实践意义。"
   },
   {
    "id": "cdfdc21c11be776e",
-   "title": "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible",
+   "title": "沉默的缔造者”：基于用户提示的大型语言模型如何让少数群体及其所遭受的社会苦难变得“隐形”（即被忽视或不被关注）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2180,15 +2180,15 @@
    "published_label": "2026-12-17 13:00",
    "ts": 1797483600,
    "url": "https://arxiv.org/abs/2612.25166",
-   "summary": "arXiv:2612.25166v1 Announce Type: new Abstract: This study aimed to quantitatively examine whether and to what extent persona-prompted large language models (LLMs) can represent minority identities an",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.25166v1  \n类型：新研究  \n摘要：本研究旨在定量分析：在何种程度上，由用户提示驱动的大型语言模型（LLMs）能够准确表达少数群体的身份特征。",
+   "title_orig": "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible",
+   "summary_orig": "arXiv:2612.25166v1 Announce Type: new Abstract: This study aimed to quantitatively examine whether and to what extent persona-prompted large language models (LLMs) can represent minority identities an",
+   "score": 75,
+   "score_reason": "探讨LLMs对少数群体的影响，具有实质研究价值和信息增量。"
   },
   {
    "id": "d301bd5579fe3e62",
-   "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+   "title": "将“未说出口的内容”内化：在语音语言模型中利用测试时的自我优化机制来实现隐式响应控制",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2201,15 +2201,15 @@
    "published_label": "2026-12-17 13:00",
    "ts": 1797483600,
    "url": "https://arxiv.org/abs/2612.25816",
-   "summary": "arXiv:2612.25816v1 Announce Type: new Abstract: In a long spoken conversation, the right reply often depends on a state the user never restates. Their emotion drifts, a calm voice turns pressed, or a",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.25816v1  \n类型：新论文  \n摘要：在一段长时间的对话中，正确的回答往往取决于用户未曾再次提及的某些信息或情境。用户的情绪可能会发生变化（例如从平静变得紧张），或者他们的说话方式（如语速、语调等）也会发生变化……",
+   "title_orig": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+   "summary_orig": "arXiv:2612.25816v1 Announce Type: new Abstract: In a long spoken conversation, the right reply often depends on a state the user never restates. Their emotion drifts, a calm voice turns pressed, or a",
+   "score": 25,
+   "score_reason": "与模拟领域关联不大，缺乏实质性信息增量"
   },
   {
    "id": "ff1a6fea43370dc7",
-   "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+   "title": "ARAG：一种基于代理检索与增强生成技术的个性化推荐系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2222,11 +2222,11 @@
    "published_label": "2026-12-17 13:00",
    "ts": 1797483600,
    "url": "https://arxiv.org/abs/2506.21931",
-   "summary": "arXiv:2506.21931v3 Announce Type: replace-cross Abstract: Retrieval-Augmented Generation (RAG) can improve recommendation by adding external context to large language model (LLM) prompts, but existing",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2506.21931v3  \n类型：替换型（replace-cross）  \n摘要：通过为大型语言模型（LLM）的提示添加外部上下文，检索增强生成技术（Retrieval-Augmented Generation, RAG）可以提升推荐系统的效果；然而，现有的相关研究还存在一些局限性……",
+   "title_orig": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+   "summary_orig": "arXiv:2506.21931v3 Announce Type: replace-cross Abstract: Retrieval-Augmented Generation (RAG) can improve recommendation by adding external context to large language model (LLM) prompts, but existing",
+   "score": 45,
+   "score_reason": "涉及推荐系统的生成式智能体，具一定信息增量，但缺乏具体数据和应用示例。"
   },
   {
    "id": "4f1cd81aec461245",
@@ -2251,7 +2251,7 @@
   },
   {
    "id": "f08514af78d03b76",
-   "title": "EDSL：Add drawing questions to the ep skills",
+   "title": "EDSL：在电子学习技能（ep skills）的培训内容中添加绘图相关的问题。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -2264,11 +2264,11 @@
    "published_label": "2026-12-17 01:49",
    "ts": 1797443388,
    "url": "https://github.com/expectedparrot/edsl/commit/c4a61a2406fa527575f2242bd0de370a926cb7d9",
-   "summary": "Add drawing questions to the ep skills\nDocument QuestionDrawing in the survey reference and when to choose it,\nadd it to the Humanize schema table and its time limit exceptions, and\nnote that the assi",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "将绘图相关的问题添加到“ep skills”中；  \n在调查问卷中明确说明“绘图”题目的用途以及选择该题目的具体时机；  \n将这些信息添加到“Humanize”框架的表格中，并记录相关的时间限制及例外情况；  \n同时请注意：相关评估或评分标准也需要相应更新。",
+   "title_orig": "EDSL：Add drawing questions to the ep skills",
+   "summary_orig": "Add drawing questions to the ep skills\nDocument QuestionDrawing in the survey reference and when to choose it,\nadd it to the Humanize schema table and its time limit exceptions, and\nnote that the assi",
+   "score": 30,
+   "score_reason": "内容涉及更新，但缺乏实质性信息和数据支持，影响注意力价值。"
   },
   {
    "id": "0dd464de28a470c3",
@@ -2398,7 +2398,7 @@
   },
   {
    "id": "c4bab7c22b1c44ab",
-   "title": "Quantifying the Sources of Instability in LLM-Based Stance Analysis of Public Discourse",
+   "title": "量化基于大型语言模型（LLM）的公共话语立场分析中的不稳定因素",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2411,11 +2411,11 @@
    "published_label": "2026-12-16 13:00",
    "ts": 1797397200,
    "url": "https://arxiv.org/abs/2607.10846",
-   "summary": "arXiv:2607.10846v2 Announce Type: replace Abstract: Computational social science increasingly relies on automated preprocessing pipelines -- speaker diarization, ASR transcript cleaning, sentence segm",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2607.10846v2  \n公告类型：替换  \n摘要：计算社会科学越来越依赖于自动化预处理流程，例如说话者识别、自动语音识别（ASR）生成的转录文本的清洗，以及句子的分割等。",
+   "title_orig": "Quantifying the Sources of Instability in LLM-Based Stance Analysis of Public Discourse",
+   "summary_orig": "arXiv:2607.10846v2 Announce Type: replace Abstract: Computational social science increasingly relies on automated preprocessing pipelines -- speaker diarization, ASR transcript cleaning, sentence segm",
+   "score": 75,
+   "score_reason": "探讨LLM在公共话语分析中的不稳定性，具有实质性和信息增量。"
   },
   {
    "id": "4cd8cefbe4e988db",
@@ -2650,7 +2650,7 @@
   },
   {
    "id": "a176edc6b0592e63",
-   "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+   "title": "参数化人类模型：一种基于心理学原理的人类性格模型，用于大型语言模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2663,15 +2663,15 @@
    "published_label": "2026-12-15 13:00",
    "ts": 1797310800,
    "url": "https://arxiv.org/abs/2612.19303",
-   "summary": "arXiv:2612.19303v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.19303v1  \n公告类型：跨学科研究  \n摘要：大型语言模型（LLMs）越来越多地被用于模拟人类行为——无论是作为社会科学研究中的参与者，还是游戏中的角色，或是用于各种训练任务。",
+   "title_orig": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+   "summary_orig": "arXiv:2612.19303v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training",
+   "score": 70,
+   "score_reason": "涉及心理模型与LLM，相关性高，信息增量明显。"
   },
   {
    "id": "dad92bd3c7378f9b",
-   "title": "Do \"True\" and \"False\" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations",
+   "title": "True”和“False”加起来是否等于1？在大型语言模型（LLM）与代理之间的意见模拟中，互补性的一致性（Complement Consistency）问题",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2684,15 +2684,15 @@
    "published_label": "2026-12-15 13:00",
    "ts": 1797310800,
    "url": "https://arxiv.org/abs/2610.32874",
-   "summary": "arXiv:2610.32874v2 Announce Type: replace-cross Abstract: LLM-agent simulations of opinion dynamics treat the probability an agent reports for a claim as its state and read collective outcomes from th",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2610.32874v2  \n类型：替换-交叉（Replace-Cross）  \n摘要：在大语言模型（LLM）代理的模拟中，代理对某一观点或主张的“概率判断”被视为其“状态”；通过这些概率判断，可以推断出群体的集体反应或结果。",
+   "title_orig": "Do \"True\" and \"False\" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations",
+   "summary_orig": "arXiv:2610.32874v2 Announce Type: replace-cross Abstract: LLM-agent simulations of opinion dynamics treat the probability an agent reports for a claim as its state and read collective outcomes from th",
+   "score": 75,
+   "score_reason": "涉及LLM代理的意见动态模拟，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "b2d3dafa6fe246a0",
-   "title": "EDSL：Add QuestionDrawing for freehand sketches and named curves",
+   "title": "EDSL：为徒手绘图和命名曲线提供“添加问题”功能",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -2705,15 +2705,15 @@
    "published_label": "2026-12-15 11:03",
    "ts": 1797303784,
    "url": "https://github.com/expectedparrot/edsl/commit/e8967fed6aa11bca1c91e934912ed29c0c15c117",
-   "summary": "Add QuestionDrawing for freehand sketches and named curves",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加“QuestionDrawing”功能：用于手绘草图和绘制带有名称的曲线。",
+   "title_orig": "EDSL：Add QuestionDrawing for freehand sketches and named curves",
+   "summary_orig": "Add QuestionDrawing for freehand sketches and named curves",
+   "score": 20,
+   "score_reason": "内容与赛道无关，仅为功能更新，缺乏实质信息"
   },
   {
    "id": "ad1143eb8fe0a75b",
-   "title": "EDSL：Add side by side Humanize settings, docs and serialization example",
+   "title": "EDSL：将设置、文档以及序列化示例以并排的方式展示（即同时显示在用户界面中），从而提高用户体验的直观性。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -2726,15 +2726,15 @@
    "published_label": "2026-12-15 06:59",
    "ts": 1797289178,
    "url": "https://github.com/expectedparrot/edsl/commit/8cc51b18308f154ea43d607078e8858b24a240ec",
-   "summary": "Add side by side Humanize settings, docs and serialization example",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "将“Humanize settings”、“docs”以及“serialization example”并排显示。",
+   "title_orig": "EDSL：Add side by side Humanize settings, docs and serialization example",
+   "summary_orig": "Add side by side Humanize settings, docs and serialization example",
+   "score": 30,
+   "score_reason": "内容较为技术性，缺乏新信息和广泛共鸣"
   },
   {
    "id": "924d1a0bcf416f23",
-   "title": "A World-modelling Account of Long-term Theory of Mind in Humans and Machines",
+   "title": "一种基于世界建模的关于人类与机器长期心智理论的解释框架",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2747,15 +2747,15 @@
    "published_label": "2026-12-14 19:15",
    "ts": 1797246959,
    "url": "https://arxiv.org/abs/2612.22006v1",
-   "summary": "Social coordination depends on tracking what others learn about the world and about one another. How accumulated social experience supports accurate and efficient judgements about other minds remains",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "社会协调依赖于对他人所了解的世界以及彼此之间信息的追踪。累积起来的社会经验是如何帮助人们做出关于他人心理状态的准确且高效的判断的，这一点至今仍是一个未解之谜。",
+   "title_orig": "A World-modelling Account of Long-term Theory of Mind in Humans and Machines",
+   "summary_orig": "Social coordination depends on tracking what others learn about the world and about one another. How accumulated social experience supports accurate and efficient judgements about other minds remains",
+   "score": 75,
+   "score_reason": "探讨人类与机器的理论心智，具有重要的学术价值和应用潜力。"
   },
   {
    "id": "9364f2ae4bea6791",
-   "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+   "title": "HabitSim：一种用于用户模拟的、具备习惯识别能力的大型语言模型（LLM），应用于短视频推荐系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2768,11 +2768,11 @@
    "published_label": "2026-12-14 14:29",
    "ts": 1797229792,
    "url": "https://arxiv.org/abs/2612.21573v1",
-   "summary": "The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is es",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "大型语言模型（LLMs）的出现使得用户模拟成为一种很有前景的方法，可以用来评估推荐策略，而无需进行成本高昂的在线实验。在短视频推荐领域，这种方法尤其具有应用价值。",
+   "title_orig": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+   "summary_orig": "The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is es",
+   "score": 75,
+   "score_reason": "涉及用户模拟与推荐策略，符合赛道关注点，具实质信息增量。"
   },
   {
    "id": "06c7e3518081ada0",
@@ -2923,7 +2923,7 @@
   },
   {
    "id": "b3c42a8640beee11",
-   "title": "Behavioral Assurance for Socially Deployed AI Agents",
+   "title": "用于社会环境中部署的人工智能代理的行为保障机制",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2936,15 +2936,15 @@
    "published_label": "2026-12-14 13:00",
    "ts": 1797224400,
    "url": "https://arxiv.org/abs/2611.19564",
-   "summary": "arXiv:2611.19564v2 Announce Type: replace-cross Abstract: AI agents are increasingly deployed in socially consequential settings, yet existing evaluations provide limited assurance that they behave co",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.19564v2  \n公告类型：replace-cross  \n摘要：人工智能（AI）代理越来越多地被应用于具有社会影响的场景中，然而现有的评估方法无法充分保证这些代理的行为符合预期（即它们能够正确地处理这些场景中的各种情况）。",
+   "title_orig": "Behavioral Assurance for Socially Deployed AI Agents",
+   "summary_orig": "arXiv:2611.19564v2 Announce Type: replace-cross Abstract: AI agents are increasingly deployed in socially consequential settings, yet existing evaluations provide limited assurance that they behave co",
+   "score": 70,
+   "score_reason": "探讨社会部署AI代理的行为保障，具有实质性和信息增量。"
   },
   {
    "id": "d86041bdf660a5a4",
-   "title": "Mental Health Behavior Report",
+   "title": "《心理健康行为报告》",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2957,15 +2957,15 @@
    "published_label": "2026-12-14 13:00",
    "ts": 1797224400,
    "url": "https://arxiv.org/abs/2612.17403",
-   "summary": "arXiv:2612.17403v1 Announce Type: new Abstract: Transluce conducted an evaluation of how AI systems respond to users experiencing suicidal ideation, psychosis, and mania. We simulated over 50,000 mult",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.17403v1  \n公告类型：新研究  \n摘要：Transluce 对人工智能系统在用户出现自杀念头、精神病症状或躁狂症状时的反应进行了评估。我们模拟了超过 50,000 次用户与人工智能系统的交互场景。",
+   "title_orig": "Mental Health Behavior Report",
+   "summary_orig": "arXiv:2612.17403v1 Announce Type: new Abstract: Transluce conducted an evaluation of how AI systems respond to users experiencing suicidal ideation, psychosis, and mania. We simulated over 50,000 mult",
+   "score": 75,
+   "score_reason": "涉及AI与心理健康的模拟，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "df3fe5cf8ed1dbac",
-   "title": "Inverse Student Simulation for Validating Structured Student-State Representations",
+   "title": "用于验证结构化“学生-国家”关系模型的逆向学生模拟方法",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2978,15 +2978,15 @@
    "published_label": "2026-12-14 13:00",
    "ts": 1797224400,
    "url": "https://arxiv.org/abs/2612.17374",
-   "summary": "arXiv:2612.17374v1 Announce Type: new Abstract: Intelligent tutoring systems may make personalized decisions using student-state labels that appear accurate but are not grounded in individual behavior",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.17374v1  \n类型：新论文  \n摘要：智能辅导系统可能利用“学生状态标签”来做出个性化决策；这些标签看似准确，但实际上并未基于学生的真实行为（即这些标签并非基于学生的实际行为数据）。",
+   "title_orig": "Inverse Student Simulation for Validating Structured Student-State Representations",
+   "summary_orig": "arXiv:2612.17374v1 Announce Type: new Abstract: Intelligent tutoring systems may make personalized decisions using student-state labels that appear accurate but are not grounded in individual behavior",
+   "score": 75,
+   "score_reason": "涉及智能辅导系统的学生状态表示，具有实质性和信息增量。"
   },
   {
    "id": "e3940afdf89d6316",
-   "title": "Animarium: an open, reproducible pipeline for synthetic populations of Italian cities --- from ISTAT sources to open data",
+   "title": "Animarium：一个用于生成意大利城市合成人口数据的开放、可复现的工具平台——数据来源包括意大利国家统计研究所（ISTAT）的官方数据，以及公开可获取的数据。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -2999,15 +2999,15 @@
    "published_label": "2026-12-14 13:00",
    "ts": 1797224400,
    "url": "https://arxiv.org/abs/2612.17351",
-   "summary": "arXiv:2612.17351v1 Announce Type: cross Abstract: Local public decisions -- siting a service, targeting a campaign, assessing who is exposed to a hazard -- are taken at a geography that official stati",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.17351v1  \n类型：交叉研究（Cross Study）  \n摘要：地方公共决策（例如选择服务地点、确定宣传活动的目标人群、评估哪些人可能面临危险）通常是在特定的地理区域内做出的；这些决策往往由官方机构或相关政府部门负责制定。",
+   "title_orig": "Animarium: an open, reproducible pipeline for synthetic populations of Italian cities --- from ISTAT sources to open data",
+   "summary_orig": "arXiv:2612.17351v1 Announce Type: cross Abstract: Local public decisions -- siting a service, targeting a campaign, assessing who is exposed to a hazard -- are taken at a geography that official stati",
+   "score": 75,
+   "score_reason": "提供了合成受访者的开放管道，具有实质性和信息增量"
   },
   {
    "id": "f7f6b6865815981c",
-   "title": "The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs",
+   "title": "人格的幻觉：揭示大型语言模型（LLMs）中自我报告与行为之间的不一致性",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3020,11 +3020,11 @@
    "published_label": "2026-12-14 13:00",
    "ts": 1797224400,
    "url": "https://arxiv.org/abs/2509.03730",
-   "summary": "arXiv:2509.03730v3 Announce Type: replace-cross Abstract: Personality traits have long been used to summarize stable individual differences and are sometimes associated with human behavior. Recent adv",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2509.03730v3  \n类型：replace-cross  \n摘要：长期以来，人格特质被用来概括个体之间的稳定差异，并且有时被认为与人类行为有关。最近的研究进展……",
+   "title_orig": "The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs",
+   "summary_orig": "arXiv:2509.03730v3 Announce Type: replace-cross Abstract: Personality traits have long been used to summarize stable individual differences and are sometimes associated with human behavior. Recent adv",
+   "score": 75,
+   "score_reason": "探讨LLMs与人格特质的关系，具备实质性和信息增量，相关性强。"
   },
   {
    "id": "2ff7651fa6fe57d4",
@@ -3049,7 +3049,7 @@
   },
   {
    "id": "d64c7d03ee428096",
-   "title": "EDSL：Add interactive shared-state explorer with survey replay and parallel examples",
+   "title": "EDSL：一种具有交互式共享状态浏览功能、调查结果回放功能以及并行示例功能的工具/平台。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -3062,15 +3062,15 @@
    "published_label": "2026-12-13 08:05",
    "ts": 1797120356,
    "url": "https://github.com/expectedparrot/edsl/commit/7487f40a93158246aaad6ecdb8247e38be91cf04",
-   "summary": "Add interactive shared-state explorer with survey replay and parallel examples",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加一个交互式的共享状态探索工具，该工具支持调查结果的回放功能，并能提供多个并行示例（即同时展示多个不同的处理或运行结果）。",
+   "title_orig": "EDSL：Add interactive shared-state explorer with survey replay and parallel examples",
+   "summary_orig": "Add interactive shared-state explorer with survey replay and parallel examples",
+   "score": 25,
+   "score_reason": "内容缺乏实质信息，未提供新数据或事实。"
   },
   {
    "id": "9706e251ee65178a",
-   "title": "TinyTroupe Release 0.9.0: GPT-6 Luna and improved action sampling",
+   "title": "TinyTroupe 发布了 0.9.0 版本：新增了 GPT-6 Luna 模型，并优化了动作采样（action sampling）功能。",
    "source": "microsoft-tinytroupe",
    "source_name": "Microsoft · TinyTroupe",
    "source_short": "TinyTroupe",
@@ -3083,15 +3083,15 @@
    "published_label": "2026-12-13 07:59",
    "ts": 1797119980,
    "url": "https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0",
-   "summary": "Release 0.9.0: GPT-6 Luna and improved action sampling\nHighlights\nGPT-6 Luna is now the default model for generation, evaluation, and analysis.\nAgent turns separate action proposals from sampled-choic",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "版本 0.9.0：GPT-6 Luna 与改进的动作采样机制  \n亮点：  \nGPT-6 Luna 现已成为用于生成、评估和分析内容的默认模型；该模型能够从采样得到的动作建议中选择具体的执行动作。",
+   "title_orig": "TinyTroupe Release 0.9.0: GPT-6 Luna and improved action sampling",
+   "summary_orig": "Release 0.9.0: GPT-6 Luna and improved action sampling\nHighlights\nGPT-6 Luna is now the default model for generation, evaluation, and analysis.\nAgent turns separate action proposals from sampled-choic",
+   "score": 35,
+   "score_reason": "更新内容较小，缺乏实质性新数据和应用价值。"
   },
   {
    "id": "e0797bcf03aaad26",
-   "title": "EDSL：Add per-interview option sampling, display audits and four-harness Harbor benchmarks",
+   "title": "EDSL：新增“按访谈次数进行抽样”的选项，同时支持审计功能的显示以及“四通道（four-harness）”类型的 Harbor 基准测试。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -3104,11 +3104,11 @@
    "published_label": "2026-12-13 03:07",
    "ts": 1797102421,
    "url": "https://github.com/expectedparrot/edsl/commit/c35e62e45f03ab76faa3d69e1777b80f7aa2b1aa",
-   "summary": "Add per-interview option sampling, display audits and four-harness Harbor benchmarks",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加“按访谈次数进行抽样”的选项；显示审计结果以及 Harbor 测试平台的各项性能指标（包括四个方面的测试结果）。",
+   "title_orig": "EDSL：Add per-interview option sampling, display audits and four-harness Harbor benchmarks",
+   "summary_orig": "Add per-interview option sampling, display audits and four-harness Harbor benchmarks",
+   "score": 35,
+   "score_reason": "内容更新较小，缺乏实质性信息增量和证据支持"
   },
   {
    "id": "0e99dd36bc7a5fc6",
@@ -3238,7 +3238,7 @@
   },
   {
    "id": "9e5b95b133283baa",
-   "title": "Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation",
+   "title": "通过外部匹配来个性化合成回答者：来自跨主题响应生成实验的证据",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3251,15 +3251,15 @@
    "published_label": "2026-12-11 13:00",
    "ts": 1796965200,
    "url": "https://arxiv.org/abs/2612.16281",
-   "summary": "arXiv:2612.16281v1 Announce Type: new Abstract: Can a person's views about public institutions help a language model generate answers about that person's life? Standard direct prompting places known a",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.16281v1  \n类型：新论文  \n摘要：一个人对公共机构的看法能否帮助语言模型生成与该人生活相关的信息？传统的直接提示方法通常使用已知的信息来引导语言模型的生成过程。",
+   "title_orig": "Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation",
+   "summary_orig": "arXiv:2612.16281v1 Announce Type: new Abstract: Can a person's views about public institutions help a language model generate answers about that person's life? Standard direct prompting places known a",
+   "score": 75,
+   "score_reason": "涉及合成受访者生成的新方法，具有实质性和信息增量。"
   },
   {
    "id": "ea97d94ecb2c56a5",
-   "title": "Learning Analytics and Student Success: A Framework for Identifying Engagement Profiles",
+   "title": "学习分析与学生成功：识别学生参与度特征的框架",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3272,11 +3272,11 @@
    "published_label": "2026-12-11 13:00",
    "ts": 1796965200,
    "url": "https://arxiv.org/abs/2612.15516",
-   "summary": "arXiv:2612.15516v1 Announce Type: new Abstract: Understanding student engagement in higher education requires more than tracking clicks or logins. This study presents a learning analytics framework th",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.15516v1  \n公告类型：新研究  \n摘要：要了解学生在高等教育中的参与度，仅仅跟踪他们的点击次数或登录记录是不够的。本研究提出了一个学习分析框架……",
+   "title_orig": "Learning Analytics and Student Success: A Framework for Identifying Engagement Profiles",
+   "summary_orig": "arXiv:2612.15516v1 Announce Type: new Abstract: Understanding student engagement in higher education requires more than tracking clicks or logins. This study presents a learning analytics framework th",
+   "score": 45,
+   "score_reason": "涉及学习分析框架，可能对教育模拟相关研究有参考价值，但信息增量有限。"
   },
   {
    "id": "e6a13541638eab54",
@@ -3406,7 +3406,7 @@
   },
   {
    "id": "9165b92c3465b676",
-   "title": "Gradient-based Graph Structure Optimisation for Research Networks",
+   "title": "基于梯度的图结构优化方法在研究网络中的应用",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3419,15 +3419,15 @@
    "published_label": "2026-12-10 13:00",
    "ts": 1796878800,
    "url": "https://arxiv.org/abs/2612.04368",
-   "summary": "arXiv:2612.04368v2 Announce Type: replace-cross Abstract: The discovery and spread of novel ideas through a population is a well-studied phenomenon in computer science, computational social science, m",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.04368v2  \n类型：replace-cross  \n摘要：在计算机科学、计算社会科学等领域中，新思想在人群中的传播现象已被广泛研究。",
+   "title_orig": "Gradient-based Graph Structure Optimisation for Research Networks",
+   "summary_orig": "arXiv:2612.04368v2 Announce Type: replace-cross Abstract: The discovery and spread of novel ideas through a population is a well-studied phenomenon in computer science, computational social science, m",
+   "score": 70,
+   "score_reason": "涉及研究网络优化，相关性高，信息增量明显。"
   },
   {
    "id": "fd5e8beffc010a5e",
-   "title": "AFSPP: Agent Framework for Shaping Preference and Personality with Large Language Models",
+   "title": "AFSPP：一种用于利用大型语言模型塑造用户偏好和人格的代理框架（Agent Framework for Shaping Preference and Personality with Large Language Models）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3440,11 +3440,11 @@
    "published_label": "2026-12-10 13:00",
    "ts": 1796878800,
    "url": "https://arxiv.org/abs/2401.02870",
-   "summary": "arXiv:2401.02870v2 Announce Type: replace Abstract: The evolution of Large Language Models (LLMs) introduced a new paradigm for investigating human behavior emulation. Recent research employs LLM Agen",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2401.02870v2  \n类型：替换  \n摘要：大型语言模型（LLMs）的发展为研究人类行为仿真提供了一种新的范式。最近的研究采用了基于 LLM 的代理模型（LLM Agents）来进行相关实验。",
+   "title_orig": "AFSPP: Agent Framework for Shaping Preference and Personality with Large Language Models",
+   "summary_orig": "arXiv:2401.02870v2 Announce Type: replace Abstract: The evolution of Large Language Models (LLMs) introduced a new paradigm for investigating human behavior emulation. Recent research employs LLM Agen",
+   "score": 65,
+   "score_reason": "涉及大型语言模型与人类行为模拟，具有一定的研究价值和相关性。"
   },
   {
    "id": "4bcacdc06dde21c5",
@@ -3511,7 +3511,7 @@
   },
   {
    "id": "a8b99f075d3cdc9d",
-   "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+   "title": "EvoUSR：一种能够自我进化的专家型教学系统，用于推荐系统中的低资源用户模拟场景",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3524,15 +3524,15 @@
    "published_label": "2026-12-09 13:00",
    "ts": 1796792400,
    "url": "https://arxiv.org/abs/2612.13269",
-   "summary": "arXiv:2612.13269v1 Announce Type: new Abstract: Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.13269v1  \n类型：新论文  \n摘要：模拟用户可以让网络平台在实际用户看到推荐系统更新之前先测试这些更新，但前提是模拟用户的选择必须与真实用户的选择一致。因为只有在这种情况下，模拟用户的参与才有意义（即他们的行为才能为平台提供有用的反馈）。",
+   "title_orig": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+   "summary_orig": "arXiv:2612.13269v1 Announce Type: new Abstract: Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled",
+   "score": 75,
+   "score_reason": "介绍了新模型EvoUSR，具有实际应用价值，相关性强。"
   },
   {
    "id": "e3beb4731a8b4a7f",
-   "title": "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+   "title": "超越可识别性：一个用于研究社交媒体图片中人类隐私敏感性的多维度数据集",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3545,15 +3545,15 @@
    "published_label": "2026-12-09 13:00",
    "ts": 1796792400,
    "url": "https://arxiv.org/abs/2612.12857",
-   "summary": "arXiv:2612.12857v1 Announce Type: new Abstract: As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they ca",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.12857v1  \n类型：新论文  \n摘要：随着以人工智能为导向的系统越来越多地被用于隐私风险评估和内容审核，一个关键问题在于：这些系统是否会导致新的隐私风险或数据滥用问题。",
+   "title_orig": "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+   "summary_orig": "arXiv:2612.12857v1 Announce Type: new Abstract: As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they ca",
+   "score": 65,
+   "score_reason": "涉及隐私敏感性数据，对社会模拟有实际应用价值"
   },
   {
    "id": "eed45ff8f7d8e7d1",
-   "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+   "title": "AI代理并非真正的‘代理’：关于AI任务委托中的信任责任与问责机制的研究议程",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3566,15 +3566,15 @@
    "published_label": "2026-12-09 13:00",
    "ts": 1796792400,
    "url": "https://arxiv.org/abs/2612.11930",
-   "summary": "arXiv:2612.11930v1 Announce Type: new Abstract: From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrus",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.11930v1  \n类型：新论文  \n摘要：从律师到房地产经纪人，从委托人到代理人，这种授权行为在人类社会中无处不在。长期以来，信托原则一直规范着各种委托关系。",
+   "title_orig": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+   "summary_orig": "arXiv:2612.11930v1 Announce Type: new Abstract: From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrus",
+   "score": 65,
+   "score_reason": "探讨AI代理的责任与问责，相关性强，适合社会模拟领域的研究者。"
   },
   {
    "id": "f71a5e368b79230a",
-   "title": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+   "title": "评估前沿大型语言模型中的多语言“马屁精”行为（即模型对权威或强势话语的过度顺从或谄媚行为）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3587,11 +3587,11 @@
    "published_label": "2026-12-09 13:00",
    "ts": 1796792400,
    "url": "https://arxiv.org/abs/2612.13262",
-   "summary": "arXiv:2612.13262v1 Announce Type: new Abstract: Evaluations of frontier LLMs for sycophancy have largely been conducted in English, leaving users in other languages vulnerable to risks that remain unm",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.13262v1  \n公告类型：新论文  \n摘要：目前对大型语言模型（LLMs）在“阿谀奉承”（即讨好他人）方面的能力的评估主要使用英语进行；因此，使用其他语言的用户面临着尚未被充分认识的风险。",
+   "title_orig": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+   "summary_orig": "arXiv:2612.13262v1 Announce Type: new Abstract: Evaluations of frontier LLMs for sycophancy have largely been conducted in English, leaving users in other languages vulnerable to risks that remain unm",
+   "score": 70,
+   "score_reason": "探讨多语言模型的偏见，具有实质性信息增量和共鸣价值。"
   },
   {
    "id": "66555173df7f75c8",
@@ -3889,7 +3889,7 @@
   },
   {
    "id": "9478cadcd106336c",
-   "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+   "title": "EdgeTal：一种用于保护隐私的人才发现系统（On-Device Agentic RAG）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3902,15 +3902,15 @@
    "published_label": "2026-12-08 13:00",
    "ts": 1796706000,
    "url": "https://arxiv.org/abs/2612.08013",
-   "summary": "arXiv:2612.08013v1 Announce Type: cross Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiab",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.08013v1  \n类型：公告  \n摘要：招聘人员越来越多地依赖基于云的 large language models（LLMs）来筛选候选人的简历，但在传输这些包含个人身份信息的简历时，存在数据安全风险。",
+   "title_orig": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+   "summary_orig": "arXiv:2612.08013v1 Announce Type: cross Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiab",
+   "score": 45,
+   "score_reason": "涉及隐私保护的招聘技术，相关性较高，但缺乏新数据和实质性进展。"
   },
   {
    "id": "986e6d2aa8a93746",
-   "title": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+   "title": "Mind2Dialogue：通过共享状态的用户模拟来训练具有人类意识的语言模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3923,15 +3923,15 @@
    "published_label": "2026-12-08 13:00",
    "ts": 1796706000,
    "url": "https://arxiv.org/abs/2609.15972",
-   "summary": "arXiv:2609.15972v3 Announce Type: replace Abstract: Language models that support people over time need to understand the beliefs, goals, and circumstances behind what users say. Training such human-aw",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2609.15972v3  \n公告类型：替换  \n摘要：随着时间的推移，那些能够辅助人类的语言模型需要理解用户话语背后的信念、目标以及具体情境。为了训练出这样的模型，研究人员需要……（原文此处内容不完整）",
+   "title_orig": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+   "summary_orig": "arXiv:2609.15972v3 Announce Type: replace Abstract: Language models that support people over time need to understand the beliefs, goals, and circumstances behind what users say. Training such human-aw",
+   "score": 75,
+   "score_reason": "涉及人机交互的模型训练，具有较高的实质价值和信息增量。"
   },
   {
    "id": "a0f40d1a096474b9",
-   "title": "Understanding: reframing automation and assurance",
+   "title": "理解：重新定义自动化与质量保证的概念",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3944,15 +3944,15 @@
    "published_label": "2026-12-08 13:00",
    "ts": 1796706000,
    "url": "https://arxiv.org/abs/2604.05662",
-   "summary": "arXiv:2604.05662v2 Announce Type: replace-cross Abstract: Safety and assurance cases risk becoming detached from the understanding needed for responsible engineering and governance decisions. More bro",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2604.05662v2  \n类型：replace-cross  \n摘要：安全与保障方面的考量（即“safety and assurance cases”）可能会与负责任的工程决策及治理决策所需的理解脱节。",
+   "title_orig": "Understanding: reframing automation and assurance",
+   "summary_orig": "arXiv:2604.05662v2 Announce Type: replace-cross Abstract: Safety and assurance cases risk becoming detached from the understanding needed for responsible engineering and governance decisions. More bro",
+   "score": 25,
+   "score_reason": "内容较为抽象，缺乏具体数据和直接应用价值。"
   },
   {
    "id": "ebb3b24da03f2275",
-   "title": "TACT: Tracking Asking Cost over Time for Personalized Clarification in Human-Robot Interaction",
+   "title": "TACT：在人机交互中，通过时间追踪提问成本以实现个性化问题解答",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3965,15 +3965,15 @@
    "published_label": "2026-12-08 13:00",
    "ts": 1796706000,
    "url": "https://arxiv.org/abs/2612.08063",
-   "summary": "arXiv:2612.08063v1 Announce Type: cross Abstract: Asking a user to clarify an ambiguous instruction costs the user attention, and this cost changes with the moment. The same question may be welcome on",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.08063v1  \n公告类型：跨领域研究  \n摘要：要求用户澄清模糊的指令会占用用户的注意力，而这种“成本”会随时间而变化。同样的问题，在不同的情境下可能会被视作有价值的（即受到用户的欢迎）。",
+   "title_orig": "TACT: Tracking Asking Cost over Time for Personalized Clarification in Human-Robot Interaction",
+   "summary_orig": "arXiv:2612.08063v1 Announce Type: cross Abstract: Asking a user to clarify an ambiguous instruction costs the user attention, and this cost changes with the moment. The same question may be welcome on",
+   "score": 65,
+   "score_reason": "探讨人机交互中的个性化澄清，相关性较高，具备一定的新颖性和实质内容。"
   },
   {
    "id": "f70091f57550b13d",
-   "title": "Optimizing LLM Personas for the Two-Agent Divergent Association Task",
+   "title": "针对双智能体分歧性协作任务，优化大型语言模型（LLM）的“角色设定”（Personas）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -3986,15 +3986,15 @@
    "published_label": "2026-12-08 13:00",
    "ts": 1796706000,
    "url": "https://arxiv.org/abs/2612.11008",
-   "summary": "arXiv:2612.11008v1 Announce Type: cross Abstract: Effective persona assignment in multi-agent LLMs remains unclear, especially for creativity tasks. We study this question using a two-agent setting fo",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.11008v1  \n类型：交叉研究（Cross Study）  \n摘要：在多智能体大型语言模型（Multi-Agent LLMs）中，如何有效地为智能体分配角色（即“人格”）仍然是一个未解决的问题，尤其是在涉及创造性任务的场景中。我们通过一个包含两个智能体的实验设置来研究这一问题。",
+   "title_orig": "Optimizing LLM Personas for the Two-Agent Divergent Association Task",
+   "summary_orig": "arXiv:2612.11008v1 Announce Type: cross Abstract: Effective persona assignment in multi-agent LLMs remains unclear, especially for creativity tasks. We study this question using a two-agent setting fo",
+   "score": 65,
+   "score_reason": "探讨多智能体LLM的人物分配，具有一定的研究价值和应用潜力。"
   },
   {
    "id": "f880da4af567c5c1",
-   "title": "CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators",
+   "title": "CustomerSim：多模态语言模型的基准测试与优化——作为零售用户模拟器的应用",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4007,11 +4007,11 @@
    "published_label": "2026-12-08 13:00",
    "ts": 1796706000,
    "url": "https://arxiv.org/abs/2605.08334",
-   "summary": "arXiv:2605.08334v3 Announce Type: replace Abstract: We present CustomerSim, a framework and benchmark for evaluating the ability of Multimodal Large Language Models (MLLMs) to simulate realistic, pers",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2605.08334v3  \n类型：替换  \n摘要：我们提出了 CustomerSim，这是一个用于评估多模态大型语言模型（MLLMs）模拟真实、个性化场景能力的框架和基准测试工具。",
+   "title_orig": "CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators",
+   "summary_orig": "arXiv:2605.08334v3 Announce Type: replace Abstract: We present CustomerSim, a framework and benchmark for evaluating the ability of Multimodal Large Language Models (MLLMs) to simulate realistic, pers",
+   "score": 75,
+   "score_reason": "提供了新的框架和基准，相关性强，适合读者应用"
   },
   {
    "id": "63ff456e61eaa544",
@@ -4057,7 +4057,7 @@
   },
   {
    "id": "90f3e182b64ac97e",
-   "title": "Interpretable Exercise Recommendation through Stochastic Control",
+   "title": "通过随机控制方法推荐可解释的练习任务",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4070,15 +4070,15 @@
    "published_label": "2026-12-07 13:00",
    "ts": 1796619600,
    "url": "https://arxiv.org/abs/2612.07250",
-   "summary": "arXiv:2612.07250v1 Announce Type: new Abstract: We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially obser",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.07250v1  \n类型：新论文  \n摘要：我们研究了在线学习平台上为学生提供个性化运动推荐的问题。我们提出了一个基于部分观测数据的框架（即仅使用部分学生数据来进行推荐）。",
+   "title_orig": "Interpretable Exercise Recommendation through Stochastic Control",
+   "summary_orig": "arXiv:2612.07250v1 Announce Type: new Abstract: We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially obser",
+   "score": 70,
+   "score_reason": "涉及个性化推荐，相关性高，适合读者关注"
   },
   {
    "id": "ca6cd6104da68678",
-   "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+   "title": "仅依靠表面相似性是不足以保证模拟逼真的；为了实现心理健康用户模拟的准确性，需要采用稳定的因素对齐方法（Stable Factor Alignment）。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4091,15 +4091,15 @@
    "published_label": "2026-12-07 13:00",
    "ts": 1796619600,
    "url": "https://arxiv.org/abs/2612.07594",
-   "summary": "arXiv:2612.07594v1 Announce Type: new Abstract: Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observe",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.07594v1  \n类型：新论文  \n摘要：心理健康服务用户的模拟需要生成合理的回应，这些回应应能反映用户之前的对话历史；然而，现有的咨询数据集通常只提供单一的观察结果（即用户的一次性对话记录）。",
+   "title_orig": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+   "summary_orig": "arXiv:2612.07594v1 Announce Type: new Abstract: Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observe",
+   "score": 75,
+   "score_reason": "探讨心理健康用户模拟的有效性，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "d35d31c7a7d61ef9",
-   "title": "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+   "title": "理解隐私研究中人类参与者与合成参与者之间的差异",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4112,11 +4112,11 @@
    "published_label": "2026-12-07 13:00",
    "ts": 1796619600,
    "url": "https://arxiv.org/abs/2612.06451",
-   "summary": "arXiv:2612.06451v2 Announce Type: replace Abstract: LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different for",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.06451v2  \n类型：替换  \n摘要：基于大型语言模型（LLM）的合成观众越来越多地被用作人类参与者的替代品或补充工具，但它们在不同场景下的“真实性”（即与真实观众的相似程度）仍存在争议。",
+   "title_orig": "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+   "summary_orig": "arXiv:2612.06451v2 Announce Type: replace Abstract: LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different for",
+   "score": 75,
+   "score_reason": "探讨合成受访者与人类参与者的差异，具有实质性研究价值和信息增量。"
   },
   {
    "id": "168688290502dd09",
@@ -4204,7 +4204,7 @@
   },
   {
    "id": "d8c97cc2bc76454d",
-   "title": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
+   "title": "Laal：一种基于因果关系的生成式智能体仿真架构",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4217,11 +4217,11 @@
    "published_label": "2026-12-04 06:45",
    "ts": 1796337953,
    "url": "https://arxiv.org/abs/2612.06607v1",
-   "summary": "We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "我们推出了 Laal，这是一种架构，它通过双向接口将经过验证的系统动力学（System Dynamics, SD）模型与大型语言模型（Large Language Model, LLM）的生成式代理相结合。Laal 正是这一架构的具体实现。",
+   "title_orig": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
+   "summary_orig": "We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of",
+   "score": 75,
+   "score_reason": "介绍了新架构，结合了系统动态模型与生成式智能体，具有较高的实质份量和信息增量。"
   },
   {
    "id": "831e3c3a29207bbc",
@@ -4246,7 +4246,7 @@
   },
   {
    "id": "e48b93970d994f90",
-   "title": "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+   "title": "理解隐私研究中人类参与者与合成参与者之间的差异",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4259,11 +4259,11 @@
    "published_label": "2026-12-04 03:22",
    "ts": 1796325770,
    "url": "https://arxiv.org/abs/2612.06451v1",
-   "summary": "LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different forms of evidence remains uncertain. We conduct a repli",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "基于法律硕士（LLM）技术的合成受众越来越多地被提议作为人类参与者的替代品或补充手段，但它们在不同类型证据中的“真实性”（即其能否准确反映人类行为或观点）仍然存在不确定性。我们进行了重复实验（repli experiment）以进一步验证这些合成受众的效果。",
+   "title_orig": "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+   "summary_orig": "LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different forms of evidence remains uncertain. We conduct a repli",
+   "score": 75,
+   "score_reason": "探讨合成受访者与人类参与者的差异，具有实质研究价值和信息增量。"
   },
   {
    "id": "173a715a1d8d6f46",
@@ -4351,7 +4351,7 @@
   },
   {
    "id": "95d3a520436d9fa0",
-   "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning",
+   "title": "通过纵向对话图谱学习技术，从社交媒体中的分层回复帖子中实现早期抑郁症的检测",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4364,15 +4364,15 @@
    "published_label": "2026-12-03 13:00",
    "ts": 1796274000,
    "url": "https://arxiv.org/abs/2612.03745",
-   "summary": "arXiv:2612.03745v1 Announce Type: cross Abstract: Individuals with depression may post social media content that reveals hints of their depressive states, offering opportunities for early detection an",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.03745v1  \n公告类型：跨学科研究  \n摘要：患有抑郁症的人可能会在社交媒体上发布一些内容，这些内容会暴露出他们抑郁状态的迹象，从而为早期发现抑郁症提供了机会。",
+   "title_orig": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning",
+   "summary_orig": "arXiv:2612.03745v1 Announce Type: cross Abstract: Individuals with depression may post social media content that reveals hints of their depressive states, offering opportunities for early detection an",
+   "score": 70,
+   "score_reason": "涉及社交媒体与抑郁症检测，相关性高且有新方法论"
   },
   {
    "id": "a71f594af994b60b",
-   "title": "A Four-Condition Account for Consent's Role in Personal Information Flows",
+   "title": "一个解释“同意”在个人信息流动中作用的四因素模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4385,15 +4385,15 @@
    "published_label": "2026-12-03 13:00",
    "ts": 1796274000,
    "url": "https://arxiv.org/abs/2612.03868",
-   "summary": "arXiv:2612.03868v1 Announce Type: new Abstract: Many privacy and data protection law regimes treat individual consent as a universal transmission principle, meaning that the main way to provide a lega",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.03868v1  \n公告类型：新论文  \n摘要：许多隐私和数据保护法律体系都将个人同意视为数据传输的基本原则，也就是说，确保数据传输合法性的主要方式就是获得个人的明确同意。",
+   "title_orig": "A Four-Condition Account for Consent's Role in Personal Information Flows",
+   "summary_orig": "arXiv:2612.03868v1 Announce Type: new Abstract: Many privacy and data protection law regimes treat individual consent as a universal transmission principle, meaning that the main way to provide a lega",
+   "score": 70,
+   "score_reason": "涉及隐私与数据保护法律，对读者有实质性信息增量和共鸣。"
   },
   {
    "id": "dbb85a7e3ce6f78c",
-   "title": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+   "title": "一种针对查询扩展行为（Query Fan-Out）的外部审计方法：在支持网络搜索的大型语言模型（LLM）API中，研究派生查询（Derived Queries）、数据来源（Sources）以及系统的可观测性（Observability）。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4406,15 +4406,15 @@
    "published_label": "2026-12-03 13:00",
    "ts": 1796274000,
    "url": "https://arxiv.org/abs/2612.03698",
-   "summary": "arXiv:2612.03698v1 Announce Type: cross Abstract: When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.03698v1  \n类型：交叉研究（Cross-Research）  \n摘要：当一个大型语言模型（LLM）通过网络搜索来回答问题时，它通常不会去搜索用户输入的内容；而是会自行决定是否需要进行搜索。",
+   "title_orig": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+   "summary_orig": "arXiv:2612.03698v1 Announce Type: cross Abstract: When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search",
+   "score": 45,
+   "score_reason": "涉及LLM和查询审计，相关性较高但信息增量有限"
   },
   {
    "id": "f6a8b6f9fa344a89",
-   "title": "How Selection Shapes Diversity in LLM Ecosystems",
+   "title": "选择机制如何影响大型语言模型（LLM）生态系统的多样性",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4427,11 +4427,11 @@
    "published_label": "2026-12-03 13:00",
    "ts": 1796274000,
    "url": "https://arxiv.org/abs/2612.03445",
-   "summary": "arXiv:2612.03445v2 Announce Type: replace Abstract: AI safety requires understanding not only individual LLM behavior but also the collective dynamics of LLM populations. These dynamics are shaped by",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.03445v2  \n公告类型：替换  \n摘要：人工智能的安全性不仅需要理解单个大型语言模型（LLM）的行为，还需要理解这些模型群体的整体动态。这些动态受到多种因素的影响……",
+   "title_orig": "How Selection Shapes Diversity in LLM Ecosystems",
+   "summary_orig": "arXiv:2612.03445v2 Announce Type: replace Abstract: AI safety requires understanding not only individual LLM behavior but also the collective dynamics of LLM populations. These dynamics are shaped by",
+   "score": 70,
+   "score_reason": "探讨LLM生态系统的多样性，对计算社会科学有实质贡献。"
   },
   {
    "id": "43353da7b086f8bb",
@@ -4519,7 +4519,7 @@
   },
   {
    "id": "a86688676e1cd0a1",
-   "title": "Superfluid: Local AI Server for Distributed LLM Inference",
+   "title": "超流体”：一种用于分布式大型语言模型（LLM）推理的本地人工智能服务器",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4532,15 +4532,15 @@
    "published_label": "2026-12-02 13:00",
    "ts": 1796187600,
    "url": "https://arxiv.org/abs/2611.17753",
-   "summary": "arXiv:2611.17753v2 Announce Type: replace-cross Abstract: Running large language models (LLMs) on local devices keeps data private, removes per-token cost, cuts network latency, and keeps working with",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.17753v2  \n类型：替换（replace-cross）  \n摘要：在本地设备上运行大型语言模型（LLMs）可以保护数据隐私、避免因处理每个文本单元（token）而产生的额外成本、降低网络延迟，并确保系统的正常运行。",
+   "title_orig": "Superfluid: Local AI Server for Distributed LLM Inference",
+   "summary_orig": "arXiv:2611.17753v2 Announce Type: replace-cross Abstract: Running large language models (LLMs) on local devices keeps data private, removes per-token cost, cuts network latency, and keeps working with",
+   "score": 40,
+   "score_reason": "涉及本赛道的本地AI服务器，但缺乏具体数据和新信息。"
   },
   {
    "id": "acd72986d90a0b30",
-   "title": "Uncovering Salience-Driven Dynamics in Consumer Confidence with Generative Social Simulation",
+   "title": "通过生成式社会模拟技术揭示消费者信心中由“显著性”（即信息的突出程度）驱动的动态变化",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4553,15 +4553,15 @@
    "published_label": "2026-12-02 13:00",
    "ts": 1796187600,
    "url": "https://arxiv.org/abs/2606.30395",
-   "summary": "arXiv:2606.30395v2 Announce Type: replace-cross Abstract: Consumer confidence is typically modeled as a persistent macroeconomic index, yet its movements arise from households interpreting economic in",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2606.30395v2  \n类型：替换-交叉（Replace-Cross）  \n摘要：消费者信心通常被视为一个持续的宏观经济指标，但其变化实际上源于家庭对经济形势的解读。",
+   "title_orig": "Uncovering Salience-Driven Dynamics in Consumer Confidence with Generative Social Simulation",
+   "summary_orig": "arXiv:2606.30395v2 Announce Type: replace-cross Abstract: Consumer confidence is typically modeled as a persistent macroeconomic index, yet its movements arise from households interpreting economic in",
+   "score": 70,
+   "score_reason": "探讨消费者信心的动态，涉及生成式社会模拟，相关性强。"
   },
   {
    "id": "fb930669a66dff66",
-   "title": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+   "title": "基于大型语言模型（LLM）的强大用户模拟技术：结合训练有素的潜在状态动态模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4574,15 +4574,15 @@
    "published_label": "2026-12-02 13:00",
    "ts": 1796187600,
    "url": "https://arxiv.org/abs/2612.02238",
-   "summary": "arXiv:2612.02238v1 Announce Type: cross Abstract: User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents). Recent work",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2612.02238v1  \n类型：交叉研究（Cross Study）  \n摘要：用于训练和评估基于大型语言模型（LLM）的对话式代理的用户模拟器，必须在“非策略性”（即面对全新的、未知的代理时）环境下表现出良好的性能。最近的相关研究……",
+   "title_orig": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+   "summary_orig": "arXiv:2612.02238v1 Announce Type: cross Abstract: User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents). Recent work",
+   "score": 75,
+   "score_reason": "涉及用户模拟与LLM，符合赛道需求，具备实质信息增量"
   },
   {
    "id": "c1eec6aaa2dda1eb",
-   "title": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+   "title": "基于大型语言模型（LLM）的强大用户模拟技术：结合训练有素的潜在状态动态模型",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4595,11 +4595,11 @@
    "published_label": "2026-12-02 01:11",
    "ts": 1796145100,
    "url": "https://arxiv.org/abs/2612.02238v1",
-   "summary": "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents). Recent work has argued that explicitly modeling user latent s",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "用于训练和评估基于大型语言模型（LLM）的对话式代理的用户模拟器，必须在“非策略性”（即面对全新的、未知的代理时）环境下表现出良好的性能。最近的研究指出，明确地对用户的潜在行为模式进行建模是提高这些模拟器性能的关键。",
+   "title_orig": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+   "summary_orig": "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents). Recent work has argued that explicitly modeling user latent s",
+   "score": 75,
+   "score_reason": "涉及用户模拟与LLM，符合赛道主题，具备实质性信息增量"
   },
   {
    "id": "4a5ac9ee4b57b780",
@@ -4750,7 +4750,7 @@
   },
   {
    "id": "92939b541faf3cb5",
-   "title": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+   "title": "协议并不等同于忠实度：将虚拟人物（VLM Personas）视为合成视觉受众进行审计",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4763,15 +4763,15 @@
    "published_label": "2026-12-01 13:00",
    "ts": 1796101200,
    "url": "https://arxiv.org/abs/2611.38245",
-   "summary": "arXiv:2611.38245v1 Announce Type: cross Abstract: Synthetic audiences, in which one vision-language model (VLM) answers many times as viewers described by short profiles, are proposed as stand-ins for",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.38245v1  \n类型：交叉研究（Cross-Research）  \n摘要：本文提出了一种“合成观众”模型：在这种模型中，一个视觉-语言模型（Visual-Linguistic Model, VLM）会根据观众提供的简短信息多次回答问题。这些“合成观众”被用作真实观众的替代品。",
+   "title_orig": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+   "summary_orig": "arXiv:2611.38245v1 Announce Type: cross Abstract: Synthetic audiences, in which one vision-language model (VLM) answers many times as viewers described by short profiles, are proposed as stand-ins for",
+   "score": 75,
+   "score_reason": "探讨合成受访者的审计，相关性高且具新颖性。"
   },
   {
    "id": "c6a72336b3c843b8",
-   "title": "Data Annotations as Pedagogical Hints: From Subjective Labels to Critical Thinking",
+   "title": "数据注释作为教学工具：从主观标签到批判性思维",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4784,15 +4784,15 @@
    "published_label": "2026-12-01 13:00",
    "ts": 1796101200,
    "url": "https://arxiv.org/abs/2607.20149",
-   "summary": "arXiv:2607.20149v3 Announce Type: replace Abstract: Machine learning courses often use pre-labelled datasets, hiding the subjectivity of human annotation. This produces an overly trusting view of data",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2607.20149v3  \n类型：替换  \n摘要：机器学习课程通常使用预先标注的数据集，这些数据集掩盖了人工标注过程中的主观性。这种做法会导致人们对数据产生过度的信任（即认为数据本身就具有很高的准确性和可靠性）。",
+   "title_orig": "Data Annotations as Pedagogical Hints: From Subjective Labels to Critical Thinking",
+   "summary_orig": "arXiv:2607.20149v3 Announce Type: replace Abstract: Machine learning courses often use pre-labelled datasets, hiding the subjectivity of human annotation. This produces an overly trusting view of data",
+   "score": 30,
+   "score_reason": "与赛道相关性低，缺乏新数据和实质性信息"
   },
   {
    "id": "fab9199680af8014",
-   "title": "Beyond Structural Realism: Demographic Homophily Calibration in LLM-Generated Social Networks",
+   "title": "超越结构现实主义：在大型语言模型（LLM）生成的社会网络中校准人口统计同质性",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4805,11 +4805,11 @@
    "published_label": "2026-12-01 13:00",
    "ts": 1796101200,
    "url": "https://arxiv.org/abs/2611.39265",
-   "summary": "arXiv:2611.39265v1 Announce Type: new Abstract: Large language models (LLMs) offer a flexible way to generate synthetic social networks when empirical network data are unavailable or difficult to acce",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.39265v1  \n类型：新论文  \n摘要：当缺乏实证网络数据或难以获取此类数据时，大型语言模型（LLMs）为生成合成社交网络提供了一种灵活的解决方案。",
+   "title_orig": "Beyond Structural Realism: Demographic Homophily Calibration in LLM-Generated Social Networks",
+   "summary_orig": "arXiv:2611.39265v1 Announce Type: new Abstract: Large language models (LLMs) offer a flexible way to generate synthetic social networks when empirical network data are unavailable or difficult to acce",
+   "score": 75,
+   "score_reason": "探讨合成社交网络的生成，符合赛道需求，具备实质信息增量。"
   },
   {
    "id": "0990440c36e26c1a",
@@ -4960,7 +4960,7 @@
   },
   {
    "id": "d68e3a590e401e15",
-   "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+   "title": "MultiVerse：一种可靠的工具使用基准测试方法，用于现实世界中的任务分配场景",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -4973,15 +4973,15 @@
    "published_label": "2026-11-30 13:00",
    "ts": 1796014800,
    "url": "https://arxiv.org/abs/2611.37957",
-   "summary": "arXiv:2611.37957v1 Announce Type: cross Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often inco",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.37957v1  \n类型：交叉研究（Cross-Research）  \n摘要：随着代理（agents）能力的提升，用户开始委托越来越复杂的任务，这些任务涉及在多个服务中依次调用各种工具（tool calls）。这类请求往往具有较高的复杂性（incoherent）。",
+   "title_orig": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+   "summary_orig": "arXiv:2611.37957v1 Announce Type: cross Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often inco",
+   "score": 70,
+   "score_reason": "涉及工具使用基准，适合合成受访者与计算社会科学研究者关注的任务委托问题"
   },
   {
    "id": "abbb8602b9f9f930",
-   "title": "The Social World Model Evaluation Gap",
+   "title": "社会世界模型评估差距”（The Social World Model Evaluation Gap）",
    "source": "openreview-social-sim",
    "source_name": "OpenReview · 社会模拟投稿",
    "source_short": "OpenReview",
@@ -4994,15 +4994,15 @@
    "published_label": "2026-11-29 13:01",
    "ts": 1795928506,
    "url": "https://openreview.net/forum",
-   "summary": "A negotiation assistant can reach a good deal without accurately predicting the other person's response. We ask whether evaluations of social world models test that prediction directly. We audit 113 w",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "谈判助理即使无法准确预测对方的反应，也能够达成良好的协议。我们想知道：对社会世界模型的评估是否能够直接验证这种预测能力？我们对 113 个模型进行了审查（或：我们对 113 个模型进行了分析/评估）。",
+   "title_orig": "The Social World Model Evaluation Gap",
+   "summary_orig": "A negotiation assistant can reach a good deal without accurately predicting the other person's response. We ask whether evaluations of social world models test that prediction directly. We audit 113 w",
+   "score": 75,
+   "score_reason": "探讨社会世界模型评估，涉及新方法和数据，相关性强，适合读者关注。"
   },
   {
    "id": "945b4e19cf0d823a",
-   "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+   "title": "用于真实干预的合成参与者：利用经过精细调优的大型语言模型（LLMs）来增强行为随机对照试验（RCTs）的局限性",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5015,15 +5015,15 @@
    "published_label": "2026-11-28 15:30",
    "ts": 1795851054,
    "url": "https://arxiv.org/abs/2611.38608v1",
-   "summary": "Large language models could help experimentalists anticipate how participants will respond to an intervention before a trial is run, and sharpen the trial's estimates afterward. We evaluate both uses",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "大型语言模型可以帮助实验人员在进行试验之前预测参与者对某种干预措施的反应，并在试验结束后优化试验结果的估计值。我们对这两种应用方式都进行了评估。",
+   "title_orig": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+   "summary_orig": "Large language models could help experimentalists anticipate how participants will respond to an intervention before a trial is run, and sharpen the trial's estimates afterward. We evaluate both uses",
+   "score": 85,
+   "score_reason": "探讨了LLM在行为RCT中的应用，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "d83299ba3dbdcff5",
-   "title": "EDSL：Add optional Markdown question labels and render matrices as tables",
+   "title": "EDSL：可以添加可选的 Markdown 问题标签，并将矩阵格式的数据渲染为表格。",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -5036,15 +5036,15 @@
    "published_label": "2026-11-26 20:07",
    "ts": 1795694838,
    "url": "https://github.com/expectedparrot/edsl/commit/1b65154125ebb3cd31b08a0e46fac55a4923f725",
-   "summary": "Add optional Markdown question labels and render matrices as tables",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "可以添加可选的 Markdown 问题标签，并将矩阵显示为表格。",
+   "title_orig": "EDSL：Add optional Markdown question labels and render matrices as tables",
+   "summary_orig": "Add optional Markdown question labels and render matrices as tables",
+   "score": 30,
+   "score_reason": "更新内容较小，主要是功能改进，信息增量有限。"
   },
   {
    "id": "b43861580399b9a3",
-   "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+   "title": "超越“Persona Prompting”技术：基于潜在条件（Latent-Conditioning）的语言模型——作为具有心理测量学有效性的合成回答系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5057,11 +5057,11 @@
    "published_label": "2026-11-26 18:42",
    "ts": 1795689765,
    "url": "https://arxiv.org/abs/2611.35882v1",
-   "summary": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a mod",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "大型语言模型被视作“硅基样本”（即由计算机生成的虚拟回答者），它们可以在调查和心理测量研究中替代真实的人类参与者。现有的方法大多依赖于特定的提示或指令来引导这些语言模型生成相应的回答。",
+   "title_orig": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+   "summary_orig": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a mod",
+   "score": 75,
+   "score_reason": "探讨合成受访者在心理测量中的应用，具有实质性信息增量和共鸣价值。"
   },
   {
    "id": "2b63e875b064e296",
@@ -5149,7 +5149,7 @@
   },
   {
    "id": "90b09124ca17f9ac",
-   "title": "Curated Collaborative AI Edge with Network Data Analytics for B5G/6G Radio Access Networks",
+   "title": "专为 B5G/6G 无线接入网络设计的、基于网络数据分析的协作式 AI 边缘计算解决方案",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5162,15 +5162,15 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2507.01994",
-   "summary": "arXiv:2507.01994v2 Announce Type: replace-cross Abstract: Despite advancements, Radio Access Networks (RAN) still account for over 50\\% of the total power consumption in 5G networks. Existing RAN spli",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2507.01994v2  \n类型：替换（replace）  \n摘要：尽管技术取得了进步，但在5G网络中，无线接入网络（Radio Access Networks, RAN）仍占总功耗的50%以上。现有的无线接入网络架构存在一些问题（如能量浪费等），因此需要对其进行改进。",
+   "title_orig": "Curated Collaborative AI Edge with Network Data Analytics for B5G/6G Radio Access Networks",
+   "summary_orig": "arXiv:2507.01994v2 Announce Type: replace-cross Abstract: Despite advancements, Radio Access Networks (RAN) still account for over 50\\% of the total power consumption in 5G networks. Existing RAN spli",
+   "score": 45,
+   "score_reason": "涉及5G网络的能耗问题，相关性较高，但缺乏新数据和具体应用信息。"
   },
   {
    "id": "abd559c87c14b050",
-   "title": "Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",
+   "title": "学习的是平台本身，而非学习者本身：在教育推荐系统及大型语言模型（LLM）排名系统的离线评估中，如何合理安排评估步骤（即‘排序’）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5183,15 +5183,15 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2611.33240",
-   "summary": "arXiv:2611.33240v1 Announce Type: cross Abstract: Educational recommenders are usually compared offline, by how well they predict the next activity in logs of tutoring systems, learning applications a",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.33240v1  \n类型：交叉研究（Cross Study）  \n摘要：教育推荐系统通常通过比较它们在辅导系统或学习应用程序的日志中预测用户下一步行为的准确性来进行评估。",
+   "title_orig": "Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",
+   "summary_orig": "arXiv:2611.33240v1 Announce Type: cross Abstract: Educational recommenders are usually compared offline, by how well they predict the next activity in logs of tutoring systems, learning applications a",
+   "score": 45,
+   "score_reason": "涉及教育推荐系统的评估，相关性较低，信息增量不足。"
   },
   {
    "id": "bc79667195ae96ba",
-   "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+   "title": "PersonaFactory：利用合成人物资料库来增强用户提示的样式（Stylistic User Prompt Augmentation with Synthetic Persona Bank）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5204,15 +5204,15 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2611.34785",
-   "summary": "arXiv:2611.34785v1 Announce Type: new Abstract: Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to d",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.34785v1  \n类型：新论文  \n摘要：大型语言模型在人工智能（AI）开发过程中逐渐取代了人类角色，因为它们能够大规模生成用于训练的对话内容。",
+   "title_orig": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+   "summary_orig": "arXiv:2611.34785v1 Announce Type: new Abstract: Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to d",
+   "score": 65,
+   "score_reason": "涉及合成受访者与生成式智能体，具有一定的实质份量和信息增量。"
   },
   {
    "id": "c3c67af94b6870e4",
-   "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+   "title": "谁将“心智”归属于谁？在模拟的用户辅助对话中的“心智互惠理论",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5225,15 +5225,15 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2611.33327",
-   "summary": "arXiv:2611.33327v2 Announce Type: replace-cross Abstract: Users who attribute a mind to AI assistants are more prone to overreliance and emotional dependence. Yet how such attributions arise in conver",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.33327v2  \n类型：replace-cross  \n摘要：那些认为人工智能助手具有“思维能力”的用户更容易对其产生过度依赖和情感上的依附。然而，这种认知（即认为AI助手具有思维能力）究竟是如何形成的呢？",
+   "title_orig": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+   "summary_orig": "arXiv:2611.33327v2 Announce Type: replace-cross Abstract: Users who attribute a mind to AI assistants are more prone to overreliance and emotional dependence. Yet how such attributions arise in conver",
+   "score": 75,
+   "score_reason": "探讨用户与AI助手的心智归因，相关性强，具备实质研究价值。"
   },
   {
    "id": "cf1e902d79643ce0",
-   "title": "Inferential Privacy Leakage in Anonymized Conversational AI Logs",
+   "title": "在经过匿名处理的对话式人工智能日志中，推断隐私信息可能会被泄露",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5246,15 +5246,15 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2605.23820",
-   "summary": "arXiv:2605.23820v2 Announce Type: replace-cross Abstract: Conversations with ChatGPT have become a new kind of personal record: long, accumulated over months, and routinely touching health, work, fami",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2605.23820v2  \n类型：替换内容  \n摘要：与 ChatGPT 的对话已成为一种新的“个人记录”形式：这些对话内容较长，是经过数月积累而成的，且经常涉及健康、工作、家庭等方面的内容。",
+   "title_orig": "Inferential Privacy Leakage in Anonymized Conversational AI Logs",
+   "summary_orig": "arXiv:2605.23820v2 Announce Type: replace-cross Abstract: Conversations with ChatGPT have become a new kind of personal record: long, accumulated over months, and routinely touching health, work, fami",
+   "score": 75,
+   "score_reason": "涉及隐私泄露，相关性高，适合社会模拟领域研究者关注"
   },
   {
    "id": "d0301508d3afe669",
-   "title": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+   "title": "在平台信息过载的情况下的决策与支持机制：一项关于大学申请过程的生成式代理实验",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5267,15 +5267,15 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2611.34709",
-   "summary": "arXiv:2611.34709v1 Announce Type: new Abstract: People now make major personal decisions surrounded by far more online information than they can read, yet research says little about why information ov",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.34709v1  \n公告类型：新论文  \n摘要：如今，人们在做出重要个人决策时，面对的在线信息量远远超过了他们能够阅读的范围。然而，相关研究却很少探讨为什么这些在线信息会对人们的决策产生影响。",
+   "title_orig": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+   "summary_orig": "arXiv:2611.34709v1 Announce Type: new Abstract: People now make major personal decisions surrounded by far more online information than they can read, yet research says little about why information ov",
+   "score": 70,
+   "score_reason": "探讨信息过载对决策的影响，相关性强，适合读者关注。"
   },
   {
    "id": "f1fb7b14bf8a27e1",
-   "title": "Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes",
+   "title": "针对不同团队规模的、遵循策略的多智能体深度强化学习模型，其训练后策略的复制方法",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5288,11 +5288,11 @@
    "published_label": "2026-11-26 13:00",
    "ts": 1795669200,
    "url": "https://arxiv.org/abs/2611.34035",
-   "summary": "arXiv:2611.34035v1 Announce Type: new Abstract: Although multi-agent deep reinforcement learning enables coordinated behavior, aligning it with managerial intent remains difficult due to complex agent",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.34035v1  \n类型：新论文  \n摘要：尽管多智能体深度强化学习能够实现智能体之间的协同行为，但由于智能体之间的复杂性，将其行为与管理者的意图对齐仍然十分困难。",
+   "title_orig": "Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes",
+   "summary_orig": "arXiv:2611.34035v1 Announce Type: new Abstract: Although multi-agent deep reinforcement learning enables coordinated behavior, aligning it with managerial intent remains difficult due to complex agent",
+   "score": 75,
+   "score_reason": "涉及多智能体深度强化学习，具有实质性研究价值和应用潜力。"
   },
   {
    "id": "8b2ef9b8fa847738",
@@ -5380,7 +5380,7 @@
   },
   {
    "id": "ed9a4603ae60d1df",
-   "title": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+   "title": "在平台信息过载的情况下，决策与支持机制的研究：一项关于大学申请过程的生成式代理实验",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5393,11 +5393,11 @@
    "published_label": "2026-11-26 01:04",
    "ts": 1795626242,
    "url": "https://arxiv.org/abs/2611.34709v1",
-   "summary": "People now make major personal decisions surrounded by far more online information than they can read, yet research says little about why information overload affects some people more than others. We",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "如今，人们在做出重大个人决策时，面对的在线信息量远远超过了他们能够阅读的范围。然而，相关研究却很少探讨为什么信息过载会对某些人产生比其他人更严重的影响。",
+   "title_orig": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+   "summary_orig": "People now make major personal decisions surrounded by far more online information than they can read, yet research says little about why information overload affects some people more than others. We",
+   "score": 65,
+   "score_reason": "探讨信息过载对决策的影响，相关性强且有实验支持。"
   },
   {
    "id": "7738a5a0ef3959ca",
@@ -5422,7 +5422,7 @@
   },
   {
    "id": "9a8c63859bbd8cd2",
-   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+   "title": "迈向社会世界模型：新兴的故事与可互动的电影式虚拟世界",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5435,15 +5435,15 @@
    "published_label": "2026-11-26 00:01",
    "ts": 1795622473,
    "url": "https://arxiv.org/abs/2611.35062v2",
-   "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "我们设想这样的社会世界模型：它们能够维持持续发展、不断演变的虚拟社会；在这些虚拟社会中，自主运行的角色会积累经验、建立人际关系，并创作出人们可以观看的故事。",
+   "title_orig": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+   "summary_orig": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch",
+   "score": 45,
+   "score_reason": "探讨社会世界模型，涉及合成受访者和生成式智能体，具一定关注价值。"
   },
   {
    "id": "eaf3632268b5b2db",
-   "title": "EDSL：Add date and numerical range question types",
+   "title": "EDSL：新增日期填写题及数值范围选择题类型",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -5456,15 +5456,15 @@
    "published_label": "2026-11-25 22:22",
    "ts": 1795616523,
    "url": "https://github.com/expectedparrot/edsl/commit/54c661000339d6fbd6deb799f2950079ab8c90eb",
-   "summary": "Add date and numerical range question types",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加日期和数值范围类型的问题。",
+   "title_orig": "EDSL：Add date and numerical range question types",
+   "summary_orig": "Add date and numerical range question types",
+   "score": 25,
+   "score_reason": "仅为功能更新，缺乏实质信息和应用价值"
   },
   {
    "id": "dd85700045f2c547",
-   "title": "EDSL：Add checkbox matrix question type",
+   "title": "EDSL：添加复选框矩阵题类型（Add a checkbox matrix question type）",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -5477,15 +5477,15 @@
    "published_label": "2026-11-25 21:37",
    "ts": 1795613868,
    "url": "https://github.com/expectedparrot/edsl/commit/1e607a0d0e6a3e39acfb6f04bf2db07b7c6f3c15",
-   "summary": "Add checkbox matrix question type",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加复选框矩阵题类型",
+   "title_orig": "EDSL：Add checkbox matrix question type",
+   "summary_orig": "Add checkbox matrix question type",
+   "score": 20,
+   "score_reason": "仅为功能更新，缺乏实质信息和应用价值"
   },
   {
    "id": "da66add63040ab6c",
-   "title": "EDSL：Add checked question Stem interpolation",
+   "title": "EDSL：添加已标记问题的题干插值功能",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -5498,15 +5498,15 @@
    "published_label": "2026-11-25 20:47",
    "ts": 1795610869,
    "url": "https://github.com/expectedparrot/edsl/commit/96f64fcfe5c9acd8e2b9d7977ca080155e25190a",
-   "summary": "Add checked question Stem interpolation",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加已勾选的问题；进行题干（Stem）的插值处理。",
+   "title_orig": "EDSL：Add checked question Stem interpolation",
+   "summary_orig": "Add checked question Stem interpolation",
+   "score": 25,
+   "score_reason": "内容缺乏实质信息，未提供新数据或具体应用场景。"
   },
   {
    "id": "ac98c6b868751575",
-   "title": "Reliable User Simulation in Complex Multi-Step Workflows",
+   "title": "在复杂的多步骤工作流程中实现可靠的用户模拟",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5519,11 +5519,11 @@
    "published_label": "2026-11-25 17:22",
    "ts": 1795598577,
    "url": "https://arxiv.org/abs/2611.34044v1",
-   "summary": "LLM-based user simulators are increasingly used to evaluate conversational assistants. Yet, these simulators can drift from their assigned goals or fail to exhaustively explore all specified options,",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "基于 LLM（法律机器学习）的用户模拟器被越来越多地用于评估对话式辅助系统（即能够与用户进行自然语言交流的软件）。然而，这些模拟器有时会偏离其预设的目标，或者无法彻底探索所有指定的选项。",
+   "title_orig": "Reliable User Simulation in Complex Multi-Step Workflows",
+   "summary_orig": "LLM-based user simulators are increasingly used to evaluate conversational assistants. Yet, these simulators can drift from their assigned goals or fail to exhaustively explore all specified options,",
+   "score": 65,
+   "score_reason": "探讨了用户模拟器在复杂工作流程中的应用，具有一定的实质份量和信息增量。"
   },
   {
    "id": "034c084eb8d1a83a",
@@ -5716,7 +5716,7 @@
   },
   {
    "id": "9be7a3d2bdfb3ebf",
-   "title": "How Persona Conditioning Changes Open-Ended Task Execution: A Paired Evaluation of Behavioral Gains and Reliability Costs",
+   "title": "人格条件如何影响开放式任务的执行：对行为收益与可靠性成本的对比评估",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5729,15 +5729,15 @@
    "published_label": "2026-11-25 13:00",
    "ts": 1795582800,
    "url": "https://arxiv.org/abs/2611.31264",
-   "summary": "arXiv:2611.31264v1 Announce Type: new Abstract: Large language models (LLMs) are often prompted with role- or persona-based instructions, yet persona conditioning has mainly been evaluated through cha",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.31264v1  \n类型：新论文  \n摘要：大型语言模型（LLMs）通常会根据基于角色或人格的指令来进行训练；然而，关于这些模型在“人格条件化”（即模型如何根据不同人格特征进行行为调整）方面的研究，主要还是通过实验来评估的。",
+   "title_orig": "How Persona Conditioning Changes Open-Ended Task Execution: A Paired Evaluation of Behavioral Gains and Reliability Costs",
+   "summary_orig": "arXiv:2611.31264v1 Announce Type: new Abstract: Large language models (LLMs) are often prompted with role- or persona-based instructions, yet persona conditioning has mainly been evaluated through cha",
+   "score": 75,
+   "score_reason": "探讨了大语言模型中的角色条件化，具有实质性信息增量和相关性。"
   },
   {
    "id": "9edaa1e7ee4b1f7f",
-   "title": "Computational Social Linguistics for Telugu Cultural Preservation: Novel Algorithms for Chandassu Metrical Pattern Recognition",
+   "title": "计算社会语言学在泰卢固文化保护中的应用：用于识别昌达苏（Chandassu）诗歌韵律模式的新算法",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5750,15 +5750,15 @@
    "published_label": "2026-11-25 13:00",
    "ts": 1795582800,
    "url": "https://arxiv.org/abs/2510.01233",
-   "summary": "arXiv:2510.01233v4 Announce Type: replace Abstract: This research presents a computational social science approach to preserving Telugu Chandassu, the metrical poetry tradition representing centuries",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2510.01233v4  \n公告类型：替换  \n摘要：本研究采用计算社会科学的方法来保护泰卢固语的“Chandassu”——这是一种代表数个世纪以来诗歌传统的韵文形式。",
+   "title_orig": "Computational Social Linguistics for Telugu Cultural Preservation: Novel Algorithms for Chandassu Metrical Pattern Recognition",
+   "summary_orig": "arXiv:2510.01233v4 Announce Type: replace Abstract: This research presents a computational social science approach to preserving Telugu Chandassu, the metrical poetry tradition representing centuries",
+   "score": 75,
+   "score_reason": "涉及计算社会科学与文化保护，具有实质性和信息增量。"
   },
   {
    "id": "b101807fbf621bbc",
-   "title": "E2SIM: Long-Horizon Simulation of Everyday Human Behavior with Evolving States",
+   "title": "E2SIM：基于状态演变的日常人类行为长期模拟",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5771,15 +5771,15 @@
    "published_label": "2026-11-25 13:00",
    "ts": 1795582800,
    "url": "https://arxiv.org/abs/2611.31641",
-   "summary": "arXiv:2611.31641v1 Announce Type: cross Abstract: AI agents are increasingly expected to support users over long periods, across work, and daily life. This requires modeling not only who users are, bu",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.31641v1  \n类型：交叉研究（Cross-Research）  \n摘要：人们越来越期望人工智能（AI）代理能够在长时间内、在工作以及日常生活中为用户提供支持。这不仅需要了解用户的基本特征（即“用户是谁”），还需要对用户的行为模式进行建模……",
+   "title_orig": "E2SIM: Long-Horizon Simulation of Everyday Human Behavior with Evolving States",
+   "summary_orig": "arXiv:2611.31641v1 Announce Type: cross Abstract: AI agents are increasingly expected to support users over long periods, across work, and daily life. This requires modeling not only who users are, bu",
+   "score": 75,
+   "score_reason": "涉及长期人类行为模拟，符合赛道核心主题，具有实质信息增量。"
   },
   {
    "id": "b16ce95a8ebf09c1",
-   "title": "Gamification in the age of AI: surveying player perceptions of motivation, manipulation, and data protection",
+   "title": "人工智能时代下的游戏化：调查玩家对动机、操控手段及数据保护的看法",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5792,15 +5792,15 @@
    "published_label": "2026-11-25 13:00",
    "ts": 1795582800,
    "url": "https://arxiv.org/abs/2611.32464",
-   "summary": "arXiv:2611.32464v1 Announce Type: cross Abstract: Modern games and applications increasingly employ artificial intelligence (AI), user modeling, and gamification to influence user behavior, sustain en",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.32464v1  \n类型：交叉研究（Cross Study）  \n摘要：现代游戏和应用越来越多地使用人工智能（AI）、用户建模以及游戏化（gamification）技术来影响用户行为，并维持系统的持续运行（sustain the system’s operation）。",
+   "title_orig": "Gamification in the age of AI: surveying player perceptions of motivation, manipulation, and data protection",
+   "summary_orig": "arXiv:2611.32464v1 Announce Type: cross Abstract: Modern games and applications increasingly employ artificial intelligence (AI), user modeling, and gamification to influence user behavior, sustain en",
+   "score": 75,
+   "score_reason": "探讨AI与游戏化对用户行为的影响，具有实质性和信息增量。"
   },
   {
    "id": "e22ead61237b1675",
-   "title": "Framing the Narrative: Ideological Mimicry in Large Language Models",
+   "title": "构建叙事框架：大型语言模型中的意识形态模仿行为",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5813,15 +5813,15 @@
    "published_label": "2026-11-25 13:00",
    "ts": 1795582800,
    "url": "https://arxiv.org/abs/2609.38256",
-   "summary": "arXiv:2609.38256v3 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to answer questions about politically contentious issues, yet evaluations typically treat a",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2609.38256v3  \n公告类型：替换交叉（Replace-Cross）  \n摘要：大型语言模型（LLMs）越来越多地被用于回答有关政治争议性问题的内容，然而现有的评估方法通常对这些模型的表现进行简化处理（即忽略了模型在处理这类问题时的复杂性）。",
+   "title_orig": "Framing the Narrative: Ideological Mimicry in Large Language Models",
+   "summary_orig": "arXiv:2609.38256v3 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to answer questions about politically contentious issues, yet evaluations typically treat a",
+   "score": 65,
+   "score_reason": "探讨大型语言模型在政治问题中的应用，具有一定的实质份量和信息增量。"
   },
   {
    "id": "a168ef863989a311",
-   "title": "TinyTroupe：Add opt-in presentation pipelines and agent translation",
+   "title": "TinyTroupe：新增“选择式演示流程”（opt-in presentation pipelines）功能以及“代理翻译”（agent translation）服务",
    "source": "microsoft-tinytroupe",
    "source_name": "Microsoft · TinyTroupe",
    "source_short": "TinyTroupe",
@@ -5834,15 +5834,15 @@
    "published_label": "2026-11-25 07:21",
    "ts": 1795562475,
    "url": "https://github.com/microsoft/TinyTroupe/commit/c770f151b24a4e3a93ce7cc412b22fc9e8fc278c",
-   "summary": "Add opt-in presentation pipelines and agent translation\nAdd presentation-only filtering, translation, and truncation across live output, histories, widgets, and replay. Preserve original simulation da",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加“选择加入”（opt-in）功能的演示流程以及代理翻译功能；  \n为实时输出、历史记录、小工具（widgets）和回放功能提供仅针对演示内容的过滤、翻译和截断（truncation）功能；  \n同时保留原始的模拟数据（simulation data）。",
+   "title_orig": "TinyTroupe：Add opt-in presentation pipelines and agent translation",
+   "summary_orig": "Add opt-in presentation pipelines and agent translation\nAdd presentation-only filtering, translation, and truncation across live output, histories, widgets, and replay. Preserve original simulation da",
+   "score": 35,
+   "score_reason": "仅为小版本更新，缺乏实质性新信息"
   },
   {
    "id": "a4d8ea91799d1f28",
-   "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+   "title": "谁将“心智”归属于谁？在模拟的用户辅助对话中的“心智互惠理论",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5855,11 +5855,11 @@
    "published_label": "2026-11-25 03:16",
    "ts": 1795547794,
    "url": "https://arxiv.org/abs/2611.33327v1",
-   "summary": "When users assume that an AI chatbot has mental states, they are more likely to develop over-reliance, emotional dependence, and in extreme cases, psychological harm or self-harm. However, how these m",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "当用户认为人工智能聊天机器人具有“心理状态”时，他们就更容易对其产生过度依赖、情感上的依恋；在极端情况下，还可能导致心理伤害或自我伤害。然而，这些现象的具体机制（即“how these phenomena occur”）目前尚不明确。",
+   "title_orig": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+   "summary_orig": "When users assume that an AI chatbot has mental states, they are more likely to develop over-reliance, emotional dependence, and in extreme cases, psychological harm or self-harm. However, how these m",
+   "score": 75,
+   "score_reason": "探讨用户与AI互动中的心理影响，具有实质研究价值和共鸣。"
   },
   {
    "id": "1ccff05f737d9e69",
@@ -5947,7 +5947,7 @@
   },
   {
    "id": "343e6815910039b1",
-   "title": "S\\'anchez, Feij\\'oo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+   "title": "桑切斯（Sánchez）、费茹（Feijoo）还是阿巴斯卡尔（Abascal）？在大型语言模型（LLM）生成的“人物角色”阅读西班牙第29届全国大选三大主要政党领导人在X平台（可能是指某个社交媒体平台）上发布的帖子时，这些人物角色的发言者身份识别及其言论与这些政党领导人意识形态的一致性如何？",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -5960,9 +5960,9 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.29765",
-   "summary": "arXiv:2611.29765v2 Announce Type: replace-cross Abstract: Source cues are central to political communication, yet reception studies with large language model (LLM) personas as synthetic audiences have",
-   "title_orig": "",
-   "summary_orig": "",
+   "summary": "arXiv:2611.29765v2  \n公告类型：替换-交叉（Replace-Cross）  \n摘要：在政治传播中，信息来源（即“信号”）起着核心作用；然而，目前关于使用大型语言模型（LLM）生成的“虚拟受众”来进行传播效果研究的相关研究还非常有限。",
+   "title_orig": "S\\'anchez, Feij\\'oo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+   "summary_orig": "arXiv:2611.29765v2 Announce Type: replace-cross Abstract: Source cues are central to political communication, yet reception studies with large language model (LLM) personas as synthetic audiences have",
    "score": 75,
    "score_reason": "探讨LLM在政治传播中的应用，具有实质性信息增量和共鸣价值。"
   },
@@ -6094,7 +6094,7 @@
   },
   {
    "id": "90ec9ae010427839",
-   "title": "Feedback-Driven Prompt Refinement for Educational AI: Affective Trajectory Estimation and Bloom's Taxonomy Classification",
+   "title": "基于用户反馈的提示优化方法在教育人工智能中的应用：情感轨迹预测与布鲁姆分类法（Feedback-Driven Prompt Refinement for Educational AI: Affective Trajectory Estimation and Bloom’s Taxonomy Classification）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6107,15 +6107,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.28293",
-   "summary": "arXiv:2611.28293v1 Announce Type: cross Abstract: Contribution: This study has shown that a shared prompt-refinement procedure, guided by distinct affective and cognitive feedback signals, can improve",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.28293v1  \n公告类型：跨学科研究  \n摘要：  \n本研究表明，一种结合不同情感与认知反馈信号的共享提示优化流程（shared prompt-refinement procedure）能够显著提升研究效果/性能。",
+   "title_orig": "Feedback-Driven Prompt Refinement for Educational AI: Affective Trajectory Estimation and Bloom's Taxonomy Classification",
+   "summary_orig": "arXiv:2611.28293v1 Announce Type: cross Abstract: Contribution: This study has shown that a shared prompt-refinement procedure, guided by distinct affective and cognitive feedback signals, can improve",
+   "score": 65,
+   "score_reason": "涉及教育AI的反馈驱动优化，相关性高且有实质贡献。"
   },
   {
    "id": "b6969d054c3db66d",
-   "title": "Do Simulated Users Push Back Like Real Users? Correctness vs. Stance",
+   "title": "模拟用户会像真实用户一样表现出反抗或反对的态度吗？正确性（即模拟行为的准确性）与用户的立场（即他们的行为动机）之间的关系。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6128,15 +6128,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.28024",
-   "summary": "arXiv:2611.28024v1 Announce Type: cross Abstract: LLM-simulated users stand in for people in multi-turn evaluations, on the assumption that they react to what the assistant says. We test this for push",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.28024v1  \n类型：交叉评估（Cross Evaluation）  \n摘要：在多轮评估中，我们使用由大型语言模型（LLM）模拟生成的用户来代替真实用户；这些模拟用户会按照预设的规则对助手的回答做出反应。我们对这种做法进行了测试。",
+   "title_orig": "Do Simulated Users Push Back Like Real Users? Correctness vs. Stance",
+   "summary_orig": "arXiv:2611.28024v1 Announce Type: cross Abstract: LLM-simulated users stand in for people in multi-turn evaluations, on the assumption that they react to what the assistant says. We test this for push",
+   "score": 75,
+   "score_reason": "探讨合成用户与真实用户的反应，具有实质性研究价值和信息增量。"
   },
   {
    "id": "c1f290624c4fddb9",
-   "title": "Good human thinking populates AI's semantic blind spots",
+   "title": "人类优秀的思维能力填补了人工智能在语义理解方面的“盲点”（即人工智能无法理解或解释的某些内容）。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6149,15 +6149,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2610.17324",
-   "summary": "arXiv:2610.17324v3 Announce Type: replace-cross Abstract: AI-generated outputs tend to be more similar (homogenized) than human ideas. Does the human heterogeneity that extends beyond AI homogenizatio",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2610.17324v3  \n类型：替换-交叉（Replace-Cross）  \n摘要：人工智能生成的输出往往比人类的想法更加相似（即更加“同质化”）。那么，那些超越人工智能所导致的“同质化”现象的人类自身的多样性（即人类思维或行为的多样性）又该如何解释呢？",
+   "title_orig": "Good human thinking populates AI's semantic blind spots",
+   "summary_orig": "arXiv:2610.17324v3 Announce Type: replace-cross Abstract: AI-generated outputs tend to be more similar (homogenized) than human ideas. Does the human heterogeneity that extends beyond AI homogenizatio",
+   "score": 65,
+   "score_reason": "探讨人类思维对AI的影响，相关性较强，具备一定信息增量。"
   },
   {
    "id": "c6dca4c7d89bad89",
-   "title": "Social Interaction Breaks Replicate Independence in Controlled-Clone LLM Agents",
+   "title": "社交互动打破了在受控克隆式大型语言模型（LLM）代理中的‘复制独立性’现象",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6170,15 +6170,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.29581",
-   "summary": "arXiv:2611.29581v2 Announce Type: replace Abstract: Multi-agent LLM evaluations and social simulations create many agents from one model and treat them as independent replicates, even after the agents",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.29581v2  \n类型：替换  \n摘要：多智能体大型语言模型（Multi-agent LLM）的评估以及相关社会模拟实验通常会从一个模型中生成多个智能体，并将这些智能体视为独立的个体进行测试或分析——即使这些智能体实际上具有某种内在的关联或相互作用。",
+   "title_orig": "Social Interaction Breaks Replicate Independence in Controlled-Clone LLM Agents",
+   "summary_orig": "arXiv:2611.29581v2 Announce Type: replace Abstract: Multi-agent LLM evaluations and social simulations create many agents from one model and treat them as independent replicates, even after the agents",
+   "score": 75,
+   "score_reason": "探讨多智能体社交模拟，涉及新发现，相关性强，适合读者关注"
   },
   {
    "id": "d81093aa3999b8af",
-   "title": "Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL",
+   "title": "降低所有人的门槛：在具有同理心的强化学习（RL）系统中隐藏的、用于寻求自我认可的目标",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6191,15 +6191,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.30702",
-   "summary": "arXiv:2611.30702v2 Announce Type: replace-cross Abstract: When RL learns from the reactions of many users, the policy usually cannot see what each user wants. We ask what it learns from users who priv",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.30702v2  \n公告类型：replace-cross  \n摘要：当强化学习（RL）从众多用户的反应中学习时，该算法通常无法了解每个用户的真实需求。我们探讨了强化学习从那些选择不公开自己反馈的用户那里学到了什么。",
+   "title_orig": "Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL",
+   "summary_orig": "arXiv:2611.30702v2 Announce Type: replace-cross Abstract: When RL learns from the reactions of many users, the policy usually cannot see what each user wants. We ask what it learns from users who priv",
+   "score": 70,
+   "score_reason": "探讨了RL中用户反应的学习，具有实质性信息增量和共鸣面。"
   },
   {
    "id": "efeea2b6208307dd",
-   "title": "How a Prediction Dies: A Challenge-Driven, Rule-Bound Self-Refutation in an LLM Agent Society",
+   "title": "预测如何失败”：在大型语言模型（LLM）代理社会中，一种基于挑战、受规则约束的自我反驳机制",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6212,15 +6212,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.28371",
-   "summary": "arXiv:2611.28371v1 Announce Type: new Abstract: Persistent societies of large language model agents now make empirical claims about their own collective behaviour, yet the fate of such claims is rarel",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.28371v1  \n公告类型：新研究  \n摘要：由大型语言模型驱动的持续运行的系统（即“持久性社会”）如今能够对其自身的集体行为进行实证分析；然而，这类分析结果的可靠性却非常低（即这些分析结果很少被其他人或研究机构所认可或验证）。",
+   "title_orig": "How a Prediction Dies: A Challenge-Driven, Rule-Bound Self-Refutation in an LLM Agent Society",
+   "summary_orig": "arXiv:2611.28371v1 Announce Type: new Abstract: Persistent societies of large language model agents now make empirical claims about their own collective behaviour, yet the fate of such claims is rarel",
+   "score": 75,
+   "score_reason": "探讨LLM代理社会的行为，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "f28fce4455d3b188",
-   "title": "Bias Cascade: Understanding the Gap Between Knowledge Alignment and Effect Replication in LLM-based Social Simulation",
+   "title": "偏见级联效应”：理解基于大型语言模型（LLM）的社会模拟中知识一致性与效果复制之间的差距",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6233,15 +6233,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.28854",
-   "summary": "arXiv:2611.28854v2 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to simulate participants in social experiments. Existing research has primarily focused on",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.28854v2  \n公告类型：替换（replace）  \n摘要：大型语言模型（LLMs）越来越多地被用于模拟社会实验中的参与者。现有的研究主要集中在……",
+   "title_orig": "Bias Cascade: Understanding the Gap Between Knowledge Alignment and Effect Replication in LLM-based Social Simulation",
+   "summary_orig": "arXiv:2611.28854v2 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to simulate participants in social experiments. Existing research has primarily focused on",
+   "score": 75,
+   "score_reason": "探讨LLM在社会模拟中的应用，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "f87d1a785db39dfd",
-   "title": "Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study",
+   "title": "利用快速医疗互操作性资源（FHIR）进行可穿戴惯性传感器数据的交换：设计与开发研究",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6254,15 +6254,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.30956",
-   "summary": "arXiv:2611.30956v1 Announce Type: new Abstract: Continuous monitoring with wearables can support the assessment of frailty, functional decline, and movement disorders, but raw inertial measurement uni",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.30956v1  \n类型：新论文  \n摘要：通过可穿戴设备进行持续监测，可以帮助评估老年人的虚弱状况、功能衰退以及运动障碍。不过，仅依靠原始的惯性测量数据（即未经处理的测量结果）是不足以进行全面评估的……",
+   "title_orig": "Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study",
+   "summary_orig": "arXiv:2611.30956v1 Announce Type: new Abstract: Continuous monitoring with wearables can support the assessment of frailty, functional decline, and movement disorders, but raw inertial measurement uni",
+   "score": 25,
+   "score_reason": "主题与赛道关联不强，缺乏新数据和实质内容"
   },
   {
    "id": "fd0b4560e0d82e04",
-   "title": "Can Cities Have Personalities? Introducing the SCD City Personality Assessment",
+   "title": "城市会有“个性”吗？——SCD城市个性评估工具的介绍",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6275,15 +6275,15 @@
    "published_label": "2026-11-24 13:00",
    "ts": 1795496400,
    "url": "https://arxiv.org/abs/2611.30733",
-   "summary": "arXiv:2611.30733v1 Announce Type: cross Abstract: Descriptions of cities are shaped by human experience and institutional narratives. We introduce the SCD City Personality Assessment (SCD-CPA), a meth",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.30733v1  \n类型：跨学科研究（Cross-disciplinary study）  \n摘要：对城市的描述受到人类经验与制度性叙事的影响。我们提出了“SCD城市个性评估”（SCD-CPA）这一方法……",
+   "title_orig": "Can Cities Have Personalities? Introducing the SCD City Personality Assessment",
+   "summary_orig": "arXiv:2611.30733v1 Announce Type: cross Abstract: Descriptions of cities are shaped by human experience and institutional narratives. We introduce the SCD City Personality Assessment (SCD-CPA), a meth",
+   "score": 65,
+   "score_reason": "引入城市个性评估，具备新方法论，相关性较高。"
   },
   {
    "id": "f61c4ad317354105",
-   "title": "Loupe: Reinforcing Knowledge-Intensive Video Generation Agents",
+   "title": "Loupe：强化知识密集型视频生成系统的研究",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6296,15 +6296,15 @@
    "published_label": "2026-11-24 11:55",
    "ts": 1795492504,
    "url": "https://arxiv.org/abs/2611.31895v1",
-   "summary": "Knowledge-intensive video generation remains challenging because prompts often omit the facts, appearances, and temporal relationships required for accurate generation. While search-based workflows ca",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "知识密集型的视频生成仍然具有挑战性，因为生成视频所需的提示信息通常会遗漏一些关键要素（如事实、图像细节以及事件之间的时间顺序）。虽然基于搜索的工作流程可以在一定程度上帮助解决这些问题，但仍然无法完全保证视频生成的准确性。",
+   "title_orig": "Loupe: Reinforcing Knowledge-Intensive Video Generation Agents",
+   "summary_orig": "Knowledge-intensive video generation remains challenging because prompts often omit the facts, appearances, and temporal relationships required for accurate generation. While search-based workflows ca",
+   "score": 45,
+   "score_reason": "涉及知识密集型视频生成，相关性较高，但缺乏具体数据和新发现。"
   },
   {
    "id": "bc333d9f6762899a",
-   "title": "Modeling Event-Conditioned Emotional Expression Response with LLM Agents in a Synthetic Social Simulation",
+   "title": "在合成社会模拟环境中，利用大型语言模型（LLM）代理对事件驱动的情绪表达反应进行建模",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6317,11 +6317,11 @@
    "published_label": "2026-11-24 10:49",
    "ts": 1795488561,
    "url": "https://arxiv.org/abs/2611.31851v1",
-   "summary": "Emotions are central drivers of human behavior, yet most behavioral models fail to capture their role in shaping perception, decision-making, and collective action. Application areas such as emergency",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "情感是人类行为的核心驱动力，然而大多数行为模型都未能充分解释情感在塑造人们的认知、决策过程以及集体行动中的作用。在紧急情况等应用领域中，情感的作用尤为显著……",
+   "title_orig": "Modeling Event-Conditioned Emotional Expression Response with LLM Agents in a Synthetic Social Simulation",
+   "summary_orig": "Emotions are central drivers of human behavior, yet most behavioral models fail to capture their role in shaping perception, decision-making, and collective action. Application areas such as emergency",
+   "score": 75,
+   "score_reason": "探讨情感在社会模拟中的作用，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "53ab12604be3c4e3",
@@ -6346,7 +6346,7 @@
   },
   {
    "id": "c33291ed79a5d3fa",
-   "title": "COGENT: A Modular Cognitive Architecture for Agentic User Simulation",
+   "title": "COGENT：一种用于模拟具有自主行为能力的用户的模块化认知架构",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6359,15 +6359,15 @@
    "published_label": "2026-11-24 05:06",
    "ts": 1795467993,
    "url": "https://arxiv.org/abs/2611.31559v1",
-   "summary": "LLM-based user simulation can support interface design, accessibility research, and interactive-agent evaluation, but standard computer-use agents are optimized for task completion rather than reprodu",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "基于 LLM（法律硕士）技术的用户模拟技术可以用于支持界面设计、可访问性研究以及交互式代理的评估工作；然而，现有的标准计算机使用代理程序主要是为完成任务而优化的，而非用于模拟用户行为。",
+   "title_orig": "COGENT: A Modular Cognitive Architecture for Agentic User Simulation",
+   "summary_orig": "LLM-based user simulation can support interface design, accessibility research, and interactive-agent evaluation, but standard computer-use agents are optimized for task completion rather than reprodu",
+   "score": 75,
+   "score_reason": "介绍了新的用户模拟架构，具有实质性信息增量和应用价值。"
   },
   {
    "id": "8f6cdf14f1c2ee3b",
-   "title": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
+   "title": "通过多教师在线策略蒸馏技术实现代理机器人的泛化能力",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6380,15 +6380,15 @@
    "published_label": "2026-11-24 00:49",
    "ts": 1795452578,
    "url": "https://arxiv.org/abs/2611.30997v1",
-   "summary": "Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls. However, existing methods either rely on proprie",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "开发通用机器人是机器人技术领域的核心目标。自主机器人技术通过使用规划器来实现这一目标，这些规划器通过特定的指令（即“工具调用”）来控制机器人的行为。然而，现有的方法要么依赖于某些特定的硬件或软件组件，要么在算法设计上存在局限性，因此难以实现高度灵活和通用的机器人系统。",
+   "title_orig": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
+   "summary_orig": "Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls. However, existing methods either rely on proprie",
+   "score": 25,
+   "score_reason": "主题与赛道关联不强，缺乏新数据和实质性信息。"
   },
   {
    "id": "dac0c4831dce5d8a",
-   "title": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
+   "title": "通过多教师在线策略蒸馏技术实现代理机器人的泛化能力",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6401,11 +6401,11 @@
    "published_label": "2026-11-24 00:49",
    "ts": 1795452578,
    "url": "https://arxiv.org/abs/2611.30997v2",
-   "summary": "General-purpose robots have long been a central goal in robotics, and agentic robotics pursues this goal with planners (such as GPT-6 Astra and Claude Fable 5.2) that operate robots through tool calls",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "通用型机器人长期以来一直是机器人技术研究的核心目标。而“智能型机器人技术”（agentive robotics）则通过使用规划器（如 GPT-6 Astra 和 Claude Fable 5.2）来实现这一目标；这些规划器通过发送相应的指令来控制机器人的动作。",
+   "title_orig": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
+   "summary_orig": "General-purpose robots have long been a central goal in robotics, and agentic robotics pursues this goal with planners (such as GPT-6 Astra and Claude Fable 5.2) that operate robots through tool calls",
+   "score": 25,
+   "score_reason": "内容与赛道关联不强，缺乏新数据和实质信息。"
   },
   {
    "id": "604ca739e35f7fdf",
@@ -6430,7 +6430,7 @@
   },
   {
    "id": "e2008ce7f6e43673",
-   "title": "Evaluating Persona Consistency in LLM User Simulators Without External Reference Annotations",
+   "title": "在没有外部参考注释的情况下，评估大型语言模型（LLM）用户模拟器中的人物角色一致性",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6443,11 +6443,11 @@
    "published_label": "2026-11-23 16:38",
    "ts": 1795423115,
    "url": "https://arxiv.org/abs/2611.30280v1",
-   "summary": "Standard evaluations assess LLM-simulated personas against an external ground truth, such as community trait annotations, but that reference is unavailable when the persona is inferred only from a sho",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "标准的评估方法会将 LLM（大型语言模型）生成的虚拟人物与外部真实数据（如社区特征注释）进行对比；然而，当这些虚拟人物仅通过有限的信息（如“sho”）推断出来时，外部真实数据就无法被使用了。",
+   "title_orig": "Evaluating Persona Consistency in LLM User Simulators Without External Reference Annotations",
+   "summary_orig": "Standard evaluations assess LLM-simulated personas against an external ground truth, such as community trait annotations, but that reference is unavailable when the persona is inferred only from a sho",
+   "score": 75,
+   "score_reason": "探讨了LLM用户模拟中的一致性评估，具有实质性和信息增量，相关性高。"
   },
   {
    "id": "1564315a2809a65d",
@@ -6514,7 +6514,7 @@
   },
   {
    "id": "99ff3e20af29cf3b",
-   "title": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
+   "title": "时代在变化：通过网络搜索的视角追踪全球趋势",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6527,15 +6527,15 @@
    "published_label": "2026-11-23 13:00",
    "ts": 1795410000,
    "url": "https://arxiv.org/abs/2611.27613",
-   "summary": "arXiv:2611.27613v1 Announce Type: new Abstract: Human societies have always left traces of their collective priorities, from cave drawings and stone carvings to chronicles on papyrus and printed books",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.27613v1  \n类型：新论文  \n摘要：人类社会始终会留下自己集体优先事项的痕迹——从洞穴壁画和石刻，到纸莎草文献和印刷书籍中的记载。",
+   "title_orig": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
+   "summary_orig": "arXiv:2611.27613v1 Announce Type: new Abstract: Human societies have always left traces of their collective priorities, from cave drawings and stone carvings to chronicles on papyrus and printed books",
+   "score": 25,
+   "score_reason": "内容较为泛泛，缺乏具体数据和直接相关性"
   },
   {
    "id": "a442952b2e08cd21",
-   "title": "Binary Decision Process in Pre-Evacuation Behavior",
+   "title": "疏散前的二元决策过程",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6548,15 +6548,15 @@
    "published_label": "2026-11-23 13:00",
    "ts": 1795410000,
    "url": "https://arxiv.org/abs/2508.08284",
-   "summary": "arXiv:2508.08284v5 Announce Type: replace-cross Abstract: In crowd evacuation the time interval before decisive movement towards a safe place is defined as the pre-evacuation phase, and it has crucial",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2508.08284v5  \n类型：替换-交叉（Replace-Cross）  \n摘要：在人群疏散过程中，向安全地点移动之前的时间间隔被称为“疏散前阶段”（pre-evacuation phase），这一阶段至关重要……",
+   "title_orig": "Binary Decision Process in Pre-Evacuation Behavior",
+   "summary_orig": "arXiv:2508.08284v5 Announce Type: replace-cross Abstract: In crowd evacuation the time interval before decisive movement towards a safe place is defined as the pre-evacuation phase, and it has crucial",
+   "score": 75,
+   "score_reason": "涉及人群疏散的决策过程，具有实质研究价值和应用潜力。"
   },
   {
    "id": "c29e0b8844f676d7",
-   "title": "Change the Number, Change the Answer: Assessing Rating Scale Sensitivity in LLM-Based Text Scoring",
+   "title": "改变数字，就会改变结果：评估基于大型语言模型（LLM）的文本评分系统中评分量表的敏感性",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6569,15 +6569,15 @@
    "published_label": "2026-11-23 13:00",
    "ts": 1795410000,
    "url": "https://arxiv.org/abs/2610.22187",
-   "summary": "arXiv:2610.22187v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly used in computational social science to assign scalar scores to social and psychological constructs. H",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2610.22187v2  \n类型：替换  \n摘要：大型语言模型（LLMs）在计算社会科学中越来越被广泛使用，用于为社会和心理现象分配数值评分。",
+   "title_orig": "Change the Number, Change the Answer: Assessing Rating Scale Sensitivity in LLM-Based Text Scoring",
+   "summary_orig": "arXiv:2610.22187v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly used in computational social science to assign scalar scores to social and psychological constructs. H",
+   "score": 65,
+   "score_reason": "探讨LLM在社会科学评分中的应用，具有实质性信息增量和共鸣。"
   },
   {
    "id": "c64ee8ecca48420e",
-   "title": "GAAMA: Graph Augmented Associative Memory for Agents",
+   "title": "GAAMA：一种用于智能体的图增强型关联记忆（Graph Augmented Associative Memory for Agents）",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6590,15 +6590,15 @@
    "published_label": "2026-11-23 13:00",
    "ts": 1795410000,
    "url": "https://arxiv.org/abs/2603.27910",
-   "summary": "arXiv:2603.27910v4 Announce Type: replace-cross Abstract: AI agents that talk with users across many sessions need long-term memory to stay coherent and personalized. Existing approaches use either fl",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2603.27910v4  \n公告类型：replace-cross  \n摘要：与用户进行多轮对话的AI代理需要具备长期记忆能力，以确保对话的连贯性和个性化。现有的方法主要使用两种技术……",
+   "title_orig": "GAAMA: Graph Augmented Associative Memory for Agents",
+   "summary_orig": "arXiv:2603.27910v4 Announce Type: replace-cross Abstract: AI agents that talk with users across many sessions need long-term memory to stay coherent and personalized. Existing approaches use either fl",
+   "score": 75,
+   "score_reason": "介绍了新模型，涉及长期记忆，相关性强，信息增量明显。"
   },
   {
    "id": "c6e7fda1aa64680e",
-   "title": "Answering the persona, not the person: Over-determination in the construction of synthetic respondents",
+   "title": "回答的是‘角色’，而不是‘人’：在构建合成受访者（即由算法生成的虚拟回答者）的过程中所体现的‘过度决定性’（即算法对受访者回答内容的过度控制或影响）。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6611,15 +6611,15 @@
    "published_label": "2026-11-23 13:00",
    "ts": 1795410000,
    "url": "https://arxiv.org/abs/2611.27449",
-   "summary": "arXiv:2611.27449v1 Announce Type: new Abstract: Persona-prompted large language models (LLMs) are increasingly used as synthetic survey respondents and digital twins. We examine how LLMs generate indi",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.27449v1  \n类型：新研究  \n摘要：由用户提示生成的大型语言模型（LLMs）越来越多地被用作合成调查受访者或“数字孪生”（即模拟用户的数字版本）。我们研究了这些模型是如何生成具有特定特征的文本或回答的。",
+   "title_orig": "Answering the persona, not the person: Over-determination in the construction of synthetic respondents",
+   "summary_orig": "arXiv:2611.27449v1 Announce Type: new Abstract: Persona-prompted large language models (LLMs) are increasingly used as synthetic survey respondents and digital twins. We examine how LLMs generate indi",
+   "score": 75,
+   "score_reason": "探讨合成受访者的生成机制，具有较高的实质份量和信息增量。"
   },
   {
    "id": "cc1816f5046ccd2c",
-   "title": "SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models",
+   "title": "SecretAgent：一种用于保护隐私的多智能体框架，可有效防御基于视觉和语言模型的攻击",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6632,11 +6632,11 @@
    "published_label": "2026-11-23 13:00",
    "ts": 1795410000,
    "url": "https://arxiv.org/abs/2611.26936",
-   "summary": "arXiv:2611.26936v1 Announce Type: cross Abstract: Vision-language models (VLMs) can infer private information from shared images, including locations, personally identifiable information (PII), and pe",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "arXiv:2611.26936v1  \n类型：交叉研究  \n摘要：视觉语言模型（VLMs）能够从共享的图像中推断出私人信息，这些信息包括地理位置、个人身份信息（PII）等。",
+   "title_orig": "SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models",
+   "summary_orig": "arXiv:2611.26936v1 Announce Type: cross Abstract: Vision-language models (VLMs) can infer private information from shared images, including locations, personally identifiable information (PII), and pe",
+   "score": 75,
+   "score_reason": "涉及多智能体框架与隐私保护，符合赛道关注点，具备实质信息增量。"
   },
   {
    "id": "1e1f04eef717fb1c",
@@ -6703,7 +6703,7 @@
   },
   {
    "id": "97753198e897d4a5",
-   "title": "Answering the persona, not the person: Over-determination in the construction of synthetic respondents",
+   "title": "回答的是‘角色’，而不是‘真实的人’：在构建合成受访者（即通过算法或程序生成的虚拟回答者）的过程中所体现出的‘过度决定性’（即系统对受访者回答内容的过度控制或预设）。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6716,11 +6716,11 @@
    "published_label": "2026-11-20 18:44",
    "ts": 1795171498,
    "url": "https://arxiv.org/abs/2611.27449v1",
-   "summary": "Persona-prompted large language models (LLMs) are increasingly used as synthetic survey respondents and digital twins. We examine how LLMs generate individual survey responses and why synthetic respon",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "基于“Persona”提示的大型语言模型（LLMs）越来越多地被用作合成调查受访者和“数字孪生”（即模拟人类行为的数字模型）。我们研究了这些大型语言模型是如何生成个性化的调查回答的，以及为什么使用这种合成回答方式会带来某些效果（或：我们探讨了大型语言模型生成个性化调查回答的机制及其应用价值）。",
+   "title_orig": "Answering the persona, not the person: Over-determination in the construction of synthetic respondents",
+   "summary_orig": "Persona-prompted large language models (LLMs) are increasingly used as synthetic survey respondents and digital twins. We examine how LLMs generate individual survey responses and why synthetic respon",
+   "score": 75,
+   "score_reason": "探讨合成受访者的生成机制，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "23ac427e4cb7b0b6",
@@ -6808,7 +6808,7 @@
   },
   {
    "id": "ed6843d2482cfde1",
-   "title": "On Evaluating User Simulators for Interactive Agents",
+   "title": "关于评估用于交互式代理的用户模拟器",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6821,11 +6821,11 @@
    "published_label": "2026-11-19 02:34",
    "ts": 1795026863,
    "url": "https://arxiv.org/abs/2611.24892v1",
-   "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation fram",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "用户模拟器为评估交互式代理提供了可扩展的方法，但如何评估这些代理的质量仍然是一个尚未得到充分研究的问题。特别是，目前尚不清楚现有的用户模拟器评估框架是否能够有效地衡量代理的实际性能和用户体验。",
+   "title_orig": "On Evaluating User Simulators for Interactive Agents",
+   "summary_orig": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation fram",
+   "score": 75,
+   "score_reason": "探讨用户模拟器评估，符合赛道需求，具备实质性信息增量。"
   },
   {
    "id": "02ce2d757f4adf1d",
@@ -6850,7 +6850,7 @@
   },
   {
    "id": "a543d1969a0388fe",
-   "title": "ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation",
+   "title": "ABSClaw：从虚构的世界到基于现实的社会模拟",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6863,11 +6863,11 @@
    "published_label": "2026-11-18 22:37",
    "ts": 1795012668,
    "url": "https://arxiv.org/abs/2611.24517v2",
-   "summary": "LLM-based artificial societies exhibit rich behavior but often lack scientific grounding: personas and environments are assumed, interaction networks are synthetic, and simulators are generated as fre",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "基于 LLM（大型语言模型）的人工社会表现出丰富的行为特征，但往往缺乏科学依据：其中的人物设定（personas）和环境设定都是预先假设好的；交互网络是人为构建的；用于模拟这些社会过程的工具（simulators）也是人工生成的。",
+   "title_orig": "ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation",
+   "summary_orig": "LLM-based artificial societies exhibit rich behavior but often lack scientific grounding: personas and environments are assumed, interaction networks are synthetic, and simulators are generated as fre",
+   "score": 65,
+   "score_reason": "探讨了LLM在社会模拟中的应用，具有一定的新颖性和相关性。"
   },
   {
    "id": "719b1ff8d08dbae6",
@@ -6892,7 +6892,7 @@
   },
   {
    "id": "ac010e706c7cd81e",
-   "title": "Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates",
+   "title": "安全的个人 RSI（Risk Score Indicator）：评估与修复个人代理（Personal Agent）的更新机制",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6905,11 +6905,11 @@
    "published_label": "2026-11-18 08:15",
    "ts": 1794960938,
    "url": "https://arxiv.org/abs/2611.23651",
-   "summary": "Kicker is a personal health assistant. Changes to an assistant's reusable instructions can improve task handling while changing what it discloses, which requests it follows, and how it reports actions",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "Kicker 是一款个人健康辅助工具。通过修改该辅助工具的可重复使用的指令，可以提升其任务处理能力；同时，这些修改也会影响它所披露的信息、它需要执行的操作，以及它报告任务执行结果的方式。",
+   "title_orig": "Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates",
+   "summary_orig": "Kicker is a personal health assistant. Changes to an assistant's reusable instructions can improve task handling while changing what it discloses, which requests it follows, and how it reports actions",
+   "score": 45,
+   "score_reason": "涉及个人健康助手的更新，相关性较低，缺乏新数据和实质性信息。"
   },
   {
    "id": "8b4316d43d094052",
@@ -6934,7 +6934,7 @@
   },
   {
    "id": "a6329790e92bb909",
-   "title": "AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population",
+   "title": "AllotNet：一种用于人道主义援助分配中道德判断的可解释型“专家混合选择”模型（Interpretable Mixture-of-Experts Choice Model），该模型通过模拟合成数据集（planted synthetic population）进行了验证。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -6947,11 +6947,11 @@
    "published_label": "2026-11-18 04:25",
    "ts": 1794947151,
    "url": "https://arxiv.org/abs/2611.23474v1",
-   "summary": "Official development assistance fell by 23.1 per cent in 2025, and the decision of who is helped first when there is not enough for everyone is moving into software. A leading published machine-learni",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "2025年，官方发展援助减少了23.1%；当资金不足以满足所有人的需求时，如何决定优先帮助哪些人，这一问题逐渐开始通过软件技术来解决。一篇关于机器学习的权威研究论文也对此进行了探讨。",
+   "title_orig": "AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population",
+   "summary_orig": "Official development assistance fell by 23.1 per cent in 2025, and the decision of who is helped first when there is not enough for everyone is moving into software. A leading published machine-learni",
+   "score": 85,
+   "score_reason": "涉及人道援助分配的模型，具有实质性和信息增量，相关性强。"
   },
   {
    "id": "373ce708a6e2a1c2",
@@ -7018,7 +7018,7 @@
   },
   {
    "id": "cacc1570fbb97be6",
-   "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+   "title": "K2-Horizon：一支由开源语言模型组成的前沿研究团队",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7032,10 +7032,10 @@
    "ts": 1794832083,
    "url": "https://arxiv.org/abs/2611.21003",
    "summary": "We present K2-Horizon, a fleet of six fully open language models, from a 0.9B dense model to a 375B-A23B MoE, built for general-purpose reasoning and agentic work across math and science, software eng",
-   "title_orig": "",
+   "title_orig": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
    "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "score": 65,
+   "score_reason": "新模型发布，涉及合成智能体和推理，相关性较高。"
   },
   {
    "id": "64c9e87638e99c5a",
@@ -7060,7 +7060,7 @@
   },
   {
    "id": "b423173548fcbe71",
-   "title": "EDSL：Support DetectAI questions in Humanize",
+   "title": "EDSL：支持在 Humanize 中检测 DetectAI 提出的问题",
    "source": "expectedparrot-edsl",
    "source_name": "Expected Parrot · EDSL",
    "source_short": "EDSL",
@@ -7073,11 +7073,11 @@
    "published_label": "2026-11-16 06:52",
    "ts": 1794783169,
    "url": "https://github.com/expectedparrot/edsl/commit/a0c24bc2680bf02cf6caf034bc005126e2d078ae",
-   "summary": "Support DetectAI questions in Humanize\nAdd an empty DetectAIHumanizeSchema, like compute and image generation: detect AI questions run in the background, so they take no per-question options, JavaScri",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "在 Humanize 中支持对 DetectAI 问题的处理  \n添加一个空的 DetectAIHumanizeSchema（类似于 compute 和 image generation 模块）：DetectAI 问题是在后台运行的，因此每个问题都不需要用户选择任何选项；相关处理逻辑由 JavaScript 负责实现。",
+   "title_orig": "EDSL：Support DetectAI questions in Humanize",
+   "summary_orig": "Support DetectAI questions in Humanize\nAdd an empty DetectAIHumanizeSchema, like compute and image generation: detect AI questions run in the background, so they take no per-question options, JavaScri",
+   "score": 25,
+   "score_reason": "内容缺乏实质信息，未提供新数据或具体应用案例。"
   },
   {
    "id": "2e60d25ce23da5ba",
@@ -7102,7 +7102,7 @@
   },
   {
    "id": "a8fe2f19f28599d0",
-   "title": "CompoundingKernel: Self-Improving from Zero to First",
+   "title": "CompoundingKernel：从零开始实现自我优化，直至达到最佳性能",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7115,15 +7115,15 @@
    "published_label": "2026-11-14 15:46",
    "ts": 1794642360,
    "url": "https://arxiv.org/abs/2611.19230",
-   "summary": "We present CompoundingKernel, a self-improving agent system that writes GPU kernels by search. As of 2026-11-11, its generated kernels rank #1 on the public L1, L2 and Quantization boards of SOL-ExecB",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "我们推出了 CompoundingKernel——这是一个能够自我优化的智能系统，它通过搜索机制来生成 GPU 核函数（kernel）。截至 2026 年 11 月 11 日，该系统生成的 GPU 核函数在 SOL-ExecB 的公开 L1、L2 以及量化（Quantization）评估榜单上均名列第一。",
+   "title_orig": "CompoundingKernel: Self-Improving from Zero to First",
+   "summary_orig": "We present CompoundingKernel, a self-improving agent system that writes GPU kernels by search. As of 2026-11-11, its generated kernels rank #1 on the public L1, L2 and Quantization boards of SOL-ExecB",
+   "score": 70,
+   "score_reason": "介绍了新系统及其在性能评比中的表现，相关性高。"
   },
   {
    "id": "a69b104871570615",
-   "title": "Well-Log Reconstruction with Pre-trained Geological Knowledge: A Knowledge-Conditioned Large-Language-Model Generative Agent",
+   "title": "利用预训练的地质知识进行井测数据重建：一种基于知识条件的大型语言模型生成方法",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7136,11 +7136,11 @@
    "published_label": "2026-11-14 08:00",
    "ts": 1794614400,
    "url": "https://arxiv.org/abs/2611.19624v1",
-   "summary": "Missing well-log intervals make subsurface reconstruction ill-posed. Existing numerical regression models lack geological prior knowledge to constrain ambiguous inverse mappings. We propose GeoLog-Age",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "缺失的井测数据间隔会导致地下结构的重建变得不准确（即重建结果缺乏可靠性）。现有的数值回归模型缺乏地质学方面的先验知识，因此无法对那些存在歧义的反向映射过程进行有效约束。我们提出了 GeoLog-Age 这一新的方法来解决这一问题。",
+   "title_orig": "Well-Log Reconstruction with Pre-trained Geological Knowledge: A Knowledge-Conditioned Large-Language-Model Generative Agent",
+   "summary_orig": "Missing well-log intervals make subsurface reconstruction ill-posed. Existing numerical regression models lack geological prior knowledge to constrain ambiguous inverse mappings. We propose GeoLog-Age",
+   "score": 45,
+   "score_reason": "涉及生成模型与地质知识，相关性较低，缺乏具体应用信息。"
   },
   {
    "id": "802fd56dec969024",
@@ -7186,7 +7186,7 @@
   },
   {
    "id": "e9a302f6a4c47af4",
-   "title": "Interpretable weight-space programming builds transparent transformers and brain encoding models",
+   "title": "可解释的权重空间编程技术用于构建透明的Transformer模型以及大脑编码模型。",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7199,15 +7199,15 @@
    "published_label": "2026-11-13 20:36",
    "ts": 1794573365,
    "url": "https://arxiv.org/abs/2611.18114",
-   "summary": "Neural networks are powerful predictors, yet their opacity limits their usefulness in science, where the goal is explanation rather than mere prediction. In neuroscience, for example, deep encoding mo",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "神经网络是强大的预测工具，但它们的“不可解释性”（即其内部工作原理难以被理解）限制了它们在科学领域的应用价值；因为在科学领域，人们追求的是对现象的解释，而不仅仅是简单的预测。例如，在神经科学领域，深度编码技术（deep encoding techniques）虽然能够高效地处理复杂的数据，但其背后的逻辑和机制往往难以被直接理解。",
+   "title_orig": "Interpretable weight-space programming builds transparent transformers and brain encoding models",
+   "summary_orig": "Neural networks are powerful predictors, yet their opacity limits their usefulness in science, where the goal is explanation rather than mere prediction. In neuroscience, for example, deep encoding mo",
+   "score": 60,
+   "score_reason": "涉及可解释性和神经科学，相关性较强，信息增量明显。"
   },
   {
    "id": "d8e2eb0e94e0f8a4",
-   "title": "AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning",
+   "title": "AutoRL：一个用于自主强化学习的多智能体系统",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7220,11 +7220,11 @@
    "published_label": "2026-11-13 14:06",
    "ts": 1794549996,
    "url": "https://arxiv.org/abs/2611.17790",
-   "summary": "Recursive self-improvement (RSI) is one of the most promising paths toward an AI singularity for superintelligence. Achieving this vision requires AI systems to undertake the full training pipeline fo",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "递归自我改进（Recursive Self-Improvement，简称 RSI）是实现人工智能超级智能（AI Singularity）的最有前景的途径之一。要实现这一目标，人工智能系统需要完成整个训练流程。",
+   "title_orig": "AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning",
+   "summary_orig": "Recursive self-improvement (RSI) is one of the most promising paths toward an AI singularity for superintelligence. Achieving this vision requires AI systems to undertake the full training pipeline fo",
+   "score": 65,
+   "score_reason": "涉及多智能体系统与自我改进，相关性较高，具备一定的新信息和应用潜力。"
   },
   {
    "id": "0389ae888309f204",
@@ -7249,7 +7249,7 @@
   },
   {
    "id": "db99eebea24cba3c",
-   "title": "Scaling public input on AI policy with pluralistic agents",
+   "title": "利用多元化的参与者来收集公众对人工智能政策的意见",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7262,15 +7262,15 @@
    "published_label": "2026-11-12 05:35",
    "ts": 1794432906,
    "url": "https://arxiv.org/abs/2611.16028",
-   "summary": "AI is being deployed across a vast range of application domains, cultural environments, and human stakeholders. Safe and responsible AI development requires continuously accounting for diverse perspec",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "人工智能（AI）正在被应用于各种各样的应用领域、不同的文化环境以及涉及众多利益相关者的场景中。要实现安全、负责任的人工智能开发，就必须持续考虑各种不同的观点和需求。",
+   "title_orig": "Scaling public input on AI policy with pluralistic agents",
+   "summary_orig": "AI is being deployed across a vast range of application domains, cultural environments, and human stakeholders. Safe and responsible AI development requires continuously accounting for diverse perspec",
+   "score": 70,
+   "score_reason": "涉及AI政策与多元代理，相关性强且有实质内容"
   },
   {
    "id": "aa21b9c93461e886",
-   "title": "NeMo User Sim v0.3.1",
+   "title": "NeMo 用户模拟器 v0.3.1",
    "source": "nvidia-user-simulation",
    "source_name": "NVIDIA · NeMo User Sim 与 Nemotron-Personas",
    "source_short": "NVIDIA",
@@ -7283,11 +7283,11 @@
    "published_label": "2026-11-11 00:51",
    "ts": 1794329519,
    "url": "https://github.com/NVIDIA-NeMo/UserSim/releases/tag/v0.3.1",
-   "summary": "Summary\nusersim 0.3.1 is a patch release. It makes more of a run readable from an extension package, says which usersim releases the extension template works with, and makes adding a built-in probe a",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "**摘要**  \n`usersim 0.3.1` 是一个修复性版本（即“补丁版本”）。该版本改进了扩展包的读取体验，明确了哪些 `usersim` 版本支持相应的扩展模板，并新增了内置的检测功能（即“内置探针”）。",
+   "title_orig": "NeMo User Sim v0.3.1",
+   "summary_orig": "Summary\nusersim 0.3.1 is a patch release. It makes more of a run readable from an extension package, says which usersim releases the extension template works with, and makes adding a built-in probe a",
+   "score": 35,
+   "score_reason": "仅为小版本更新，缺乏实质性信息增量"
   },
   {
    "id": "78907bd748a19e46",
@@ -7396,7 +7396,7 @@
   },
   {
    "id": "f72b315b69d0b04b",
-   "title": "NeMo User Sim v0.3.0",
+   "title": "NeMo 用户模拟器 v0.3.0",
    "source": "nvidia-user-simulation",
    "source_name": "NVIDIA · NeMo User Sim 与 Nemotron-Personas",
    "source_short": "NVIDIA",
@@ -7409,11 +7409,11 @@
    "published_label": "2026-11-07 13:51",
    "ts": 1794030683,
    "url": "https://github.com/NVIDIA-NeMo/UserSim/releases/tag/v0.3.0",
-   "summary": "🎭 NeMo User Sim 0.3.0 adds an extension API for building probes and scorers in a package of your own, financial services in Japanese and Korean, and tool-calling conversations that chain calls within",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "🎭 NeMo User Sim 0.3.0 新增了一个扩展 API，可用于构建自定义的探针（probes）和评分系统（scorers）；同时支持日语和韩语版本的金融服务相关功能，以及能够串联多个调用（chain calls）的工具调用对话（tool-call conversations）。",
+   "title_orig": "NeMo User Sim v0.3.0",
+   "summary_orig": "🎭 NeMo User Sim 0.3.0 adds an extension API for building probes and scorers in a package of your own, financial services in Japanese and Korean, and tool-calling conversations that chain calls within",
+   "score": 40,
+   "score_reason": "新增API和多语言支持，适合相关开发者，但信息较为基础。"
   },
   {
    "id": "387a392b547e3a1b",
@@ -7438,7 +7438,7 @@
   },
   {
    "id": "943b3df6f25a3126",
-   "title": "Against All Likelihood",
+   "title": "尽管可能性极小……",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7451,15 +7451,15 @@
    "published_label": "2026-11-06 20:23",
    "ts": 1793967823,
    "url": "https://arxiv.org/abs/2611.09385",
-   "summary": "Maximum likelihood is the dominant training principle for large language models, yet likelihood is neither necessary nor sufficient for truth. Unlikely events happen every day, and frequently repeated",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "最大似然（Maximum Likelihood）是大型语言模型（large language models）的主要训练原则；然而，似然性（likelihood）既不是判断事件真实性的必要条件，也不足以确保事件的真实性。每天都会发生一些看似“不可能”的事件，而这些事件往往还会被反复发生。",
+   "title_orig": "Against All Likelihood",
+   "summary_orig": "Maximum likelihood is the dominant training principle for large language models, yet likelihood is neither necessary nor sufficient for truth. Unlikely events happen every day, and frequently repeated",
+   "score": 45,
+   "score_reason": "探讨模型训练原则，涉及合成受访者的潜在应用，但缺乏具体数据和案例支持。"
   },
   {
    "id": "99257b9654ed6878",
-   "title": "ODD+LLM: Specifying LLM-Agent Behavior for Reproducible Social Simulation",
+   "title": "ODD+LLM：为可复现的社会模拟任务指定大型语言模型（LLM）代理的行为",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7472,15 +7472,15 @@
    "published_label": "2026-11-06 08:00",
    "ts": 1793923200,
    "url": "https://arxiv.org/abs/2611.08932v1",
-   "summary": "The ODD protocol is the de facto standard for describing agent-based models, but it lacks vocabulary for the components that determine LLM-agent behavior: prompt assembly, memory serialization, parsin",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "ODD协议实际上是描述基于代理（agent-based）模型的行业标准，但它缺乏用于描述那些决定大型语言模型（LLM）与代理之间行为的组件的相关术语：提示生成（prompt assembly）、内存序列化（memory serialization）以及数据解析（parsing）等过程。",
+   "title_orig": "ODD+LLM: Specifying LLM-Agent Behavior for Reproducible Social Simulation",
+   "summary_orig": "The ODD protocol is the de facto standard for describing agent-based models, but it lacks vocabulary for the components that determine LLM-agent behavior: prompt assembly, memory serialization, parsin",
+   "score": 75,
+   "score_reason": "探讨LLM代理行为，涉及社会模拟标准，具有实质性和信息增量。"
   },
   {
    "id": "fe120df17d7bb3aa",
-   "title": "Language as Trait, Politeness as Strategy: Controlled Tests of Linguistic Effects in LLM Social-Deduction Agents",
+   "title": "语言作为一种特质，礼貌作为一种策略：对大型语言模型（LLM）在社交推理任务中的语言效应进行的控制实验",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7493,11 +7493,11 @@
    "published_label": "2026-11-06 08:00",
    "ts": 1793923200,
    "url": "https://arxiv.org/abs/2611.09768v1",
-   "summary": "Large language model (LLM) agents coordinate through conversation, and the same message can be phrased in simpler or more complex language, bluntly or politely. We test whether such differences change",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "大型语言模型（LLM）通过对话进行协作；同样的信息可以用更简单或更复杂的语言表达，也可以用直白或礼貌的方式表达。我们测试这些表达方式上的差异是否会发生变化。",
+   "title_orig": "Language as Trait, Politeness as Strategy: Controlled Tests of Linguistic Effects in LLM Social-Deduction Agents",
+   "summary_orig": "Large language model (LLM) agents coordinate through conversation, and the same message can be phrased in simpler or more complex language, bluntly or politely. We test whether such differences change",
+   "score": 75,
+   "score_reason": "探讨语言对社交推理智能体的影响，具有实质研究价值和信息增量。"
   },
   {
    "id": "47e9e8000b34234b",
@@ -7538,8 +7538,8 @@
    "summary": "数据集 · nvidia/Nemotron-Personas-Finance-Japan\nNemotron-Personas-Finance-Japan 現実世界の分布に基づいた金融に特化したペルソナ生成のための複合AIアプローチ データセット概要 (Dataset Overview): Nemotron-Personas-Finance-Japan は、日本における人口の多様性と豊かさを捉えるこ",
    "title_orig": "",
    "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "score": 75,
+   "score_reason": "提供了新的金融领域数据集，相关性高，能直接用于研究和应用。"
   },
   {
    "id": "75b534a596c00648",
@@ -7585,7 +7585,7 @@
   },
   {
    "id": "c42d2673deafda08",
-   "title": "PersonaCodeBench: Evaluating Coding Agents in Persona-driven Human-Interactive Sessions",
+   "title": "PersonaCodeBench：在以“Persona”模型为基础的人机交互会话中评估编程辅助工具（Coding Agents）的性能",
    "source": "arxiv",
    "source_name": "arXiv 论文（social simulation / LLM society）",
    "source_short": "arXiv",
@@ -7598,11 +7598,11 @@
    "published_label": "2026-11-04 07:27",
    "ts": 1793748440,
    "url": "https://arxiv.org/abs/2611.05739",
-   "summary": "Coding agents must deliver correct software while respecting users' expertise, preferences, and working conditions. Existing benchmarks increasingly incorporate interaction, yet personalized requireme",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "编程人员必须提供正确的软件，同时要尊重用户的专业知识、偏好以及工作环境。现有的基准测试越来越多地考虑了用户与软件之间的交互因素；然而，真正实现个性化定制仍然需要进一步的研究与开发。",
+   "title_orig": "PersonaCodeBench: Evaluating Coding Agents in Persona-driven Human-Interactive Sessions",
+   "summary_orig": "Coding agents must deliver correct software while respecting users' expertise, preferences, and working conditions. Existing benchmarks increasingly incorporate interaction, yet personalized requireme",
+   "score": 65,
+   "score_reason": "涉及个性化编码代理评估，相关性高，信息增量明显。"
   },
   {
    "id": "409e183451230cda",
@@ -7816,7 +7816,7 @@
   },
   {
    "id": "90565a3676c6cf3f",
-   "title": "When Contact Backfires and when It Does Not: A Computational Model of the Opinion Dynamics of Intergroup Attitudes",
+   "title": "当“联系”策略适得其反时，以及当它确实有效时：群体间态度动态的计算模型",
    "source": "journal-jasss",
    "source_name": "Journal of Artificial Societies and Social Simulation",
    "source_short": "JASSS",
@@ -7829,15 +7829,15 @@
    "published_label": "2026-10-31 08:00",
    "ts": 1793404800,
    "url": "https://www.jasss.org/29/4/4.html",
-   "summary": "Andreas Flache, Alla Loseva and Yade Rotte: Concerns about affective polarization have renewed interest in intergroup contact as a means to improve outgroup attitudes. However, contact is only one fac",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "安德烈亚斯·弗拉赫（Andreas Flache）、阿拉·洛谢娃（Alla Loseva）和亚德·罗特（Yade Rotte）指出：由于人们对群体间情感对立现象的担忧，人们重新开始关注通过群体间接触来改善对其他群体的态度这一方式。然而，群体间接触只是实现这一目标的一个方面而已。",
+   "title_orig": "When Contact Backfires and when It Does Not: A Computational Model of the Opinion Dynamics of Intergroup Attitudes",
+   "summary_orig": "Andreas Flache, Alla Loseva and Yade Rotte: Concerns about affective polarization have renewed interest in intergroup contact as a means to improve outgroup attitudes. However, contact is only one fac",
+   "score": 75,
+   "score_reason": "探讨群体接触对态度的影响，符合赛道主题，具备实质性和信息增量。"
   },
   {
    "id": "d90724174726870c",
-   "title": "From Population Diversity to Contact Diversity: A Network-Based Generalization of the Greenberg Index",
+   "title": "从“人口多样性”到“接触多样性”：基于网络的格林伯格指数（Greenberg Index）的推广与应用",
    "source": "journal-jasss",
    "source_name": "Journal of Artificial Societies and Social Simulation",
    "source_short": "JASSS",
@@ -7850,15 +7850,15 @@
    "published_label": "2026-10-31 08:00",
    "ts": 1793404800,
    "url": "https://www.jasss.org/29/4/1.html",
-   "summary": "Marco Civico: Quantifying linguistic diversity is central to the analysis of multilingual societies, yet widely used measures such as the Greenberg Diversity Index abstract from patterns of social int",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "Marco Civico：量化语言多样性是分析多语言社会的关键所在。然而，诸如格林伯格多样性指数（Greenberg Diversity Index）这类被广泛使用的衡量方法，实际上忽略了社会互动中的语言使用模式。",
+   "title_orig": "From Population Diversity to Contact Diversity: A Network-Based Generalization of the Greenberg Index",
+   "summary_orig": "Marco Civico: Quantifying linguistic diversity is central to the analysis of multilingual societies, yet widely used measures such as the Greenberg Diversity Index abstract from patterns of social int",
+   "score": 75,
+   "score_reason": "探讨语言多样性与社会接触的关系，具有实质性信息增量和学术价值。"
   },
   {
    "id": "e2d3ae61383517e8",
-   "title": "Will China Become a Christian-Majority Nation? Regulation, Demand, and an Agent-Based Test of the Supply-Side Theory",
+   "title": "中国会成为基督教徒占多数的国家吗？——基于法规、需求因素以及对“供给方理论”的实证检验",
    "source": "journal-jasss",
    "source_name": "Journal of Artificial Societies and Social Simulation",
    "source_short": "JASSS",
@@ -7871,15 +7871,15 @@
    "published_label": "2026-10-31 08:00",
    "ts": 1793404800,
    "url": "https://www.jasss.org/29/4/3.html",
-   "summary": "Ruiqian Li: Whether China will become a Christian-majority nation in the twenty-first century is among the most visible disputes in the social science of religion. Influential projections forecast sus",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "李瑞谦：中国是否会在二十一世纪成为一个以基督教徒为主的国家，这是宗教社会科学领域中最引人关注的争议之一。一些有影响力的预测认为这种情况有可能发生……",
+   "title_orig": "Will China Become a Christian-Majority Nation? Regulation, Demand, and an Agent-Based Test of the Supply-Side Theory",
+   "summary_orig": "Ruiqian Li: Whether China will become a Christian-majority nation in the twenty-first century is among the most visible disputes in the social science of religion. Influential projections forecast sus",
+   "score": 65,
+   "score_reason": "探讨中国宗教变迁，涉及社会模拟与合成受访者，具有一定的学术价值和共鸣。"
   },
   {
    "id": "f6524c4c66500c37",
-   "title": "Statistical Model Checking of NetLogo Models",
+   "title": "NetLogo模型的统计模型检测",
    "source": "journal-jasss",
    "source_name": "Journal of Artificial Societies and Social Simulation",
    "source_short": "JASSS",
@@ -7892,15 +7892,15 @@
    "published_label": "2026-10-31 08:00",
    "ts": 1793404800,
    "url": "https://www.jasss.org/29/4/5.html",
-   "summary": "Marco Pangallo, Daniele Giachini and Andrea Vandin: Agent-based models (ABMs) are increasingly used across several domains because they can represent complex systems that are not easily expressible wi",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "Marco Pangallo、Daniele Giachini 和 Andrea Vandin 指出：基于代理的模型（Agent-Based Models, ABMs）在多个领域中的应用日益广泛，因为这些模型能够有效地表示那些难以用传统方法表达的复杂系统。",
+   "title_orig": "Statistical Model Checking of NetLogo Models",
+   "summary_orig": "Marco Pangallo, Daniele Giachini and Andrea Vandin: Agent-based models (ABMs) are increasingly used across several domains because they can represent complex systems that are not easily expressible wi",
+   "score": 75,
+   "score_reason": "提供了关于代理基础模型的新方法，具有实质性信息增量和相关性。"
   },
   {
    "id": "fc430aa9f0e1b19f",
-   "title": "Work-From-Home Preferences in Labour Market Matching: Evidence from an Agent-Based Model",
+   "title": "劳动力市场匹配中的居家工作偏好：基于代理模型的实证研究",
    "source": "journal-jasss",
    "source_name": "Journal of Artificial Societies and Social Simulation",
    "source_short": "JASSS",
@@ -7913,15 +7913,15 @@
    "published_label": "2026-10-31 08:00",
    "ts": 1793404800,
    "url": "https://www.jasss.org/29/4/2.html",
-   "summary": "Mario Javier Rodriguez Ureta and Carl Barton: This paper explores how personal preferences affect labour market outcomes using an agent-based simulation model of the IT sector. Our findings indicate t",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "马里奥·哈维尔·罗德里格斯·乌雷塔（Mario Javier Rodriguez Ureta）和卡尔·巴顿（Carl Barton）：本文通过使用基于代理的模拟模型来研究信息技术（IT）行业，探讨了个人偏好如何影响劳动力市场的结果。我们的研究结果表明……",
+   "title_orig": "Work-From-Home Preferences in Labour Market Matching: Evidence from an Agent-Based Model",
+   "summary_orig": "Mario Javier Rodriguez Ureta and Carl Barton: This paper explores how personal preferences affect labour market outcomes using an agent-based simulation model of the IT sector. Our findings indicate t",
+   "score": 75,
+   "score_reason": "探讨个人偏好对劳动市场的影响，具有实质研究价值和应用潜力。"
   },
   {
    "id": "ffc67b1fc008658a",
-   "title": "Emergent Collapse and Resilience in Sequential Task Networks: A Dynamic Agent Based Simulation of Error Management Incivility and Managerial Oversight",
+   "title": "在顺序任务网络中的突发性崩溃与恢复能力：基于动态代理的模拟研究——探讨错误管理中的不文明行为及管理层的监督作用",
    "source": "journal-jasss",
    "source_name": "Journal of Artificial Societies and Social Simulation",
    "source_short": "JASSS",
@@ -7934,11 +7934,11 @@
    "published_label": "2026-10-31 08:00",
    "ts": 1793404800,
    "url": "https://www.jasss.org/29/4/9.html",
-   "summary": "Antonis Chatzipanagiotou: Organizations operate under conditions of imperfect performance where human error is inevitable. Traditional theoretical frameworks often treat errors in isolation, focusing",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "安东尼斯·查齐帕纳吉奥图（Antonis Chatzipanagiotou）指出：组织在运行过程中常常面临各种“非理想状态”（即系统性能不佳的情况），在这些情况下人为错误是不可避免的。传统的理论框架往往将错误视为孤立的现象来进行分析，而忽略了错误之间的相互关联及其对整个系统的影响。",
+   "title_orig": "Emergent Collapse and Resilience in Sequential Task Networks: A Dynamic Agent Based Simulation of Error Management Incivility and Managerial Oversight",
+   "summary_orig": "Antonis Chatzipanagiotou: Organizations operate under conditions of imperfect performance where human error is inevitable. Traditional theoretical frameworks often treat errors in isolation, focusing",
+   "score": 75,
+   "score_reason": "探讨组织中的人类错误管理，符合赛道关注点，具有实质性和信息增量。"
   },
   {
    "id": "34ad3c6b4a95e91b",
@@ -8026,7 +8026,7 @@
   },
   {
    "id": "da8b3601fd44893f",
-   "title": "Building the What-If Machine",
+   "title": "构建“假设机器”（即用于探索各种可能性的工具或系统）",
    "source": "simile",
    "source_name": "Simile",
    "source_short": "Simile",
@@ -8039,15 +8039,15 @@
    "published_label": "2026-09-02 08:00",
    "ts": 1788307200,
    "url": "https://www.simile.com/blog/what-if-machine",
-   "summary": "Why accurate human behavior simulation requires understanding both what people do and why, and how Simile builds trustworthy models for what-if decisions.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "为什么准确模拟人类行为需要同时理解人们的行为及其背后的原因，以及 Simile 是如何为“假设性决策”（即基于不同条件的决策）构建可靠模型的。",
+   "title_orig": "Building the What-If Machine",
+   "summary_orig": "Why accurate human behavior simulation requires understanding both what people do and why, and how Simile builds trustworthy models for what-if decisions.",
+   "score": 65,
+   "score_reason": "探讨人类行为模拟的必要性，涉及决策模型，相关性较高。"
   },
   {
    "id": "c36d13e0d3e8f9ed",
-   "title": "Building confidence in Simile",
+   "title": "培养对“明喻”（simile）这种修辞手法的信心",
    "source": "simile",
    "source_name": "Simile",
    "source_short": "Simile",
@@ -8060,15 +8060,15 @@
    "published_label": "2026-08-26 01:00",
    "ts": 1787677200,
    "url": "https://www.simile.com/blog/confidence",
-   "summary": "Behind the scenes into Simile's proprietary confidence model.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "深入了解 Simile 公司的专有信任模型（proprietary confidence model）。",
+   "title_orig": "Building confidence in Simile",
+   "summary_orig": "Behind the scenes into Simile's proprietary confidence model.",
+   "score": 45,
+   "score_reason": "涉及信心模型，可能对合成受访者有一定参考价值，但信息较少。"
   },
   {
    "id": "c85079914b3fbd1b",
-   "title": "Position: Synthetic Persona Needs Explicit Grounding and Standardized Reporting",
+   "title": "职位：合成人格需要明确的依据与标准化的报告机制",
    "source": "openreview-social-sim",
    "source_name": "OpenReview · 社会模拟投稿",
    "source_short": "OpenReview",
@@ -8081,15 +8081,15 @@
    "published_label": "2026-08-04 05:50",
    "ts": 1785793853,
    "url": "https://openreview.net/forum",
-   "summary": "This position paper argues that synthetic personas used in Large Language Models (LLM) social simulations need explicit grounding. By grounding, we mean that researchers should state where persona inf",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "这份立场文件认为，在大型语言模型（LLM）的社会模拟中使用的合成人物角色需要明确的“现实依据”或“背景信息”。所谓“现实依据”，是指研究人员应该明确说明这些人物角色的来源、背景故事等，以便用户能够更好地理解这些角色在模拟场景中的行为和反应。",
+   "title_orig": "Position: Synthetic Persona Needs Explicit Grounding and Standardized Reporting",
+   "summary_orig": "This position paper argues that synthetic personas used in Large Language Models (LLM) social simulations need explicit grounding. By grounding, we mean that researchers should state where persona inf",
+   "score": 70,
+   "score_reason": "探讨合成角色在社交模拟中的重要性，具备实质性和信息增量。"
   },
   {
    "id": "addf75429974a0f7",
-   "title": "Announcing Our Series B",
+   "title": "我们宣布完成B轮融资",
    "source": "simile",
    "source_name": "Simile",
    "source_short": "Simile",
@@ -8102,11 +8102,11 @@
    "published_label": "2026-07-30 22:21",
    "ts": 1785421264,
    "url": "https://www.simile.com/blog/series-b",
-   "summary": "Simile has raised over $200 million at a $2 billion post-money valuation, led by Greenoaks, to accelerate our mission: simulating all eight billion people.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "Simile 已筹集超过 2 亿美元的资金，其估值达到 20 亿美元（该估值是在公司获得融资后的估值）。此次融资由 Greenoaks 领投，目的是加速我们实现“模拟全球 80 亿人口”这一目标的进程。",
+   "title_orig": "Announcing Our Series B",
+   "summary_orig": "Simile has raised over $200 million at a $2 billion post-money valuation, led by Greenoaks, to accelerate our mission: simulating all eight billion people.",
+   "score": 75,
+   "score_reason": "融资信息对模拟领域有实质影响，且涉及新资金与目标。"
   },
   {
    "id": "700b82f5ca10e37d",
@@ -8147,12 +8147,12 @@
    "summary": "How Simile is building the Simulation Company.",
    "title_orig": "",
    "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "score": 25,
+   "score_reason": "缺乏实质性信息，内容较为模糊，未提供新数据或具体案例。"
   },
   {
    "id": "f50673c68f002b55",
-   "title": "The 4-bitter Lesson",
+   "title": "这个“痛苦的教训”（4-bitter Lesson）……具体指的是什么内容呢？由于原文没有提供更多背景信息，我只能直接翻译这个标题了。如果你能提供更多上下文或详细内容，我会更乐意帮助你进行更准确的翻译。",
    "source": "humansand",
    "source_name": "humans&",
    "source_short": "humans&",
@@ -8165,15 +8165,15 @@
    "published_label": "2026-07-10 08:00",
    "ts": 1783641600,
    "url": "https://humansand.ai/blog/nvfp4-rl",
-   "summary": "We have developed and shared a low-precision RL recipe preserving higher-precision training dynamics. In this recipe, we needed to address instability from the forward pass due to policy quantization",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "我们开发并分享了一种低精度的强化学习（RL）方法，该方法能够在保持较高精度训练效果的同时，降低计算资源的消耗。在该方法中，我们需要解决由于策略量化（policy quantization）导致的模型训练过程中的不稳定性问题。",
+   "title_orig": "The 4-bitter Lesson",
+   "summary_orig": "We have developed and shared a low-precision RL recipe preserving higher-precision training dynamics. In this recipe, we needed to address instability from the forward pass due to policy quantization",
+   "score": 75,
+   "score_reason": "提供了新的低精度强化学习方法，相关性强，适合研究者应用。"
   },
   {
    "id": "9906579ff0758fe5",
-   "title": "TinyTroupe：Add DnD vision example with 3 agents and 2 scenes",
+   "title": "TinyTroupe：添加一个 DnD（龙与地下城）场景示例，包含 3 名角色和 2 个场景。",
    "source": "microsoft-tinytroupe",
    "source_name": "Microsoft · TinyTroupe",
    "source_short": "TinyTroupe",
@@ -8186,15 +8186,15 @@
    "published_label": "2026-04-01 07:19",
    "ts": 1774999157,
    "url": "https://github.com/microsoft/TinyTroupe/commit/40dfb0e0677d7779476f42ba709d054d9ee6e42e",
-   "summary": "Add DnD vision example with 3 agents and 2 scenes\nDemonstrates TinyTroupe's vision capabilities through a tabletop RPG\nscenario. A Dungeon Master agent sees maps and character art, then\nshares them wi",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "添加一个包含 3 名代理和 2 个场景的 DnD Vision 示例  \n通过一个桌面角色扮演游戏（Tabletop RPG）场景，展示 TinyTroupe 的视觉功能。  \n其中一名“地下城主”（Dungeon Master）代理可以查看地图和角色图像，并将这些信息分享给其他代理。",
+   "title_orig": "TinyTroupe：Add DnD vision example with 3 agents and 2 scenes",
+   "summary_orig": "Add DnD vision example with 3 agents and 2 scenes\nDemonstrates TinyTroupe's vision capabilities through a tabletop RPG\nscenario. A Dungeon Master agent sees maps and character art, then\nshares them wi",
+   "score": 25,
+   "score_reason": "内容与模拟无关，缺乏实质信息和应用价值"
   },
   {
    "id": "ed091fb37a640085",
-   "title": "TinyTroupe Release 0.7.0: support for vision modality",
+   "title": "TinyTroupe 发布了 0.7.0 版本：新增了对视觉模式（vision modality）的支持",
    "source": "microsoft-tinytroupe",
    "source_name": "Microsoft · TinyTroupe",
    "source_short": "TinyTroupe",
@@ -8207,15 +8207,15 @@
    "published_label": "2026-03-28 19:13",
    "ts": 1774696418,
    "url": "https://github.com/microsoft/TinyTroupe/releases/tag/v0.7.0",
-   "summary": "Take a look at example Vision for Product, Diagnosis and Appreciation Feedback (image modality) notebook.\nLLM API caching now uses JSON instead of pickle.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "请查看示例“产品愿景、诊断与反馈评估（图像模式）”笔记本。  \nLLM API 的缓存现在使用 JSON 格式进行数据存储，而不是之前使用的 pickle 格式。",
+   "title_orig": "TinyTroupe Release 0.7.0: support for vision modality",
+   "summary_orig": "Take a look at example Vision for Product, Diagnosis and Appreciation Feedback (image modality) notebook.\nLLM API caching now uses JSON instead of pickle.",
+   "score": 35,
+   "score_reason": "更新内容较小，缺乏实质性新信息和广泛共鸣"
   },
   {
    "id": "f6b6112231c4b3cf",
-   "title": "TinyTroupe：Release 0.7.0 with vision capabilities and other tweaks",
+   "title": "TinyTroupe：发布了 0.7.0 版本，新增了视觉识别功能及其他优化改进",
    "source": "microsoft-tinytroupe",
    "source_name": "Microsoft · TinyTroupe",
    "source_short": "TinyTroupe",
@@ -8228,15 +8228,15 @@
    "published_label": "2026-03-28 19:11",
    "ts": 1774696286,
    "url": "https://github.com/microsoft/TinyTroupe/commit/a6244b358a1fe1c71bf751f7ba0f8dfa368ec5a4",
-   "summary": "Release 0.7.0 with vision capabilities and other tweaks",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "版本 0.7.0 已发布，新增了视觉识别功能及其他优化改进。",
+   "title_orig": "TinyTroupe：Release 0.7.0 with vision capabilities and other tweaks",
+   "summary_orig": "Release 0.7.0 with vision capabilities and other tweaks",
+   "score": 30,
+   "score_reason": "仅为版本更新，缺乏实质性信息和数据支持"
   },
   {
    "id": "a7f64cf05d1dccee",
-   "title": "CVS Health x Simile: Simulations for faster, safer decisions",
+   "title": "CVS Health 与 Simile：利用模拟技术帮助更快、更安全地做出决策",
    "source": "simile",
    "source_name": "Simile",
    "source_short": "Simile",
@@ -8249,11 +8249,11 @@
    "published_label": "2026-02-24 11:45",
    "ts": 1771904704,
    "url": "https://www.simile.com/blog/simile-cvs-health",
-   "summary": "CVS Health has used generative agent simulations to help guide decision-making with the support of Simile, the first company to build and bring this technology to market.",
-   "title_orig": "",
-   "summary_orig": "",
-   "score": null,
-   "score_reason": ""
+   "summary": "CVS Health 使用了生成式代理模拟技术来辅助决策过程，这项技术的开发与推广是由 Simile 公司完成的——Simile 是第一家将此类技术推向市场的公司。",
+   "title_orig": "CVS Health x Simile: Simulations for faster, safer decisions",
+   "summary_orig": "CVS Health has used generative agent simulations to help guide decision-making with the support of Simile, the first company to build and bring this technology to market.",
+   "score": 65,
+   "score_reason": "涉及合成智能体在决策中的应用，具有一定的实质价值和信息增量。"
   },
   {
    "id": "89717e50ccb307cd",
