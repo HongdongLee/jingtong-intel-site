@@ -7522,7 +7522,7 @@
   },
   {
    "id": "e67642fcffb10deb",
-   "title": "nvidia/Nemotron-Personas-Finance-Japan",
+   "title": "英伟达（Nvidia）/Nemotron-Personas-Finance-Japan",
    "source": "nvidia-user-simulation",
    "source_name": "NVIDIA · NeMo User Sim 与 Nemotron-Personas",
    "source_short": "NVIDIA",
@@ -7535,9 +7535,9 @@
    "published_label": "2026-11-04 12:37",
    "ts": 1793767032,
    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Finance-Japan",
-   "summary": "数据集 · nvidia/Nemotron-Personas-Finance-Japan\nNemotron-Personas-Finance-Japan 現実世界の分布に基づいた金融に特化したペルソナ生成のための複合AIアプローチ データセット概要 (Dataset Overview): Nemotron-Personas-Finance-Japan は、日本における人口の多様性と豊かさを捉えるこ",
-   "title_orig": "",
-   "summary_orig": "",
+   "summary": "数据集 · nvidia/Nemotron-Personas-Finance-Japan  \nNemotron-Personas-Finance-Japan：一种基于现实世界数据分布的、专门用于生成金融相关角色的复合人工智能（AI）方法。  \n数据集概述：Nemotron-Personas-Finance-Japan 数据集旨在反映日本人口在种族、文化、经济状况等方面的多样性。",
+   "title_orig": "nvidia/Nemotron-Personas-Finance-Japan",
+   "summary_orig": "数据集 · nvidia/Nemotron-Personas-Finance-Japan\nNemotron-Personas-Finance-Japan 現実世界の分布に基づいた金融に特化したペルソナ生成のための複合AIアプローチ データセット概要 (Dataset Overview): Nemotron-Personas-Finance-Japan は、日本における人口の多様性と豊かさを捉えるこ",
    "score": 75,
    "score_reason": "提供了新的金融领域数据集，相关性高，能直接用于研究和应用。"
   },
